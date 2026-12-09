@@ -1,700 +1,1706 @@
-# LỘ TRÌNH TỰ HỌC VẼ ANIME / MANGA — 24 TUẦN (≈ 6 THÁNG)
+# NeedToLear.md — Bách khoa toàn thư làm game 2D trên Unity
 
-> **Học viên:** mới bắt đầu từ 0 · **Công cụ:** Wacom + Clip Studio Paint (CSP) · **Quỹ thời gian:** 1–3 giờ/ngày, 7 ngày/tuần · **Đích đến:** tự vẽ trọn vẹn 1 nhân vật OC có đổ bóng, ánh sáng, hậu cảnh đơn giản — **và có phong cách + bảng màu riêng**.
->
-> **Trạng thái tài liệu:** Phần 1 (toàn lộ trình) và Tháng 1 (Phần 2, 3, 4) đã chi tiết. Tháng 2–6 sẽ triển khai cùng độ tỉ mỉ sau khi bạn xác nhận.
-
----
-
-## 0. ĐỌC TRƯỚC KHI BẮT ĐẦU
-
-### 0.1 Giả định (báo lại nếu sai để điều chỉnh)
-
-- Bảng Wacom có thể là loại **không màn hình** hoặc **có màn hình**. Kế hoạch đúng cho cả hai; mục nào chỉ dành cho một loại sẽ ghi rõ.
-- CSP: chỉ dùng tính năng cơ bản (Perspective Ruler, Clip at Layer Below, Sub View, Timelapse...). Mục nào cần bản **PRO/EX** sẽ ghi rõ kèm phương án thay thế.
-- **1 buổi ≈ 100 phút** là *đơn vị công việc*, không phải "1 ngày". 1 tuần = 7 buổi ≈ 11–12 giờ. Cả lộ trình = 168 buổi ≈ **270 giờ**.
-- Không có bài "chép mắt/tóc/mặt" ở đầu lộ trình: Tháng 1 hoàn toàn là nét, hình khối, phối cảnh, ánh sáng. Khuôn mặt chỉ bắt đầu từ *cấu trúc đầu* (Loomis) ở cuối tháng, rồi đi vào mắt/mũi/miệng/tóc từ Tháng 2.
-
-### 0.2 Khung một buổi học chuẩn (100 phút)
-
-| Phần | Thời lượng | Nội dung |
-|---|---|---|
-| **Khởi động (WU)** | 10' | 10 nét thẳng ghosted + 10 elip + 5 nét thon (dùng từ Tuần 1 – Buổi 4 trở đi, khi đã học xong từng loại nét) |
-| **Lý thuyết** | 15–20' | Chỉ xem/đọc *đúng* quy tắc của buổi đó, ghi 3 gạch đầu dòng. Không xem thêm: xem nhiều mà vẽ ít là bẫy phổ biến nhất của người tự học. Xem video theo kiểu *pause & draw* (dừng và vẽ theo), không xem liền quá 10' |
-| **Thực hành lõi ★** | 50–65' | Hạng mục có số lượng + đồng hồ bấm giờ + tiêu chí đạt |
-| **Rà soát** | 5–10' | Tự chấm theo cột ✅, ghi Sổ tiến bộ |
-
-- **Tỷ lệ:** lý thuyết ≈ 20% (≈ 2h10'–2h25'/tuần), thực hành ≈ 80%.
-- **★** = hạng mục lõi, không được bỏ.
-- **Ngày bận (60'):** chỉ làm ★ + rà soát; phần còn lại bù vào ngày rảnh.
-- **Ngày rảnh (150–180'):** làm buổi chuẩn rồi thêm **➕ Bonus** = lặp lại hạng mục ★ thêm 50% số lượng, hoặc 30–40' vẽ tự do áp dụng điều vừa học.
-
-### 0.3 Chín quy tắc vàng
-
-1. **Mọi bài đều có đồng hồ.** Hết giờ là dừng, không "chữa mãi". Tốc độ là một phần của kỹ năng.
-2. **Undo (Ctrl+Z) ≤ 3 lần/bài** trong các bài luyện nét và khối: sửa liên tục = không học được cách chấp nhận và lặp lại.
-3. **Làm việc ở zoom toàn trang (Fit)**, không zoom quá 100% khi dựng hình. Zoom lớn che mất lỗi bố cục.
-4. **Lật canvas cuối mỗi bài** (View > Rotate/Flip > Flip Horizontal, hoặc biểu tượng Flip ở palette Navigator) để thấy lỗi cân đối mà mắt đã "quen mặt".
-5. **Mỗi tuần chọn 1 "lỗi trùm"** (lỗi lặp nhiều nhất) và đặt mục tiêu sửa nó ở tuần kế tiếp.
-6. **Chép/phân tích tranh để học ≠ tác phẩm.** Bài chép chỉ để học, ghi rõ nguồn, không đăng như tranh của mình.
-7. **Nghỉ đúng cách:** cứ 45–50' nghỉ 5–10' (đứng dậy, xoay vai, duỗi cổ tay). Tê/đau cổ tay kéo dài → giảm khối lượng, cầm bút lỏng hơn.
-8. **So sánh với chính mình:** dùng bản Baseline ở Tuần 1 làm thước đo, không so với họa sĩ chuyên nghiệp.
-9. **Không bỏ quá 2 ngày liên tiếp.** Ngày mệt: chỉ làm gói 60' hoặc WU + 1 bài ★.
-
-### 0.4 Hồ sơ học tập
-
-- **Thư mục:** `Anime_Roadmap/M1/W01/...`; **tên file:** `W01_B2_ghostedlines_p1.clip` (tuần_buổi_nội dung). Xuất PNG cho các bài cần so sánh.
-- **Canvas luyện tập chuẩn (Tuần 1–3):** A4 **ngang** 3508 × 2480 px, 300 dpi, màu **Color** (RGB), nền trắng, nét **4–6 px**. Từ Tuần 4 dùng A4 **dọc** 2480 × 3508 px cho hình nhân/Boss.
-- **Sổ tiến bộ** (Notion/Excel/giấy), mỗi buổi 1 dòng: `Ngày | Buổi | Phút thực tế | Điểm tự chấm 1–5 | 1 điều học được | Lỗi lặp lại | Sửa ở buổi sau`.
-- **Chủ nhật hằng tuần:** giữ lại *1 trang đẹp nhất* và *1 trang tệ nhất* để thấy tiến bộ thật.
-- **3 bản "vẽ không tham khảo"** ở Tuần 1, Tuần 12, Tuần 24 (cùng đề: mặt anime + toàn thân + hộp/trụ) để đo tiến bộ.
-
-### 0.5 Chọn tốc độ đi
-
-Tổng khối lượng = 168 buổi. Chọn nhịp theo thời gian thực có:
-
-| Chế độ | Nhịp | Hoàn thành | Ghi chú |
-|---|---|---|---|
-| **A — Chuẩn (khuyến nghị)** | 1 buổi/ngày (~100') | ≈ 24 tuần (6 tháng) | 1–2h/ngày. Có thời gian "ngấm" giữa các buổi nên tiến bộ bền hơn |
-| **B — Nhanh** | ~1,4 buổi/ngày (~2h20'), bỏ ➕ Bonus | ≈ 17 tuần (4 tháng) | Hợp ngày có 2–2,5h |
-| **C — Nén** | ~2 buổi/ngày (~3h), mỗi buổi giảm ~15% số lượng, bỏ ➕ Bonus, **giữ nguyên Boss** | ≈ 12–13 tuần (3 tháng) | Rất căng, dễ kiệt sức/đau tay. Kết quả sẽ "thô" hơn vì nền tảng cần thời gian để ngấm |
-
-> **Lời khuyên thẳng thắn:** với người mới từ 0, 3 tháng *vẫn có thể* ra được 1 OC có đổ bóng + hậu cảnh đơn giản, nhưng phần "phong cách riêng" cần nhiều bài vẽ hơn mới ổn định. Nếu được, hãy chọn A hoặc B.
+> Tài liệu tổng hợp **toàn bộ** thuật toán, hàm API, mô hình thiết kế (design pattern), cấu trúc dữ liệu và kỹ thuật cần biết để làm một game 2D hoàn chỉnh bằng Unity (C#).
+> Cách dùng: đọc mục lục → đánh dấu `[x]` vào những gì đã nắm → với mỗi mục, tự code lại 1 demo nhỏ.
+> Ký hiệu độ ưu tiên: ⭐ = bắt buộc, ⭐⭐ = nên biết, ⭐⭐⭐ = nâng cao / tuỳ thể loại game.
 
 ---
 
-## PHẦN 1 — BẢN ĐỒ TỔNG QUAN (24 TUẦN)
+## MỤC LỤC
 
-### 1.1 Sáu giai đoạn — mỗi giai đoạn 4 tuần, kết thúc bằng 1 "Boss"
-
-| # | Giai đoạn | Tuần | Mục tiêu cốt lõi | Kỹ năng mở khóa (đo được) | Boss cuối giai đoạn |
-|---|---|---|---|---|---|
-| **P1** | **Nền tảng, Nét vẽ & Hình khối 3D** | T1–4 | Làm chủ nét trên Wacom; nhìn mọi vật thành khối 3D trong phối cảnh; hiểu ánh sáng trên khối; chạm nhẹ vào đầu và hình nhân | • Nét thẳng/elip tự tin (≥ 70% đạt Level 2)<br>• Dựng hộp–trụ–cầu trong phối cảnh 2 điểm<br>• Bóng 5 thành phần + cel shading xám<br>• Đầu Loomis, hình nhân 7 đầu | **Hình nhân Anime trong căn phòng khối** |
-| **P2** | **Đầu, Khuôn mặt & Tóc** | T5–8 | Dựng đầu anime đúng cấu trúc ở 5 góc; vẽ mắt–mũi–miệng–tai *bằng cấu trúc rồi mới cách điệu*; tóc theo mảng khối | • Đầu anime 5 góc không cần tham chiếu<br>• Mắt 3D (nhãn cầu + mí)<br>• 6 biểu cảm cơ bản<br>• 3 kiểu tóc (mảng, dòng chảy, silhouette) | **Head Sheet**: xoay đầu 3 góc + 6 biểu cảm + 3 kiểu tóc |
-| **P3** | **Cơ thể, Tỷ lệ & Dáng động** | T9–12 | Đơn giản hóa xương sườn–xương chậu–chi thành khối; tỷ lệ anime 6–8 đầu; gesture; bàn tay, bàn chân; rút gọn phối cảnh | • Dựng toàn thân ở 5 góc nghiêng<br>• Dáng động có line of action<br>• Bàn tay 10 tư thế<br>• Foreshortening cơ bản | **Full-body Base**: 3 dáng (đứng · hành động · ngồi) |
-| **P4** | **Trang phục, Nếp gấp & Thiết kế OC** | T13–16 | Hiểu nếp gấp theo lực (căng–nén–rủ); trang phục bám cơ thể; quy trình thiết kế OC (silhouette → shape language → chi tiết) | • 6 loại nếp gấp<br>• Đồng phục/áo khoác/váy/hoodie<br>• 3 silhouette OC<br>• Turnaround 3 mặt | **OC Character Sheet** (line art) |
-| **P5** | **Ánh sáng, Màu sắc & Kết xuất** | T17–20 | Value trước, màu sau; lý thuyết màu (HSV, hòa sắc, nhiệt độ); quy trình CSP flat → cel → soft; ánh sáng 2 nguồn; da/tóc/mắt | • Tô OC dưới 3 ánh sáng (ngày/hoàng hôn/đêm)<br>• Palette giới hạn<br>• Highlight, rim light<br>• Line art màu | **OC nửa người, ánh sáng 2 nguồn** |
-| **P6** | **Hậu cảnh, Bố cục, Hoàn thiện & Phong cách riêng** | T21–24 | Hậu cảnh đơn giản (phối cảnh + 3D material CSP); bố cục; hiệu ứng hoàn thiện; chốt Style Bible v1.0 | • Phòng/ngõ đơn giản 2 điểm<br>• Bố cục tam phân, đường dẫn mắt<br>• Glow/grain<br>• Style Bible | **FINAL BOSS: OC Key Visual** (đổ bóng + ánh sáng + hậu cảnh) |
-
-**Logic nối tiếp:** P1 (khối, ánh sáng) → P2 dùng khối để dựng đầu → P3 dùng khối để dựng thân → P4 "mặc" quần áo lên thân → P5 dùng ánh sáng của P1 để tô màu → P6 gom tất cả vào 1 tranh hoàn chỉnh. Mỗi giai đoạn tái sử dụng kỹ năng của giai đoạn trước, nên không thể "nhảy cóc".
-
-### 1.2 Dòng chảy song song: tìm phong cách & màu sắc riêng
-
-Phong cách không "tìm thấy" vào một ngày; nó là **tổng các lựa chọn bạn lặp lại có ý thức** (hình dạng, tỷ lệ, nét, màu, cách đổ bóng). Lộ trình biến điều đó thành quy trình: **Thu thập → Phân tích → Thử biến số → Chọn → Ghi thành quy tắc (Style Bible) → Kiểm chứng**.
-
-Mỗi tuần, **Buổi 7** có một "Style Lab" 10–35' (tổng ≈ 8–10 giờ) để đi dần theo quy trình này, còn 6 buổi kia học kỹ năng chuẩn. Nền tảng đúng trước, cá tính sau: chỉ khi nắm cấu trúc bạn mới *chủ động* bóp méo nó thành phong cách, thay vì vẽ sai rồi tưởng là phong cách.
-
-| Tháng | Style Lab (hình dạng, tỷ lệ, nét) | Color Lab (giá trị, màu) | Sản phẩm đầu ra |
-|---|---|---|---|
-| **T1** | Moodboard 30 ảnh + từ khóa cảm xúc; phân tích mức giản lược và shape language trong tranh mình thích | Chuyển tranh yêu thích sang thang xám để đọc cấu trúc sáng–tối | Moodboard + Style Journal #0–#3 |
-| **T2** | "5 họa sĩ × 3 yếu tố": phân tích mắt/hàm/tóc của 5 họa sĩ; **Eye Lab**: 12 biến thể mắt → chọn 2–3 | Bảng màu da/tóc/mắt lấy từ ảnh tham chiếu (eyedropper): 5 sắc độ da + 8 màu tóc | **Face DNA v0.1** |
-| **T3** | **Proportion Lab**: cùng 1 dáng ở 4 tỷ lệ (chibi/6/7/8 đầu) → chọn tỷ lệ "nhà" | Thử 3 "mood" màu cho nền trơn (ấm/lạnh/trung tính) | **Body DNA v0.1** |
-| **T4** | **Shape-language & Line Lab**: 3 kiểu nét (đều/thon/đậm viền) + 3 shape language cho OC (tròn/vuông/nhọn) | 3 phương án màu chủ đạo cho OC (mỗi phương án 5 màu) | OC concept + **Design DNA v0.2** |
-| **T5** | **Shading Lab**: 3 kiểu đổ bóng (cel 1 tông / cel 2 tông / mềm) trên cùng 1 OC | **Palette Lab**: 3 palette (analogous / complementary / giới hạn 5 màu) × 3 ánh sáng (ngày/hoàng hôn/đêm) | **Color DNA v0.5** |
-| **T6** | **Finishing Lab**: hiệu ứng hoàn thiện (glow, grain, chromatic aberration...) | **Color script** cho 3 mood; chốt palette "chữ ký" | **Style Bible v1.0** + "blind test" (cho 5 người xem 5 tranh không tên) |
-
-### 1.3 Cơ chế "cổng" để không học lệch
-
-| Cấp | Khi nào | Điều kiện qua cổng | Nếu chưa đạt |
-|---|---|---|---|
-| **Gate tuần** | Buổi 7 mỗi tuần | ≥ 70% tiêu chí ✅ của Mini-test | Thay WU của 5 buổi sau bằng bài yếu nhất; không dừng lộ trình |
-| **Boss tháng** | Cuối mỗi giai đoạn | ≥ 70/100 điểm checklist | 55–69: sửa 2 mục thấp nhất trong 2–3 ngày. < 55: **Tuần đệm** 5 ngày làm lại các ★ yếu (lộ trình dài thêm 1 tuần) |
-| **Baseline** | Tuần 1, 12, 24 | Vẽ không tham khảo cùng 1 đề | So sánh cạnh nhau, ghi 5 điểm tiến bộ |
+1. [Nền tảng C# cho game dev](#1-nền-tảng-c-cho-game-dev)
+2. [Nền tảng Unity Engine](#2-nền-tảng-unity-engine)
+3. [Toán học & Vector](#3-toán-học--vector)
+4. [Input (điều khiển)](#4-input-điều-khiển)
+5. [Vật lý 2D & Va chạm](#5-vật-lý-2d--va-chạm)
+6. [Di chuyển nhân vật (Platformer / Top-down)](#6-di-chuyển-nhân-vật)
+7. [Animation](#7-animation)
+8. [Camera](#8-camera)
+9. [Rendering 2D, Shader, Ánh sáng, VFX](#9-rendering-2d-shader-ánh-sáng-vfx)
+10. [Tilemap & Thiết kế màn chơi](#10-tilemap--thiết-kế-màn-chơi)
+11. [Cấu trúc dữ liệu](#11-cấu-trúc-dữ-liệu)
+12. [AI & Tìm đường](#12-ai--tìm-đường)
+13. [Sinh nội dung thủ tục (Procedural Generation)](#13-procedural-generation)
+14. [Design Patterns & Kiến trúc game](#14-design-patterns--kiến-trúc-game)
+15. [Hệ thống gameplay](#15-hệ-thống-gameplay)
+16. [Thuật toán & mô hình theo thể loại game](#16-thuật-toán--mô-hình-theo-thể-loại-game)
+17. [UI / UX](#17-ui--ux)
+18. [Audio](#18-audio)
+19. [Save / Load & Quản lý dữ liệu](#19-save--load--quản-lý-dữ-liệu)
+20. [Scene, Asset, Memory management](#20-scene-asset-memory-management)
+21. [Tối ưu hiệu năng](#21-tối-ưu-hiệu-năng)
+22. [Multiplayer & Mạng](#22-multiplayer--mạng)
+23. [Editor scripting & Công cụ](#23-editor-scripting--công-cụ)
+24. [Game Juice / Game Feel](#24-game-juice--game-feel)
+25. [Debug, Test, Build, Xuất bản, Monetization](#25-debug-test-build-xuất-bản-monetization)
+26. [Package / Asset / Tool hệ sinh thái](#26-package--asset--tool-hệ-sinh-thái)
+27. [Công thức & Cheat sheet toán](#27-công-thức--cheat-sheet-toán)
+28. [Lộ trình học & Dự án luyện tập](#28-lộ-trình-học--dự-án-luyện-tập)
 
 ---
 
-## PHẦN 2 — KẾ HOẠCH CHI TIẾT THÁNG 1
+## 1. Nền tảng C# cho game dev
 
-### Giai đoạn P1: Nền tảng, Nét vẽ & Hình khối 3D
+### 1.1 Ngôn ngữ cốt lõi ⭐
+- [ ] Kiểu dữ liệu: `int`, `float`, `double`, `bool`, `char`, `string`, `byte`, `long`, `enum`, `struct`, `class`
+- [ ] Value type vs Reference type (struct vs class — ảnh hưởng GC & hiệu năng)
+- [ ] `var`, `const`, `readonly`, `static`, `nullable (?)`, `default`
+- [ ] Toán tử: số học, so sánh, logic, bitwise (`& | ^ ~ << >>`), `??`, `?.`, `?:`
+- [ ] Câu lệnh điều khiển: `if/else`, `switch` (kể cả switch expression), `for`, `foreach`, `while`, `do-while`, `break`, `continue`, `return`
+- [ ] Phương thức: tham số mặc định, `ref`, `out`, `in`, `params`, named argument, expression-bodied member, local function
+- [ ] Property (`get; set;`), auto-property, indexer
+- [ ] Constructor, static constructor, object initializer
 
-**Tổng quan tháng:** 4 tuần ≈ 47 giờ · Boss cuối tháng: **Hình nhân Anime trong căn phòng khối**
+### 1.2 OOP ⭐
+- [ ] Encapsulation: `public / private / protected / internal`
+- [ ] Inheritance (kế thừa), `virtual`, `override`, `base`, `abstract`, `sealed`
+- [ ] Polymorphism (đa hình)
+- [ ] Interface (`IDamageable`, `IInteractable`, `IPoolable`…)
+- [ ] Composition over Inheritance (tư duy Component của Unity)
+- [ ] Abstract class vs Interface — khi nào dùng cái nào
+- [ ] `partial class`, `static class`, extension method
 
-| Tuần | Chủ đề | Khối lượng ★ chính | Gate cuối tuần |
-|---|---|---|---|
-| **1** | Làm chủ bảng vẽ & kiểm soát nét | 90 nét thẳng · 72 elip · 80 nét thon · 12 vật vẽ viền | ≥ 14/20 nét đạt Level 2+ · ≥ 7/10 elip mượt · ≥ 4/5 nét thon |
-| **2** | Hình khối 3D & phối cảnh | 57 hộp · 27 trụ · 14 cầu · 10 vật thật · 5 props | ≥ 70% hộp có cạnh song song hội tụ đúng (lệch ≤ 5°) |
-| **3** | Ánh sáng & giá trị trên hình khối | 10 cầu · 8 hộp · 4 trụ · 12 thumbnail bóng đổ · 9 bài cel · 4 tĩnh vật · 10 đầu trống | ≥ 80% mục ✅ ở Mini-test |
-| **4** | Cầu nối: đầu Loomis, gesture & hình nhân → **Boss** | 44 đầu · 35 gesture · 15 cặp ngực–chậu · 8 hình nhân · Boss | ≥ 70/100 điểm Boss |
+### 1.3 Generic & Collection ⭐
+- [ ] `List<T>`, `T[]`, `Dictionary<K,V>`, `HashSet<T>`, `Queue<T>`, `Stack<T>`, `LinkedList<T>`, `SortedList`, `SortedDictionary`, `PriorityQueue<TElement,TPriority>` (.NET 6+/Unity 2021.2+ chưa chắc có → tự cài Heap)
+- [ ] Generic method / class, ràng buộc `where T : class, new()`, `where T : MonoBehaviour`
+- [ ] `IEnumerable`, `IEnumerator`, `yield return`
+- [ ] LINQ: `Where`, `Select`, `OrderBy`, `First`, `Any`, `All`, `ToList`, `GroupBy` (⚠ tạo rác GC — tránh dùng trong `Update`)
 
----
+### 1.4 Delegate, Event, Lambda ⭐
+- [ ] `delegate`, `Action`, `Action<T>`, `Func<T,R>`, `Predicate<T>`
+- [ ] `event` và `+=`, `-=` (nhớ unsubscribe trong `OnDisable/OnDestroy`)
+- [ ] `UnityEvent`, `UnityEvent<T>` (hiện trong Inspector)
+- [ ] Lambda `x => x * 2`, closure (cẩn thận bắt biến trong vòng lặp)
 
-### TUẦN 1 — Làm chủ bảng vẽ & kiểm soát nét
+### 1.5 Bất đồng bộ ⭐⭐
+- [ ] Coroutine: `StartCoroutine`, `StopCoroutine`, `yield return null`, `WaitForSeconds`, `WaitForSecondsRealtime`, `WaitForFixedUpdate`, `WaitForEndOfFrame`, `WaitUntil`, `WaitWhile`
+- [ ] `async/await`, `Task`, `Task.Delay` (lưu ý Unity main thread), `Awaitable` (Unity 2023+), **UniTask** (thư viện)
+- [ ] `CancellationToken` (huỷ task khi object bị destroy)
+- [ ] Thread, `lock`, `ConcurrentQueue` (khi cần chạy nền), C# Job System
 
-**Chủ đề trọng tâm:** biến bảng Wacom thành "cánh tay nối dài": vẽ nét thẳng, nét cong, elip và nét thon một cách tự tin, *trước khi* vẽ bất cứ thứ gì có tên gọi.
-
-**Thời lượng:** 7 buổi ≈ 11h35' · Lý thuyết ≈ 2h25' (21%) · Thực hành ≈ 9h10' (79%)
-
-#### 📘 Kiến thức lý thuyết cần nắm (≈ 20%)
-
-- **L1 — Setup đúng ngay từ đầu** *(Buổi 1)*
-  - *Wacom:* mở **Wacom Center → chọn thiết bị → Mapping → bật Force proportions**. Nếu tắt, vòng tròn bị méo thành elip vì tỷ lệ bảng khác tỷ lệ màn hình. (Bảng có màn hình: bỏ qua mục này, nhưng hãy hiệu chỉnh nếu nét lệch khỏi đầu bút.)
-  - *Độ nhạy lực (Windows):* CSP → **File > Pen Pressure Settings** → hộp "Adjust pen pressure": vẽ vài nét nhẹ–mạnh rồi chỉnh đường cong sao cho lực nhẹ ra nét mảnh, lực mạnh ra nét dày. Nếu không nhận lực: **File > Preferences (Ctrl+K) > Tablet**, đổi giữa *WinTab* và *Tablet PC (Windows Ink)* rồi thử lại.
-  - *Canvas/bút:* A4 ngang 3508×2480 px, 300 dpi, Color; bút Pencil hoặc G-pen cỡ **4–6 px**; **Stabilization 0–5** khi luyện (đừng "làm mượt giả": mục tiêu là luyện tay).
-  - *Điều hướng canvas (Windows):* **Space + kéo** = di chuyển · **Shift + Space + kéo** = xoay · **Ctrl + Space + click** = phóng to.
-- **L2 — Ghosting method** *(Buổi 2)*: 3 pha: ① đặt 2 điểm A–B ② *ghost*: di chuyển bút lơ lửng sát mặt bảng từ A→B 2–3 lần ③ hạ bút vẽ **1 nét** trong 1–2 giây, không sửa. Mắt nhìn điểm đích, không nhìn đầu bút. (Phương pháp của Drawabox.)
-- **L3 — Ba bậc chất lượng nét** *(tự chấm; theo Drawabox)*: **Level 1** = mượt nhưng lệch hướng · **Level 2** = thẳng, mượt, đúng hướng nhưng thừa/thiếu ở 1–2 đầu · **Level 3** = thẳng, mượt và bắt đầu/kết thúc đúng 2 điểm. Mục tiêu tuần: ≥ 70% nét đạt Level 2 trở lên.
-- **L4 — Vẽ bằng vai & khuỷu:** nét dài (≥ 1/3 chiều rộng canvas) cần *một chuyển động liền* từ vai/khuỷu; cổ tay chỉ dành cho nét ngắn. Nếu thấy mình chỉ dùng được cổ tay, hãy vẽ nét dài hơn hoặc phóng canvas lên.
-- **L5 — Elip = hình tròn nhìn nghiêng:** có 2 trục (dài, ngắn); **độ mở** = trục ngắn / trục dài (0% = đường thẳng, 100% = hình tròn). Mọi elip, dù nghiêng thế nào, phải có **hai đầu tròn** (không nhọn như quả chanh). Kỹ thuật: ghost 2–3 vòng trên không → hạ bút vẽ 2 vòng liền → nhấc bút.
-- **L6 — Nét thon 入り抜き (iri-nuki):** áp lực nhẹ → mạnh → nhẹ; đầu và cuối nét thon dần. Line art anime: nét **dày** ở viền ngoài, chỗ chồng lấn, phía có bóng; nét **mảnh** ở chi tiết bên trong, phía sáng; hình khép kín, các nét gặp nhau không hở, không thừa.
-- **L7 — Tư duy luyện tập:** (1) *tự tin quan trọng hơn chính xác* (nét lệch 2 px nhưng dứt khoát tốt hơn nét "đúng" mà run); (2) *số lượng có chủ đích*: 30 nét/trang × 3 trang mới đủ để não học; (3) *không xóa*: nét sai giữ nguyên, vẽ nét mới.
-- **L8 — Đo bằng mắt** *(Buổi 6)*: ① vẽ **khung bao** (bounding box) trước ② tìm 3–5 điểm mốc (cao nhất, thấp nhất, trái nhất, phải nhất) ③ so tỷ lệ rộng/cao bằng cán bút hoặc ngón tay đưa ra trước mặt.
-
-#### 🛠 Thực hành (≈ 80%) — 7 buổi
-
-**Buổi 1 — Setup & đo đầu vào (110')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **L1, L7**: đọc và làm theo phần setup | — | — |
-| 30' | Setup Wacom (Force proportions), áp lực nét, CSP (canvas, bút 4–6 px, Stabilization 0–5), tạo thư mục + Sổ tiến bộ | 1 lần | Vẽ 1 vòng tròn lớn không bị méo thành elip; 1 nét thể hiện ≥ 3 độ dày rõ rệt chỉ bằng lực tay |
-| 30' | ★ **Baseline** (không tham khảo): (a) mặt anime chính diện (b) toàn thân đứng (c) 1 hộp + 1 trụ | 3 × 10' | Không chấm điểm. Lưu `W01_B1_baseline_a/b/c.png` để so sánh ở Tuần 4, 12, 24 |
-| 20' | Khởi động tự do: tập nét ngẫu nhiên (thẳng, cong, vòng tròn) để quen cảm giác bút | 2 trang | Mắt nhìn màn hình, không nhìn bảng |
-| 10' | Rà soát + Sổ tiến bộ #1 | — | 1 điều học được + 1 điều thấy khó |
-
-**Buổi 2 — Nét thẳng (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **L2, L3, L4** | — | — |
-| 45' | ★ **Ghosted lines:** chấm 2 điểm A–B (dài 1/3–2/3 chiều rộng canvas), ghost 3 lần, vẽ **1 nét ≤ 2 giây** | 3 trang × 30 nét = **90 nét** (15'/trang) | Trang 1: ≥ 50% nét đạt Level 2+; **trang 3: ≥ 70%** (tự chấm 10 nét mẫu/trang) |
-| 20' | **Superimposed lines:** chọn 2 điểm, vẽ chồng **5 nét liên tiếp** trên cùng một đường (mỗi nét đều ghost trước) | 2 trang × 8 cụm = 16 cụm | 5 nét chồng khít: độ tách ở giữa đoạn ≤ ~5% chiều dài nét |
-| 10' | **Nét cong:** nối 2 điểm bằng cung C và S (ghost) | 20 cung C + 20 cung S | Cong đều, không "gãy" giữa chừng |
-| 5' | Rà soát | — | — |
-
-**Buổi 3 — Elip (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **L5** | — | — |
-| 30' | ★ **Bảng elip:** mỗi trang 4 hàng × 6 elip; hàng 1 tròn, hàng 2 ≈ 3:2, hàng 3 ≈ 2:1, hàng 4 ≈ 4:1. Elip rộng ≈ 1/8 chiều rộng canvas | 3 trang × 24 = **72 elip** (10'/trang) | ≥ 70% elip khép kín, hai đầu tròn (không nhọn), không "ria" |
-| 20' | **Elip trong khung:** vẽ ô vuông/hình bình hành nghiêng (ghost) rồi nội tiếp elip chạm trung điểm 4 cạnh | 2 trang × 10 ô = 20 | Elip chạm ≥ 3/4 trung điểm ở ≥ 70% số ô |
-| 20' | **Ống (tube):** 1 trục thẳng/cong nhẹ + 5–6 elip dọc trục, độ mở tăng dần | 10 ống | Trục ngắn của elip trùng trục ống; độ mở thay đổi đều |
-| 10' | Rà soát: khoanh 5 elip tệ nhất, ghi nguyên nhân | 5 elip | Mỗi elip 1 nguyên nhân |
-
-**Buổi 4 — Nét thon & nét "anime" (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **L6** | — | — |
-| 10' | WU: 10 nét thẳng + 10 elip (ghost) | — | — |
-| 25' | ★ **Nét thon:** bắt đầu mảnh → dày → mảnh | 2 trang × 40 nét = **80 nét** (10 ngắn, 20 vừa, 10 dài mỗi trang) | ≥ 70% nét thon rõ cả hai đầu, không "đuôi cá" gãy |
-| 20' | **Hình khép kín bằng nét thon:** tròn, vuông, lá, giọt nước, trái tim, ngôi sao... (~1' mỗi hình) | 20 hình | ≥ 80% hình khép kín, khe hở ≤ 1 độ dày nét |
-| 20' | **Phân tích nét:** chọn 3 line art/trang manga (official art), mở ở Sub View; trên layer phủ tô đỏ ≥ 5 chỗ nét dày, tô xanh ≥ 5 chỗ nét mảnh; viết quy tắc rút ra (chỉ để học) | 3 tranh | Mỗi tranh rút ≥ 2 quy tắc (ví dụ: "nét dày ở phía bóng") |
-| 5' | Rà soát | — | — |
-
-**Buổi 5 — Phối hợp tay–mắt & điều khiển canvas (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 15' | Lý thuyết: xoay canvas (Shift+Space+kéo), phóng (Ctrl+Space+click), vẽ theo hướng tay thoải mái; gán Express Key (Undo, Space) nếu bảng có phím | — | — |
-| 10' | WU | — | — |
-| 30' | ★ **Xoay-canvas drill:** với mỗi nét/cung, xoay canvas để kéo bút theo hướng dễ và ổn định nhất (thường là kéo về phía thân), rồi ghost và vẽ | 2 trang × 30 = **60 nét/cung** | ≥ 70% đạt Level 2+; nét ngang/dọc/chéo không chênh nhau quá 20% |
-| 20' | **Hoa văn kiểm soát:** lưới 10×10 chấm nối bằng nét thẳng (ngang, dọc, chéo), xoắn ốc, zigzag, sóng | 3 trang | Khoảng cách giữa các nét song song đều (±10%) |
-| 20' | **Nước rút:** 30 nét thẳng trong 90 giây (vẫn ghost 1 lần) | 2 lượt | Giữ ≥ 50% nét đạt Level 2+ ở tốc độ cao |
-| 5' | Rà soát | — | — |
-
-**Buổi 6 — Quan sát & vẽ viền bằng nét tự tin (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 15' | Lý thuyết **L8** | — | — |
-| 10' | WU | — | — |
-| 60' | ★ **Vẽ viền 12 vật quen thuộc** từ ảnh/vật thật (cốc, quả táo, chai nước, giày, sách, điện thoại, tai nghe, kéo, chìa khóa, đèn bàn, ba lô, cây bút), mỗi vật 5': 1' khung bao + mốc, 4' viền bằng nét tự tin | 12 vật | Phủ ảnh 30% lên bài vẽ: sai số tỷ lệ tổng thể ≤ 10%; ≤ 3 nét sửa/vật |
-| 10' | Phủ ảnh, đánh dấu lỗi bằng nét đỏ, ghi lỗi chính mỗi bài | 12 bài | Mỗi bài 1 lỗi chính |
-| 5' | Rà soát | — | — |
-
-**Buổi 7 — Gate tuần 1 + Style Lab #0 + vẽ tự do (85')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 12' | ★ **Mini-test (có đồng hồ):** 20 nét thẳng/2' · 10 elip (3 độ mở)/3' · 5 nét thon/2' · 3 vòng tròn tự do/1' (cộng ~4' chuyển trang) | 1 bài | Chấm ở dòng dưới |
-| 13' | **Tự chấm Gate:** đếm nét Level 2+, elip mượt, nét thon; đo độ tròn bằng 2 đường kính vuông góc | — | **≥ 14/20** nét L2+ · **≥ 7/10** elip mượt · **≥ 4/5** nét thon · ≥ 1/3 vòng tròn có 2 đường kính chênh ≤ 15% |
-| 35' | **Style Lab #0 — Moodboard:** lưu 30 ảnh (minh họa anime/manga, nhân vật, key visual, bảng màu) khiến bạn nghĩ "mình muốn vẽ như thế này" (Pinterest, PureRef hoặc Sub View của CSP). Dưới mỗi ảnh ghi 1 dòng: thích **nét / hình dạng / màu / cảm xúc** nào | 30 ảnh | 30 dòng ghi chú + gạch chân 3 từ khóa lặp lại nhiều nhất (ví dụ "mềm", "tương phản mạnh", "pastel") |
-| 25' | **Vẽ tự do thưởng:** vẽ gì cũng được, không chấm điểm, không tham chiếu; chỉ áp dụng *một* điều vừa học (nét thon hoặc sự dứt khoát) | 1 bài | Lưu lại để so với Baseline |
-
-#### ⚠️ Lỗi sai kinh điển & cách khắc phục
-
-| Lỗi | Nguyên nhân | Cách khắc phục |
-|---|---|---|
-| **Nét "râu ria"** (nhiều nét ngắn chắp vá) hoặc nét run | Vẽ bằng cổ tay; sợ sai nên rón rén; Stabilization quá cao gây trễ rồi tự sửa | Ghost 3 lần → **1 nét ≤ 2 giây**, nhìn điểm đích. Cấm Undo > 3 lần. **Bài sửa (10'):** 2 trang Superimposed lines với bút to 8–10 px |
-| **Hình méo, elip bị bẹp, nét không ra đúng chỗ tay đặt** | Chưa bật Force proportions; nhìn bảng thay vì màn hình | Bật **Force proportions** (Wacom Center > Mapping); chỉ nhìn màn hình. **Bài sửa (5'):** nối 20 chấm rải ngẫu nhiên bằng nét thẳng mà không nhìn tay |
-| **Vẽ quá chậm và zoom 300%** để "cho đẹp" | Cầu toàn; zoom lớn biến nét dài thành nét ngắn, mất cảm giác chuyển động tay | Đặt timer 2'/nét-trang; quay về zoom **Fit**. Nét lệch vẫn giữ, vẽ nét mới thay vì xóa. **Bài sửa (10'):** 30 nét thẳng trong 90 giây |
-
-**🚪 Gate Tuần 1:** đạt các mục ở Buổi 7 → sang Tuần 2. Chưa đạt → thay WU của 5 buổi tiếp theo bằng bài yếu nhất (nét thẳng hoặc elip), vẫn đi tiếp.
+### 1.6 Khác ⭐⭐
+- [ ] Attribute: `[SerializeField]`, `[Header]`, `[Tooltip]`, `[Range]`, `[Space]`, `[HideInInspector]`, `[System.Serializable]`, `[RequireComponent]`, `[DisallowMultipleComponent]`, `[ExecuteInEditMode]`/`[ExecuteAlways]`, `[CreateAssetMenu]`, `[ContextMenu]`, `[FormerlySerializedAs]`, `[SerializeReference]`
+- [ ] Reflection (cơ bản), `System.Type`, `typeof`, `GetType()`
+- [ ] Namespace, assembly definition (`.asmdef`) để rút ngắn thời gian compile
+- [ ] Exception handling `try/catch/finally`, `using`
+- [ ] `string`: `StringBuilder`, string interpolation `$""`, `string.Format`, `Split`, `Join`
+- [ ] `System.Random` vs `UnityEngine.Random` (seed!)
+- [ ] `DateTime`, `TimeSpan`, `Stopwatch`
+- [ ] `System.IO`: `File`, `Directory`, `Path`, `StreamReader/Writer`
 
 ---
 
-### TUẦN 2 — Hình khối 3D & phối cảnh
-
-**Chủ đề trọng tâm:** mọi vật là tổ hợp của hộp, trụ, cầu, nón, và mọi khối phải "đứng" được trong không gian. Đây là bộ ngôn ngữ để sau này dựng đầu, thân, quần áo và hậu cảnh.
-
-**Thời lượng:** 7 buổi ≈ 11h25' · Lý thuyết ≈ 2h10' (19%) · Thực hành ≈ 9h15' (81%)
-
-#### 📘 Kiến thức lý thuyết cần nắm (≈ 20%)
-
-- **R1 — Bốn khối gốc:** **hộp** (thân, ngực, vali, nhà) · **trụ** (cổ, tay, chân, ống) · **cầu** (đầu, khớp) · **nón** (mũ, lọn tóc, váy xòe). Mọi vật = tổ hợp các khối này.
-- **R2 — Draw through (vẽ xuyên):** vẽ cả cạnh/elip bị khuất để buộc não nghĩ 3D. Cạnh khuất vẽ mảnh hoặc để ở layer riêng.
-- **R3 — Đường chân trời (HL) = tầm mắt người xem.** Vật cao hơn HL → thấy mặt dưới; thấp hơn HL → thấy mặt trên; ngang HL → mặt phẳng ngang dẹt thành 1 đường thẳng.
-- **R4 — Điểm tụ (VP) nằm trên HL;** các cạnh song song (không song song với mặt tranh) hội tụ về cùng 1 VP.
-  - **1 điểm:** hộp quay mặt thẳng về người xem, các cạnh sâu hội tụ vào 1 VP.
-  - **2 điểm:** hộp xoay góc, nhìn vào cạnh gần nhất; cạnh dọc vẫn thẳng đứng.
-  - **3 điểm:** nhìn từ rất cao/rất thấp; cạnh dọc cũng hội tụ.
-- **R5 — Y-method:** vẽ chữ **Y** (3 cạnh gần người xem nhất; góc giữa các nhánh ≥ 90°), rồi thêm từng cạnh một; mỗi cạnh mới phải hướng về VP đã được "ngầm định" bởi cạnh cùng bộ. Cạnh càng nhiều, VP càng rõ. (Phương pháp của Drawabox.)
-- **R6 — Elip trong phối cảnh:** trục ngắn của elip trùng trục trụ; elip **càng gần HL càng hẹp, càng xa HL càng mở**; hai đầu elip luôn tròn.
-- **R7 — Đường cắt & chồng lấn:** đường cắt ngang (xích đạo, kinh tuyến) quấn quanh khối cho thấy bề mặt cong; chồng lấn (A che B) cho thấy độ sâu; nét ở chỗ chồng lấn vẽ dày hơn.
-- **R8 — Dựng vật 3 bước:** ① khối chính ② chia nhỏ (cắt, trừ, cộng khối phụ) ③ viền và chi tiết. Dựng ở layer **Construction** (mờ 20–30%), viền ở layer **Line**.
-- **Công cụ CSP:** `Layer > Ruler/Frame > Create Perspective Ruler` → chọn 1, 2 hoặc 3 điểm. Dùng làm **thước kiểm tra** *sau khi* đã tự vẽ tay, không dùng để vẽ thay.
-
-#### 🛠 Thực hành (≈ 80%) — 7 buổi
-
-**Buổi 1 — Hộp bằng Y-method (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **R1, R2, R5** | — | — |
-| 10' | WU: 10 nét thẳng + 10 elip + 5 nét thon | — | — |
-| 45' | ★ **Hộp Y-method (draw through)**, xoay ngẫu nhiên, ~1,5' mỗi hộp | **30 hộp** | ≥ 18/30 hộp có cả 3 bộ cạnh *hội tụ nhẹ* (không bộ nào phân kỳ; tránh song song tuyệt đối) |
-| 15' | **Kiểm tra:** chọn 10 hộp, kéo dài mỗi bộ 2 cạnh bằng nét đỏ ở layer riêng | 10 hộp | Các cạnh cùng bộ gặp nhau ở phía xa, không xòe ra |
-| 10' | Khoanh 5 hộp tệ nhất, ghi nguyên nhân + Sổ tiến bộ | 5 hộp | Mỗi hộp 1 nguyên nhân |
-
-**Buổi 2 — Đường chân trời, 1 điểm & 2 điểm (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **R3, R4** | — | — |
-| 10' | WU | — | — |
-| 25' | ★ **1 điểm:** đặt HL + 1 VP; vẽ hộp ở nhiều vị trí (trên/ngang/dưới HL; trái/phải VP), freehand | **12 hộp** | Cạnh sâu hướng về VP, lệch ≤ 5° so với thước |
-| 30' | ★ **2 điểm:** HL + 2 VP đặt xa nhau (ngoài mép canvas); hộp cao/thấp/ngang HL, freehand | **15 hộp** | ≥ 70% cạnh lệch ≤ 5° so với đường dẫn |
-| 10' | Tạo Perspective Ruler 1 điểm và 2 điểm (`Layer > Ruler/Frame > Create Perspective Ruler`), phủ lên để kiểm 27 hộp, đánh dấu lỗi | 27 hộp | Ghi tỷ lệ đạt vào Sổ tiến bộ |
-| 5' | Rà soát | — | — |
-
-**Buổi 3 — Trụ & elip trong phối cảnh (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **R6** | — | — |
-| 10' | WU | — | — |
-| 30' | ★ **Trụ nội tiếp hộp:** vẽ hộp 2 điểm, nội tiếp elip trên 2 mặt đối diện rồi nối 2 cạnh bên | **15 trụ** (2') | Trục ngắn elip trùng trục trụ ở ≥ 70%; hai đầu elip tròn |
-| 25' | ★ **Trụ tự do** ở nhiều hướng (đứng, nằm, nghiêng): vẽ trục trước → 2 elip → 2 cạnh bên | **12 trụ** (2') | Elip xa HL mở hơn elip gần HL ở ≥ 8/12 trụ |
-| 10' | **Ống uốn:** chuỗi 4–5 đoạn trụ nối nhau (nền móng cho tay/chân) | 6 ống | Các elip nối liền, đường viền không gãy |
-| 5' | Rà soát | — | — |
-
-**Buổi 4 — Cầu, nón & khối kết hợp (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 15' | Lý thuyết **R7** | — | — |
-| 10' | WU | — | — |
-| 30' | ★ **Cầu có đường cắt:** vòng tròn + xích đạo + kinh tuyến (elip), xoay cầu 4 hướng | **14 cầu** (~2') | Vòng tròn gần tròn (hai đường kính chênh ≤ 10%); xích đạo vuông góc kinh tuyến |
-| 15' | **Cầu nội tiếp hộp:** vẽ hộp 2 điểm rồi đặt cầu chạm 6 mặt | 6 bài | Cầu chạm mặt hộp ở trung điểm |
-| 15' | **Nón & nón cụt** (mũ, ly, chụp đèn) | 10 | Đáy là elip; đỉnh nằm trên trục |
-| 10' | **Khối kết hợp** (người tuyết, tháp, đèn bàn): ≥ 3 khối, draw through | 5 bài | Khối chồng lấn đúng, nét dày ở chồng lấn |
-| 5' | Rà soát | — | — |
-
-**Buổi 5 — Quan sát: từ vật thật đến khối (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **R8** | — | — |
-| 10' | WU | — | — |
-| 60' | ★ **Dựng 10 vật thật** (cốc, sách, hộp khăn giấy, quả bóng, ly hình nón, đèn bàn, chai, giày, ba lô, tai nghe), mỗi vật 6': 1' tìm khối chính + 2' dựng khối (Construction) + 3' viền (Line) | **10 vật** | Phủ ảnh 30%: sai tỷ lệ ≤ 10%; thấy rõ draw through ở ≥ 7/10 bài |
-| 5' | Khoanh lỗi, ghi nguyên nhân | 10 bài | Mỗi bài 1 lỗi chính |
-| 5' | Rà soát | — | — |
-
-**Buổi 6 — Props "anime hóa" (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 15' | Lý thuyết: **giản lược kiểu anime** (bỏ ~30–40% đường, bo góc có chủ đích, nét đậm ở viền ngoài); xem 3 prop trong tranh anime/manga và đếm số nét | 3 tranh | Ghi 2 điều anime đã giản lược |
-| 10' | WU | — | — |
-| 60' | ★ **5 props × 12':** cặp sách học sinh (hộp bo), giày thể thao (nêm + hộp), tai nghe chụp tai (nửa vành + trụ), hộp cơm bento (hộp + nắp), ô cán dài (trụ dài + cong). Mỗi prop: dựng khối → viền sạch (nét thon) → giản lược | **5 props** | Nhận ra ngay khi tô đen (silhouette); đúng phối cảnh; có đậm–nhạt nét |
-| 10' | **Prop memory:** vẽ lại 3 prop từ trí nhớ bằng cùng cách dựng khối (3 × 3') | 3 | Nhận ra được; tỷ lệ cơ bản đúng |
-| 5' | Rà soát | — | — |
-
-**Buổi 7 — Gate tuần 2 + Style Lab #1 + vẽ tự do (85')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 40' | ★ **Mini-test:** tĩnh vật 5 khối (hộp, trụ, cầu, nón, cốc) trong phối cảnh 2 điểm; HL + 2 VP, draw through, có đậm–nhạt nét | 1 bài | Chấm ở dòng dưới |
-| 10' | **Tự chấm Gate** bằng Perspective Ruler | — | **≥ 70%** cạnh song song hội tụ (lệch ≤ 5°) · elip đúng trục ≥ 70% · chồng lấn đúng · làm trong ≤ 40' |
-| 20' | **Style Lab #1:** chọn 3 minh họa trong moodboard; mỗi tranh đếm số nét, ghi *shape language* chủ đạo (tròn/vuông/nhọn) và 1 dòng "mình thích cách họ giản lược ở chỗ nào" | 3 tranh | 3 dòng nhận xét, 3 shape language |
-| 15' | **Vẽ tự do thưởng** (không chấm điểm) | 1 bài | — |
-
-#### ⚠️ Lỗi sai kinh điển & cách khắc phục
-
-| Lỗi | Nguyên nhân | Cách khắc phục |
-|---|---|---|
-| **Hộp "phẳng/méo":** cạnh song song không hội tụ (nhìn như hộp isometric) hoặc phân kỳ (mặt xa to hơn mặt gần) | Vẽ từng cạnh độc lập, không nghĩ tới điểm tụ | Dùng **Y-method**: mỗi cạnh mới hướng về VP của bộ cạnh đó; vẽ cả cạnh khuất. **Bài sửa (10'):** 10 hộp chỉ vẽ 3 cạnh chữ Y + 3 cạnh khuất, rồi kiểm bằng Perspective Ruler |
-| **Elip trụ sai trục:** elip không vuông góc với trục trụ, đầu nhọn như quả chanh, elip đáy và elip đỉnh cùng độ mở | Không vẽ trục trước; vẽ elip theo cảm giác | Vẽ **trục trước**; trục ngắn của elip nằm trên trục; elip xa HL mở hơn. **Bài sửa (10'):** 8 trụ dựng từ khung hộp (elip nội tiếp) |
-| **Khối "dẹt" như tờ giấy cắt:** không có chiều sâu | Không có đường cắt bao quanh khối, không chồng lấn, nét đều nhau | Thêm **đường cắt ngang** quấn quanh khối; cho khối chồng lấn nhau; **nét dày ở chồng lấn**. **Bài sửa (10'):** 8 cầu có xích đạo + kinh tuyến |
-
-**🚪 Gate Tuần 2:** đạt các mục ở Buổi 7 → sang Tuần 3. Chưa đạt → thay WU của 5 buổi sau bằng 5 hộp Y-method + 5 trụ.
-
----
-
-### TUẦN 3 — Ánh sáng & giá trị trên hình khối
-
-**Chủ đề trọng tâm:** hình khối chỉ "thành 3D" khi có ánh sáng. Tuần này luyện *value* (sáng–tối) bằng thang xám, rồi rút gọn nó thành cel shading, tức cách anime đơn giản hóa ánh sáng. Màu sắc để dành cho Tháng 5: value đúng trước, màu sau.
-
-**Thời lượng:** 7 buổi ≈ 11h25' · Lý thuyết ≈ 2h15' (20%) · Thực hành ≈ 9h10' (80%)
-
-#### 📘 Kiến thức lý thuyết cần nắm (≈ 20%)
-
-- **S1 — 5 thành phần ánh sáng trên khối:**
-  ① **Light** (vùng sáng; có highlight nếu bề mặt bóng) ② **Halftone** (trung gian, nơi bề mặt bắt đầu quay khỏi nguồn sáng) ③ **Core shadow** (vùng tối nhất *trên* khối, nằm *bên trong* khối chứ không sát mép) ④ **Reflected light** (phản quang từ bề mặt xung quanh; **tối hơn halftone**, sáng hơn core shadow một chút) ⑤ **Cast shadow** (bóng đổ lên mặt khác; đậm nhất ở chỗ vật tiếp xúc).
-- **S2 — Value quan trọng hơn màu:** dùng thang 9 bậc (trắng → đen). **Squint test:** nheo mắt hoặc thu nhỏ canvas còn ~10%; nếu hình vẫn đọc được thì value ổn.
-- **S3 — Mặt phẳng = giá trị phẳng; mặt cong = chuyển dần:** hộp có 3 mặt = 3 giá trị khác nhau, mỗi mặt đều phẳng; cầu/trụ có gradient + core shadow; nón cong theo một chiều.
-- **S4 — Hướng sáng & bóng đổ:** bóng ngược hướng ánh sáng; hình bóng đổ = hình chiếu của vật lên mặt nhận bóng. Ánh sáng song song (mặt trời) → bóng song song; đèn điểm → bóng tỏa ra. **Cách dựng bóng:** ① vẽ mũi tên ánh sáng ② từ đỉnh vật kẻ tia theo hướng sáng tới mặt đất ③ nối các điểm chạm → hình bóng.
-- **S5 — Cạnh bóng:** *sắc* ở chỗ tiếp xúc và khi nguồn sáng nhỏ; *mềm* khi bóng xa vật hoặc nguồn sáng lớn. Anime dùng cạnh sắc gần như toàn bộ.
-- **S6 — Cel shading (bóng kiểu anime) = rút gọn giá trị** thành 2–3 mảng phẳng: Base / Shadow (/ Deep shadow). Hình dạng bóng **bám theo khối** (cong theo khối tròn, thẳng theo khối hộp); mép bóng sắc và gọn.
-- **S7 — Chất liệu:** nhám (matte) → không có highlight rõ; bóng (glossy) → highlight sắc, nhỏ, theo hướng sáng.
-- **S8 — Quy trình CSP không phá hủy (non-destructive):** layer **Base** (xám) → layer **Shade** bật **Clip at Layer Below** (nút trong palette Layer) + chế độ **Multiply** → vẽ bóng bằng bút cạnh sắc hoặc công cụ **Fill > Lasso fill**; bật/tắt Shade để so sánh. Bóng mềm: Airbrush hoặc Gradient.
-
-#### 🛠 Thực hành (≈ 80%) — 7 buổi
-
-**Buổi 1 — Thang value & bóng 5 thành phần trên khối cầu (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **S1, S2** | — | — |
-| 10' | WU | — | — |
-| 10' | **Thang value:** tô phẳng 9 ô xám từ trắng → đen | 3 dải × 9 ô | 9 ô phân biệt rõ khi thu nhỏ canvas 25% |
-| 50' | ★ **Cầu 5 thành phần:** nguồn sáng trên-trái, chỉ dùng xám, ~5'/cầu | **10 cầu** | Phản quang tối hơn halftone, sáng hơn core shadow; core shadow nằm trong khối (hình lưỡi liềm cong theo cầu); bóng đổ đúng hướng, đậm nhất ở chỗ tiếp xúc |
-| 10' | **Squint test:** thu nhỏ 10 cầu còn 10%, ghi lỗi | 10 cầu | ≥ 7/10 cầu còn đọc được khối ở 10% |
-
-**Buổi 2 — Hộp, trụ, nón (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 10' | WU | — | — |
-| 20' | Lý thuyết **S3** | — | — |
-| 40' | ★ **Hộp:** xoay đa dạng; ánh sáng từ 3 hướng (trên-trái, trên-phải, trước-trên); mỗi mặt 1 giá trị phẳng + bóng đổ (5'/hộp) | **8 hộp** | 3 mặt = 3 giá trị khác nhau, không gradient nhầm trên mặt phẳng; mặt hướng sáng nhất sáng nhất; bóng đổ đúng hướng |
-| 20' | **Trụ:** 5'/trụ | 4 trụ | Gradient theo chiều rộng; core shadow là dải dọc không sát mép; bóng đổ kéo dài đúng hướng |
-| 5' | **Nón:** 2,5'/nón | 2 nón | Gradient theo thân nón; bóng đổ đúng hướng |
-| 5' | Rà soát | — | — |
-
-**Buổi 3 — Bóng đổ & hướng sáng (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 10' | WU | — | — |
-| 20' | Lý thuyết **S4, S5** | — | — |
-| 60' | ★ **Thumbnail bóng đổ:** mỗi khung vuông chứa 1 hộp + 1 trụ + 1 cầu; mỗi khung một hướng sáng khác (trái, phải, trước, sau, trên cao, đèn điểm); vẽ mũi tên ánh sáng ở góc; 5'/khung (6 khung/trang A4 ngang) | **12 khung** | 100% bóng đổ cùng hướng trong từng khung; hình bóng khớp silhouette của vật; bóng đậm nhất ở chỗ tiếp xúc |
-| 10' | **Kiểm tra:** kẻ tia sáng từ đỉnh vật xuống mặt đất ở 4 khung ngẫu nhiên | 4 khung | Tia song song (ánh sáng mặt trời) khớp với hình bóng đã vẽ |
-
-**Buổi 4 — Cel shading (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 10' | WU | — | — |
-| 20' | Lý thuyết **S6, S8** + thao tác CSP: tạo layer Base/Shade, bật Clip at Layer Below + Multiply, thử Fill > Lasso fill | — | Tạo được Shade clipped, bật/tắt được |
-| 45' | ★ **3 kiểu bóng trên cùng bộ 3 khối** (hộp, trụ, cầu): (A) mềm 5 giá trị (B) cel 3 giá trị (C) cel 2 giá trị | **9 bài** (5'/bài) | Bản C: mép bóng gọn, không răng cưa, bám khối; layer Shade tắt/bật được |
-| 20' | **Phân tích hình dạng bóng:** chọn 3 minh họa anime (official art), thu nhỏ còn ~400 px, trên layer mới tô 2 mảng sáng/tối theo kiểu nheo mắt (chỉ để học) | 3 tranh | Tìm ≥ 2 quy tắc hình dạng bóng mỗi tranh (ví dụ: bóng dưới mái tóc, dưới cằm) |
-| 5' | Rà soát | — | — |
-
-**Buổi 5 — Tĩnh vật thật có đổ bóng (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 10' | WU | — | — |
-| 20' | Lý thuyết **S7** + dựng setup: 1 đèn bàn (hoặc 1 cửa sổ) trong phòng tối, nền trắng/xám | — | Chỉ có **1 nguồn sáng** rõ ràng |
-| 64' | ★ **4 tĩnh vật × 16'** (xám, ≤ 5 giá trị): ① cốc trắng + sách ② quả trứng/quả bóng + khăn ③ chai thủy tinh/chai bóng + hộp ④ bát + 2 quả | **4 bài** | Thu nhỏ 10% vẫn đọc được; ≤ 5 giá trị; nguồn sáng nhất quán; cạnh sắc ở bóng đổ, mềm ở gradient |
-| 6' | Rà soát: lật canvas, thu nhỏ, ghi 1 lỗi/bài | 4 bài | — |
-
-**Buổi 6 — "Đầu trống" có bóng (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 10' | WU | — | — |
-| 15' | Lý thuyết: đầu = quả cầu + mặt phẳng bên + khối mũi hình nêm; vị trí bóng: dưới tóc mái, dưới cằm xuống cổ, dưới nêm mũi | — | — |
-| 65' | ★ **"Đầu trống"** (cầu + hàm đơn giản + nêm mũi; *không* vẽ mắt/miệng), 10 hướng sáng khác nhau, cel 2 giá trị (~6,5'/đầu) | **10 đầu** | Bóng bám theo cầu; có bóng dưới cằm; bóng nêm mũi đúng hướng; mép bóng gọn |
-| 10' | Ghép 10 đầu vào 1 trang; chọn 3 hướng sáng "đọc khối rõ nhất" và ghi lý do | 3 đầu | 3 dòng nhận xét |
-
-**Buổi 7 — Gate tuần 3 + Style Lab #2 + vẽ tự do (85')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 40' | ★ **Mini-test:** cảnh 3 vật (hộp, trụ, cầu) + góc tường–sàn, 1 nguồn sáng; làm 2 phiên bản cạnh nhau: mềm 5 giá trị và cel 2 giá trị | 1 bài (2 bản) | Chấm ở dòng dưới |
-| 10' | **Tự chấm Gate (5 mục):** nguồn sáng nhất quán · core shadow nằm trong khối · phản quang đúng giá trị · bóng đổ đúng hướng · bản cel gọn | — | **≥ 4/5 mục** (80%) |
-| 20' | **Style Lab #2:** chọn 5 minh họa trong moodboard, chuyển xám (`Layer > New Correction Layer > Hue/Saturation/Luminosity`, Saturation −100; bản không có New Correction Layer dùng `Edit > Tonal Correction`); tìm vùng tối nhất/sáng nhất; ghi "mình thích kiểu tương phản nào?" | 5 tranh | 3 nhận xét về cấu trúc sáng–tối |
-| 15' | **Vẽ tự do thưởng** | 1 bài | — |
-
-> **Lưu ý CSP:** `New Correction Layer` thuộc nhóm tính năng PRO/EX. Hue/Saturation/Luminosity không dùng được nếu canvas ở chế độ Monochrome/Gray, vì vậy canvas luyện tập nên để **Color**.
-
-#### ⚠️ Lỗi sai kinh điển & cách khắc phục
-
-| Lỗi | Nguyên nhân | Cách khắc phục |
-|---|---|---|
-| **Core shadow sát mép / viền tối bao quanh khối; phản quang sáng như vùng sáng** → khối dẹt như cắt giấy | Nhầm "bóng" với "viền tối"; không phân biệt phản quang và vùng sáng | Core shadow nằm *bên trong* khối, cách mép một dải phản quang; **phản quang luôn tối hơn halftone**. **Bài sửa (10'):** 3 cầu chỉ làm 3 vùng: sáng, core shadow, phản quang |
-| **Hướng sáng lộn xộn:** bóng đổ của các vật chỉ nhiều hướng | Không xác định nguồn sáng; vẽ bóng theo cảm giác từng vật | Vẽ **mũi tên ánh sáng** ở góc canvas; dựng bóng bằng tia từ đỉnh vật xuống mặt đất; thêm 1 vật mới thì bóng của nó cũng phải theo hướng đó. **Bài sửa (10'):** 4 khung chỉ 1 hướng sáng |
-| **Làm mờ (airbrush) toàn bộ hoặc dùng đen/trắng thuần** → mất hình dạng bóng, tranh bẩn hoặc phẳng | Sợ mép cứng; không có kế hoạch giá trị | **Thiết kế hình dạng bóng bằng mép sắc trước**; chỉ làm mềm ở chỗ chuyển dần của khối cong; dùng dải xám ~15–85% cho thân khối, để dành đen/trắng thuần cho điểm nhấn. **Bài sửa (10'):** 2 cầu cel 2 giá trị với mép bóng sắc |
-
-**🚪 Gate Tuần 3:** đạt ≥ 4/5 mục ở Buổi 7 → sang Tuần 4. Chưa đạt → thay WU của 5 buổi tiếp theo bằng 2 cầu + 2 hộp có bóng đổ.
-
----
-
-### TUẦN 4 — Cầu nối: đầu Loomis, gesture & hình nhân → BOSS 1
-
-**Chủ đề trọng tâm:** đưa 3 tuần hình khối + ánh sáng sang con người: quả cầu thành **đầu** (Loomis), đường cong thành **dáng** (gesture), hộp–trụ thành **hình nhân** (mannequin). Buổi 6–7 là Boss tháng. Khuôn mặt chi tiết *chưa* vẽ trong tuần này.
-
-**Thời lượng:** 7 buổi ≈ 12h40' · Lý thuyết ≈ 2h20' (18%) · Thực hành ≈ 10h20' (82%)
-
-#### 📘 Kiến thức lý thuyết cần nắm (≈ 20%)
-
-**Đầu (phương pháp Loomis)**
-
-- **H1 — Dựng đầu:** ① quả cầu = hộp sọ ② vát 2 mặt bên → mặt phẳng elip (cao ≈ 2/3 đường kính cầu) ③ đường dọc + đường ngang chia mặt phẳng bên làm 4 phần: **đường dọc = nơi hàm bắt đầu; đường ngang = đường lông mày (brow line)**; đỉnh/đáy elip chỉ **chân tóc** và **đáy mũi** ④ gắn hàm: bắt đầu từ brow line, mép sau hàm xuất phát từ tâm elip.
-- **H2 — Chia 3 đều:** chân tóc → lông mày → đáy mũi → cằm: ba khoảng bằng nhau. **Anime hóa:** giữ sọ tròn, *rút ngắn* khoảng mũi→cằm, hàm nhỏ/nhọn, mắt đặt thấp hơn một chút → gương mặt trẻ (Tháng 2 làm kỹ).
-- **H3 — Quay & cúi/ngửa:** quay trái/phải = đổi bề rộng elip mặt bên (quay về phía người xem → elip hẹp lại; quay đi → rộng ra). **Cúi** (thấy đỉnh đầu) → các đường ngang (brow, mũi) cong dạng **∪**; **ngửa** (thấy dưới cằm) → cong dạng **∩**.
-- **H4 — 5 góc đầu cần luyện:** chính diện · 3/4 · ngang (profile) · cúi · ngửa.
-
-**Gesture & dáng**
-
-- **H5 — Line of action:** 1 đường cong chảy suốt cột sống và chân trụ (chữ C, S hoặc thẳng), vẽ trong **5 giây đầu**. Nếu chỉ nhìn đường này mà không đọc được dáng thì dáng yếu.
-- **H6 — 3 khối chuyển động:** đầu, ngực (ribcage), chậu (pelvis). Ngực và chậu **nghiêng ngược chiều** (contrapposto) → dáng sống động; chân trụ nằm dưới trọng tâm.
-- **H7 — Silhouette:** dáng tốt đọc được khi tô đen.
-
-**Hình nhân & tỷ lệ**
-
-- **H8 — Đơn giản hóa cơ thể:** ngực = quả trứng/hộp bo (cao ≈ **1,5 đầu**); chậu = hộp/bát (cao ≈ **1 đầu**, từ eo đến đáy mông); cột sống = đường cong nối 2 khối; cổ = trụ gắn vào *sau* sọ; chi = trụ; khớp = cầu; bàn tay = hộp dẹt ("găng tay"); bàn chân = nêm.
-- **H9 — Tỷ lệ anime 7 đầu** (mốc tham khảo, sai số ±0,25 đầu): cằm = 1 · vai ≈ 1,3 · eo ≈ 2,8–3 · háng ≈ 3,5 (giữa thân) · gối ≈ 5 · bàn chân = 7; **khuỷu ≈ ngang eo; cổ tay ≈ ngang háng.** (Anime thường kéo chân dài hơn: sẽ tinh chỉnh ở Tháng 3.)
-- **H10 — Thang đầu:** mỗi bài vẽ 1 thanh dọc chia 7 đoạn (đơn vị đầu) bên cạnh hình để kiểm tra sau khi vẽ.
-
-#### 🛠 Thực hành (≈ 80%) — 7 buổi
-
-**Buổi 1 — Đầu Loomis: chính diện & 3/4 (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 25' | Lý thuyết **H1, H2:** xem phần dựng đầu của Proko (*How to Draw the Head from Any Angle*), vừa xem vừa vẽ theo | — | Viết lại 5 bước dựng đầu bằng lời của bạn |
-| 10' | WU | — | — |
-| 30' | ★ **Đầu chính diện:** cầu → vát 2 mặt bên → đường giữa + brow line → chân tóc/đáy mũi/cằm (chia 3) → hàm | **10 đầu** × 3' | Cầu tròn (2 đường kính chênh ≤ 10%); 2 mặt bên đối xứng; hàm gắn đúng điểm |
-| 30' | ★ **Đầu 3/4** (5 quay trái, 5 quay phải): elip mặt bên hẹp/rộng đúng phía; đường giữa cong quanh cầu | **10 đầu** × 3' | Elip mặt bên nằm đúng phía; 3 khoảng chia quấn quanh khối |
-| 5' | Rà soát | — | — |
-
-**Buổi 2 — Cúi, ngửa, ngang & anime hóa hàm (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **H3, H4** + giản lược kiểu anime | — | — |
-| 10' | WU | — | — |
-| 35' | ★ **Đầu cúi 6 + ngửa 6 + ngang (profile) 6** (~2'/đầu) | **18 đầu** | Đường ngang cong đúng chiều (∪ khi cúi, ∩ khi ngửa) ở ≥ 70% đầu; profile: sọ tròn + hàm đúng chỗ |
-| 25' | **Anime hóa hàm:** "đầu trống" với 3 kiểu hàm (tròn / vuông / nhọn) × 2 góc | 6 đầu × 4' | Ba kiểu hàm khác nhau rõ; vẫn khớp cấu trúc Loomis |
-| 10' | Ghép 6 đầu thành 1 trang, ghi 3 nhận xét về kiểu hàm hợp gu bạn | 6 đầu | 3 dòng nhận xét |
-
-**Buổi 3 — Gesture & line of action (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 25' | Lý thuyết **H5–H7:** đọc phần *line of action* trên Line of Action + xem 1 video gesture (Proko hoặc Chommang) | — | Ghi 3 quy tắc |
-| 10' | WU | — | — |
-| 35' | ★ **Gesture từ ảnh pose** (Line of Action): 20 × 30 giây (chỉ nét action + 3 khối thô) · 10 × 1 phút (thêm cột sống và chi) · 5 × 2 phút (thêm khớp, hướng bàn tay/chân) | **35 gesture** | Mỗi gesture có nét action liền mạch; dáng đọc được ở silhouette; ≥ 70% không đối xứng cứng |
-| 20' | **Phân tích:** 3 key visual/trang manga hành động; trên layer phủ vẽ nét action + 3 khối bằng màu (chỉ để học) | 3 tranh | Nét action đi qua cột sống và chân trụ |
-| 10' | **Gesture → anime:** thumbnail pose anime hóa (2'/cái) | 5 thumbnail | Dáng đọc được ở silhouette |
-
-**Buổi 4 — Hình nhân: ngực & chậu ở 5 góc (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 25' | Lý thuyết **H8** | — | — |
-| 10' | WU thay bằng 10 gesture × 30 giây | 10 | — |
-| 55' | ★ **Cặp ngực–chậu ở 5 góc:** chính diện · 3/4 trước · ngang · 3/4 sau · sau lưng; mỗi góc 3 cặp với độ nghiêng/xoắn khác nhau (~3,5'/cặp) | **15 cặp** | Ngực và chậu nghiêng khác nhau ở ≥ 10/15 cặp; chiều cao ngực ≈ 1,5 đầu, chậu ≈ 1 đầu (±20%) |
-| 5' | Khoanh lỗi, ghi nguyên nhân | 5 cặp | Mỗi cặp 1 nguyên nhân |
-| 5' | Rà soát | — | — |
-
-**Buổi 5 — Hình nhân toàn thân & tỷ lệ 7 đầu (100')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 20' | Lý thuyết **H9, H10** | — | — |
-| 5' | WU rút gọn: 10 nét thẳng + 5 elip | — | — |
-| 65' | ★ **Hình nhân toàn thân:** đầu Loomis + ngực + chậu + cột sống + chi (trụ) + khớp (cầu) + bàn tay hộp + bàn chân nêm; tham chiếu Line of Action (pose 5 phút) (~8'/hình) | **8 hình nhân** | Có nét action; ngực–chậu nghiêng ngược chiều; tổng cao 7 ± 0,5 đầu; khuỷu ≈ eo, cổ tay ≈ háng |
-| 5' | Vẽ thang 7 đầu bên cạnh 3 hình nhân và đo | 3 hình | Ghi sai số từng mốc |
-| 5' | Rà soát | — | — |
-
-**Buổi 6 — 👹 BOSS 1, phần 1: dựng hình & phối cảnh (110')** *(đề bài và checklist ở Phần 3)*
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 15' | Đọc đề Boss. Chuẩn bị: canvas A4 dọc 2480×3508 px; **bật ghi timelapse** (`File > Timelapse > Record timelapse`, hoặc chọn ngay ở hộp New); chọn 1 pose 3/4 từ Line of Action; tạo layer Construction / Line / Base / Shade | — | Canvas và layer sẵn sàng |
-| 10' | 3 thumbnail bố cục (3'/cái) rồi chọn 1 | 3 | Chọn bằng lý do, ghi 1 dòng |
-| 35' | **Dựng hình nhân** (layer Construction): nét action → 3 khối → cột sống → chi → khớp → tay/chân; đầu theo Loomis ở góc 3/4 | 1 hình | Đạt các mục B1–B5 trong checklist |
-| 35' | **Dựng môi trường khối** (phối cảnh 2 điểm): sàn + góc tường, 1 hộp lớn, 1 trụ, 1 cầu; HL ngang ngực nhân vật | 1 cảnh | Đạt các mục C1–C4 |
-| 15' | **Kiểm tra:** lật canvas (`View > Rotate/Flip > Flip Horizontal`), sửa lỗi cân đối; kiểm HL/VP bằng Perspective Ruler | 1 lần | Không còn lỗi nghiêm trọng |
-
-**Buổi 7 — 👹 BOSS 1, phần 2: ánh sáng, line art & chấm điểm (150')**
-
-| Phút | Hạng mục | Số lượng | ✅ Tiêu chí đạt |
-|---|---|---|---|
-| 10' | Chốt nguồn sáng, vẽ mũi tên ánh sáng; kiểm value tổng bằng squint test | — | Mũi tên sáng hiện trên canvas |
-| 40' | **Line art sạch** (layer Line): nét thon, dày ở viền ngoài/chồng lấn/chỗ tiếp đất; giữ Construction mờ ở layer riêng | 1 bài | Đạt các mục A1–A4 |
-| 40' | **Shading mềm 5 giá trị** (Base xám + Shade, Clip at Layer Below, Multiply) cho nhân vật và khối; bóng đổ cho *tất cả* vật | 1 bài | Đạt các mục D1–D4 |
-| 15' | **Bản cel 2 giá trị:** nhân bản canvas, thay bóng mềm bằng 2 mảng sáng/tối gọn | 1 bản | Đạt mục D5 |
-| 10' | **Xuất file:** PNG + .clip; xuất timelapse (menu `File > Timelapse`) | 3 file | Có đủ 3 file ở Phần 3 |
-| 25' | **Tự chấm** bằng checklist (0 / 2,5 / 5 điểm mỗi mục); đặt Baseline Tuần 1 cạnh Boss | 1 bài | Ghi ≥ 5 điểm tiến bộ so với Baseline |
-| 10' | **Style Journal #3** + chọn 3 ưu tiên cho Tháng 2 | — | Trả lời 5 câu hỏi ở Phần 3 |
-
-#### ⚠️ Lỗi sai kinh điển & cách khắc phục
-
-| Lỗi | Nguyên nhân | Cách khắc phục |
-|---|---|---|
-| **Gesture cứng đờ, đối xứng; vẽ chi tiết đầu/mặt trước** | Nhìn "vật" thay vì nhìn "chuyển động"; sợ dáng "xấu" | 5 giây đầu chỉ **1 nét line of action** (C/S), rồi 3 khối; cấm vẽ chi tiết mặt trong gesture 30 giây. **Bài sửa (10'):** 20 gesture × 30 giây chỉ nét action + 3 khối |
-| **Đầu "quả trứng phẳng":** thiếu mặt phẳng bên, hàm gắn sai chỗ (quá dài/quá thấp) | Vẽ đường viền thay vì dựng khối | Luôn theo thứ tự cầu → vát mặt bên → đường giữa + brow → hàm bắt đầu từ brow, mép sau hàm từ tâm elip → chia 3. **Bài sửa (10'):** 5 đầu 3/4 chỉ dựng, không thêm chi tiết |
-| **Hình nhân "ống khói":** ngực và chậu thẳng hàng, không xoay/nghiêng ngược chiều; tay chân dài ngắn bất hợp lý | Vẽ cơ thể như một khối liền; không đo tỷ lệ | Ngực và chậu **nghiêng ngược chiều**; kiểm bằng thang 7 đầu (khuỷu ≈ eo, cổ tay ≈ háng). **Bài sửa (10'):** 3 hình nhân đứng có contrapposto, vẽ thang đầu bên cạnh |
-
-**🚪 Gate Tuần 4 = Boss 1** (≥ 70/100). Quy tắc xử lý kết quả ở Phần 3.
-
----
-
-## PHẦN 3 — MILESTONE BOSS THÁNG 1
-
-### 👹 BOSS 1 — "Hình nhân Anime trong căn phòng khối"
-
-**Mục đích:** kiểm tra cùng lúc 4 trụ cột của Tháng 1: **nét tự tin · hình khối 3D · phối cảnh · ánh sáng**, cộng với cầu nối đầu Loomis + hình nhân.
-
-**Đề bài:** vẽ 1 **hình nhân anime cao 7 đầu**, đứng tư thế 3/4, dồn trọng lượng lên một chân (contrapposto), trong một **căn phòng khối** (sàn + góc tường) có 1 hộp lớn, 1 trụ và 1 cầu. Chỉ có **một nguồn sáng**. Làm 2 phiên bản đổ bóng: **mềm 5 giá trị** và **cel 2 giá trị**.
-
-**Ràng buộc:**
-
-- Canvas A4 dọc 2480×3508 px, 300 dpi; chỉ dùng thang xám. Thời gian: **110' + 150' = 4h20'** (được vượt tối đa 30%, ghi lại thời gian thật).
-- Hình nhân dựng từ khối: đầu Loomis (cầu + mặt phẳng bên + brow/đáy mũi/cằm), ngực và chậu là 2 khối, chi = trụ, khớp = cầu, bàn tay/chân = khối đơn giản. **Không vẽ mắt/mũi/miệng, không vẽ quần áo.**
-- Phối cảnh 2 điểm: HL ngang ngực nhân vật; mọi khối dùng chung 2 VP. Dựng freehand trước, chỉ dùng Perspective Ruler để *kiểm tra*.
-- Không tham chiếu khi dựng đầu (được dùng ảnh pose cho dáng).
-
-**Sản phẩm nộp** (lưu vào `Anime_Roadmap/M1/Boss1/`):
-
-1. `Boss1_main.png` — bản mềm 5 giá trị, đủ line art
-2. `Boss1_cel.png` — bản cel 2 giá trị
-3. `Boss1_construction.png` — layer dựng hình hiện rõ
-4. Timelapse hoặc ≥ 5 ảnh chụp các bước
-5. Bảng tự chấm dưới đây + ảnh Baseline (Tuần 1) đặt cạnh Boss
-
-### ✅ Checklist tự chấm (100 điểm)
-
-Mỗi mục chỉ có 3 mức: **0** (không có/sai rõ) · **2,5** (đạt một phần) · **5** (đạt).
-
-| Mã | Tiêu chí (đạt = 5 điểm) | Cách kiểm tra | Điểm của bạn |
-|---|---|---|---|
-| **A. Nét (20 điểm)** | | | |
-| A1 | ≥ 80% nét dài vẽ bằng 1 nét liền, không "râu ria"/chắp vá | Đếm trên 10 nét dài ngẫu nhiên | |
-| A2 | Elip (khớp, trụ, đáy) khép kín, hai đầu tròn | Phóng 100%, kiểm 5 elip | |
-| A3 | Line art có đậm–nhạt: dày ở viền ngoài/chồng lấn/tiếp đất, mảnh ở chi tiết trong; nét thon ở đầu–cuối | So sánh 3 vùng | |
-| A4 | Layer sạch: Construction (mờ) tách khỏi Line; không còn nét thừa | Tắt/bật layer | |
-| **B. Cấu trúc hình nhân (25 điểm)** | | | |
-| B1 | Đầu dựng Loomis đúng góc 3/4: cầu tròn, mặt phẳng bên đúng phía, brow/đáy mũi/cằm chia đều | Nhìn layer Construction | |
-| B2 | Ngực và chậu là 2 khối riêng, nghiêng ngược chiều (contrapposto) | Kẻ 2 đường ngang qua vai và hông: không song song | |
-| B3 | Có line of action rõ; dáng đọc được ở silhouette | Tô đen toàn bộ hình nhân | |
-| B4 | Tỷ lệ 7 ± 0,5 đầu; khuỷu ≈ eo; cổ tay ≈ háng | Vẽ thang 7 đầu bên cạnh | |
-| B5 | Chi là trụ có khớp cầu; chồng lấn làm rõ chiều sâu; bàn tay/chân là khối đơn giản | Nhìn layer Construction | |
-| **C. Phối cảnh (20 điểm)** | | | |
-| C1 | HL rõ ràng; tầm mắt nhân vật khớp HL | Kẻ đường HL | |
-| C2 | Hộp/trụ/sàn hội tụ về 2 VP (lệch ≤ 5°) | Phủ Perspective Ruler | |
-| C3 | Elip của trụ đúng độ mở theo khoảng cách tới HL | So 2 elip trên/dưới | |
-| C4 | Tỷ lệ nhân vật–khối hợp lý; chân nhân vật "chạm" sàn nhờ bóng tiếp đất | Nhìn bóng dưới chân | |
-| **D. Ánh sáng (25 điểm)** | | | |
-| D1 | 1 nguồn sáng duy nhất, có mũi tên, nhất quán toàn tranh | Nhìn 3 vật bất kỳ | |
-| D2 | Core shadow nằm trong khối, không có viền tối bao quanh mép | Phóng vào cầu và đầu | |
-| D3 | Phản quang tối hơn halftone, sáng hơn core shadow | Dùng eyedropper so 3 vùng | |
-| D4 | Bóng đổ đúng hướng và hình dạng cho **tất cả** vật + hình nhân; đậm nhất ở chỗ tiếp xúc | Kẻ tia sáng kiểm 3 vật | |
-| D5 | Bản cel 2 giá trị: mép bóng gọn, bám khối; layer Shade (Clip at Layer Below) bật/tắt được | Tắt layer Shade | |
-| **E. Quy trình (10 điểm)** | | | |
-| E1 | Có timelapse hoặc ≥ 5 ảnh chụp bước; layer đặt tên rõ ràng | Mở file | |
-| E2 | Đặt cạnh Baseline: ghi ≥ 5 điểm tiến bộ + 3 ưu tiên cho Tháng 2 | Đọc ghi chú | |
-
-**Tổng: ____ / 100**
-
-### 🔍 Cách chấm khách quan
-
-1. **Để bài nghỉ 24 giờ** rồi mới chấm (mắt hết "quen mặt").
-2. **Lật canvas ngang** (`View > Rotate/Flip > Flip Horizontal`) và thu nhỏ 25% trước khi chấm.
-3. Nhờ 1 người (hoặc đăng lên nhóm vẽ cho người mới, ví dụ r/learnart; đọc quy định từng nhóm) góp ý *theo đúng checklist*. Nếu điểm chênh với tự chấm > 10, xem lại mục chênh nhiều nhất.
-
-### 🎯 Thang kết quả & việc cần làm
-
-| Điểm | Nhận định | Việc cần làm |
-|---|---|---|
-| **85–100** | Xuất sắc | Sang Tháng 2. Có thể chuyển sang chế độ B (nhanh) nếu còn sức |
-| **70–84** | Đạt | Sang Tháng 2; lấy 2 mục thấp điểm nhất làm WU thêm trong 5 buổi đầu Tháng 2 |
-| **55–69** | Đạt có điều kiện | Sửa 2 mục thấp nhất trên bản copy trong 2–3 ngày (làm lại phần đó + 1 bài ★ liên quan), rồi chấm lại các mục đó |
-| **< 55** | Chưa đạt | **Tuần đệm 5 ngày:** làm lại ★ của tuần chứa mục yếu (A → Tuần 1 · C → Tuần 2 · D → Tuần 3 · B → Tuần 4), rồi vẽ lại Boss rút gọn trong 1 buổi |
-
-### 🧭 Style Journal #3 (trả lời 5 câu, 10')
-
-1. Phần nào của Boss mình thích vẽ nhất? Phần nào chán nhất?
-2. Mình vô thức vẽ hình dạng nào nhiều nhất (tròn / vuông / nhọn)?
-3. Kiểu nét nào dễ chịu nhất (đều / thon / đậm viền)?
-4. Kiểu bóng nào thấy "đã mắt" nhất (mềm / cel)?
-5. 3 từ khóa trong moodboard còn đúng không? Thêm/bớt gì?
-
----
-
-## PHẦN 4 — KHO TÀI NGUYÊN THÁNG 1
-
-### 4.1 Cách dùng (để không "nghiện xem")
-
-- Mỗi tuần chọn **1 nguồn chính + 1 nguồn phụ**; mỗi buổi xem ≤ 20' và phải **dừng lại vẽ theo**.
-- Tạo playlist/thư mục `M1 – To practice`, thêm tối đa **5 video/tuần**.
-- Xem xong thì đóng video và làm bài ★ của tuần. Chỉ xem lại khi bài tập bị kẹt.
-
-### 4.2 Từ khóa tra cứu theo tuần
-
-| Tuần | Từ khóa tiếng Anh | Từ khóa tiếng Nhật |
-|---|---|---|
-| **1** — Nét & công cụ | `drawabox ghosted lines` · `ghosting method drawing exercise` · `superimposed lines drawabox` · `ellipse drawing warmup` · `Wacom force proportions` · `Clip Studio Paint pen pressure settings` · `Clip Studio Paint stabilization` | `線画 練習 まっすぐ 引き方` · `入り抜き 線 描き方` · `ペンタブ 線 ブレない 練習` · `クリスタ 筆圧 設定` · `クリスタ 手ブレ補正 設定` |
-| **2** — Khối & phối cảnh | `drawabox box challenge` · `Y method box drawing` · `draw through boxes` · `1 point 2 point perspective for beginners` · `horizon line eye level explained` · `cylinder ellipse perspective minor axis` · `Clip Studio Paint perspective ruler tutorial` | `パース 基礎 一点透視 二点透視` · `アイレベル パース とは` · `円柱 楕円 パース 描き方` · `クリスタ パース定規 使い方` · `立体 捉え方 デッサン 基礎` |
-| **3** — Ánh sáng | `form shading sphere light halftone core shadow reflected light cast shadow` · `value scale 9 step exercise` · `squint test value` · `cast shadow construction beginner` · `anime cel shading basics` · `Clip Studio Paint clipping mask multiply` | `陰影 つけ方 球体 デッサン` · `キャストシャドウ 描き方` · `アニメ塗り 影 の つけ方` · `クリスタ クリッピング 乗算 影` · `明暗 5段階 練習` |
-| **4** — Đầu & hình nhân | `Loomis method head from any angle` · `Loomis method anime` · `line of action gesture drawing` · `gesture drawing 30 seconds` · `ribcage pelvis box simplification` · `7 head figure proportion anime` · `contrapposto ribcage pelvis tilt` | `ルーミス法 頭 描き方` · `アタリ 球体 十字線 顔` · `動勢 ライン 描き方` · `クロッキー 30秒 練習` · `胸郭 骨盤 ブロック 簡略化 人体` · `デッサン人形 ポーズ` · `7頭身 バランス アニメ` |
-| **Style Lab** (cả tháng) | `shape language character design` · `how to find your art style` · `art style analysis deconstruct` | `絵柄 見つけ方` · `自分の絵柄 作り方` · `キャラデザ シルエット 形` |
-
-### 4.3 Kênh & khóa học nên theo trong Tháng 1
-
-| Nguồn | Dùng cho | Xem/làm gì (tìm theo tiêu đề) |
-|---|---|---|
-| **[Drawabox](https://drawabox.com)** (miễn phí) | Tuần 1–2 | *Lesson 1: Lines, Ellipses and Boxes*: ghosted lines, superimposed lines, ellipses, Y-method, 250 box challenge (kế hoạch này dùng bản rút gọn ≈ 57 hộp). Đây là nguồn chính cho nét và hình khối |
-| **[Proko](https://www.youtube.com/playlist?list=PLtG4P3lq8RHHMNwxuVk0IcGRtPGHi4vN9)** | Tuần 2–4 | Playlist *Drawing Basics*; bài **[How to Draw the Head from Any Angle](https://www.proko.com/course-lesson/how-to-draw-the-head-from-any-angle)** (Loomis) cho Tuần 4 |
-| **[Ctrl+Paint](https://www.ctrlpaint.com/library/)** (miễn phí) | Tuần 2–3 | *Constructive Form*; *Form, Value, and Light*; *Unpacking Value* (value và hình khối, không phụ thuộc phần mềm) |
-| **[Line of Action](https://line-of-action.com/)** (miễn phí) | Tuần 4 | Ảnh pose có hẹn giờ (30 giây/1 phút/2 phút) cho gesture; mục *Learn to draw* có bài tập line of action + 3 khối |
-| **[Naoki Saito](https://www.youtube.com/@saitonaoki2)** | Tuần 1, 3, 4 | *Line Art: Japanese Illustrator Teaches You How to Draw Line Art Perfectly!!* (T1) · *[Illustration Advice 120] ... How to Draw Shadows* (T3) · *Japanese Illustrator Teaches How To Draw Character Poses!* (T4). Nhiều video có tiêu đề tiếng Anh, bật phụ đề/dịch tự động |
-| **[Chommang](https://www.youtube.com/c/ChommangDrawing/videos)** | Tuần 4 (xem trước Tháng 2–3) | [Playlist Drawing Lessons](https://www.youtube.com/playlist?list=PLw-DUQrmxtyA2sM1HTzTOQU7dcHsiQWi1): *How to draw a human body for beginners / Gesture drawing* · *How to Draw a Body / Structural Drawing-1, 2, 3* · *Figure Drawing with Simple Shapes* |
-| **[hide channel](https://www.youtube.com/@hidechannel2)** (顔と体の描き方講座) | Tuần 4 (xem trước Tháng 3) | Series *Easy Croquis LV.0 / LV.1*: dựng cơ thể bằng hình khối đơn giản theo kiểu Nhật |
-| **Marc Brunet** (YouTube) | Tuần 1, 3 | *The Beginner's Guide to Digital Art* (làm quen công cụ) · *How to Draw Anything: the 7 fundamentals* (tổng quan) · *How to Color Your Drawings using cel shading* (xem trước Tuần 3). Dùng để hiểu quy trình, **không thay thế** bài tập nền tảng |
-
-### 4.4 Sách (mua bản chính hãng hoặc mượn thư viện)
-
-| Sách | Dùng cho |
+## 2. Nền tảng Unity Engine
+
+### 2.1 Khái niệm cốt lõi ⭐
+- [ ] **GameObject – Component – Transform** (kiến trúc Entity-Component)
+- [ ] **Prefab**: Prefab Variant, Nested Prefab, Override, Unpack, Instantiate lúc runtime
+- [ ] **Scene**, **Hierarchy**, **Inspector**, **Project**, **Game view**, **Scene view**
+- [ ] **Tag**, **Layer**, **Sorting Layer**, **Order in Layer**
+- [ ] **Asset**: Sprite, Texture, AudioClip, Material, AnimationClip, ScriptableObject
+- [ ] Transform: `position`, `localPosition`, `rotation`, `localRotation`, `localScale`, `parent`, `SetParent`, `Translate`, `Rotate`, `LookAt`, `TransformPoint`, `InverseTransformPoint`, `TransformDirection`
+- [ ] World space vs Local space vs Screen space vs Viewport space
+
+### 2.2 Vòng đời MonoBehaviour ⭐ (thứ tự gọi)
+```
+Awake()  →  OnEnable()  →  Start()
+  → [mỗi physics step]  FixedUpdate() → OnTriggerXXX2D / OnCollisionXXX2D
+  → [mỗi frame]         Update() → (Animation) → LateUpdate()
+  → OnBecameVisible / OnBecameInvisible
+  → OnGUI (IMGUI cũ)
+  → OnDisable() → OnDestroy()
+Khác: Reset(), OnValidate(), OnApplicationPause(), OnApplicationFocus(), OnApplicationQuit(), OnDrawGizmos(), OnDrawGizmosSelected()
+```
+- [ ] Khi nào dùng `Awake` (khởi tạo nội bộ) vs `Start` (tham chiếu tới object khác)
+- [ ] `Update` (logic/input) vs `FixedUpdate` (vật lý) vs `LateUpdate` (camera follow)
+- [ ] **Script Execution Order**
+
+### 2.3 Hàm API tối quan trọng ⭐
+| Nhóm | Hàm / Thuộc tính |
 |---|---|
-| Bert Dodson — *Keys to Drawing* | Tuần 1–3: nét, quan sát, ánh sáng bằng bài tập ngắn |
-| Ernest R. Norling — *Perspective Made Easy* | Tuần 2: phối cảnh 1/2/3 điểm |
-| Andrew Loomis — *Drawing the Head & Hands* | Tuần 4 và Tháng 2: dựng đầu theo Loomis |
-| Andrew Loomis — *Figure Drawing for All It's Worth* | Tháng 3: dựng cơ thể và hình nhân |
+| Component | `GetComponent<T>()`, `GetComponentInChildren<T>()`, `GetComponentInParent<T>()`, `TryGetComponent<T>(out var c)`, `AddComponent<T>()`, `GetComponents<T>()` |
+| Tìm object | `GameObject.Find`, `FindWithTag`, `FindGameObjectsWithTag`, `FindObjectOfType<T>` / `FindFirstObjectByType<T>` / `FindObjectsByType<T>` (⚠ chậm → cache) |
+| Tạo / Huỷ | `Instantiate(prefab, pos, rot, parent)`, `Destroy(obj, delay)`, `DestroyImmediate`, `SetActive(bool)`, `activeSelf`, `activeInHierarchy`, `enabled` |
+| Tồn tại | `if (obj)` / `obj != null` (Unity overload `==`), `ReferenceEquals` |
+| Thời gian | `Time.deltaTime`, `Time.fixedDeltaTime`, `Time.unscaledDeltaTime`, `Time.time`, `Time.realtimeSinceStartup`, `Time.timeScale`, `Time.frameCount`, `Application.targetFrameRate`, `QualitySettings.vSyncCount` |
+| So sánh | `CompareTag("Player")` (nhanh hơn `tag ==`) |
+| Gửi message | `SendMessage`, `BroadcastMessage` (chậm — nên tránh) |
+| Persist | `DontDestroyOnLoad(obj)` |
+| Khác | `Application.Quit()`, `Application.persistentDataPath`, `Application.platform`, `Application.isEditor`, `Screen.width/height`, `Screen.SetResolution`, `Cursor.visible`, `Cursor.lockState` |
+| Debug | `Debug.Log/LogWarning/LogError`, `Debug.DrawLine`, `Debug.DrawRay`, `Debug.Assert` |
 
-### 4.5 Tài liệu chính thức: Wacom & Clip Studio Paint
+### 2.4 ScriptableObject ⭐⭐
+- [ ] Dùng làm **data container** (stats nhân vật, item, enemy, level, skill)
+- [ ] Dùng làm **event channel** (SO Event Architecture), **runtime set**, **variable reference**
+- [ ] `[CreateAssetMenu(fileName="NewItem", menuName="Game/Item")]`
+- [ ] Lưu ý: thay đổi SO trong Editor bị lưu vĩnh viễn, trong build thì không → dùng bản copy `Instantiate(so)` cho runtime state
 
-- Wacom: [Force proportions](https://101.wacom.com/userhelp/en/ForceProportions_Full.htm) · [Mapping](https://101.wacom.com/userhelp/en/Mapping_Full.htm)
-- CSP: [Pen Pressure Settings](http://clip-studio.com/site/gd_en/csp/userguide/csp_userguide/500_menu/500_menu_file_penlv.htm) · [Perspective Rulers](https://help.clip-studio.com/en-us/manual_en/510_ruler/Perspective_Rulers.htm) · [Navigating the canvas (xoay/lật)](https://help.clip-studio.com/en-us/manual_en/270_canvas/Navigating_the_canvas.htm) · [Phím tắt khi thao tác](https://help.clip-studio.com/en-us/manual_en/780_shortcuts/Shortcuts_usable_during_operation.htm)
-- CSP: [Fill tool (Lasso fill)](https://help.clip-studio.com/en-us/manual_en/420_fill/Fill_Tool.htm) · [Clipping (Clip at Layer Below)](https://tips.clip-studio.com/en-us/articles/548) · [Tonal Correction](https://help.clip-studio.com/en-us/manual_en/390_filters/Tonal_Correction_Effects.htm) · [Timelapse](https://help.clip-studio.com/en-us/manual_en/210_file/Timelapse.htm)
-
-### 4.6 Xem trước các tháng sau (chưa cần xem ngay)
-
-| Tháng | Nguồn nên theo |
-|---|---|
-| **T2** Đầu, mặt, tóc | Chommang (*Face Drawing for Complete Beginners*, *How to draw faces from different angles*, *how to draw hair*) · Sinix Design (*Anatomy Quick Tips: Hair*) · Naoki Saito (video về làm gương mặt dễ thương hơn) · Proko (Loomis) |
-| **T3** Cơ thể, dáng | Chommang (Structural Drawing) · hide (Easy Croquis) · Proko (*Anatomy for Artists*) · Marc Brunet (*Drawing the Female Body*, *How to Draw Dynamic Poses*) |
-| **T4** Nếp gấp, thiết kế OC | Chommang (*Figure Drawing with Simple Shapes (Anatomy & Clothing Wrinkles)*) · hide (series dựng khối; có khóa trả phí trên Coloso, tùy chọn, hãy kiểm tra nội dung trên trang chính thức trước khi mua) |
-| **T5** Ánh sáng, màu | Ctrl+Paint (value, màu) · Marc Brunet (*How to Color Your Drawings like a Pro*, *Beginner's Guide to Coloring*) · Naoki Saito (*Illustration Advice*: bóng) |
-| **T6** Bố cục, hậu cảnh, hoàn thiện | Ctrl+Paint (*Principles of Design*, *Visual Hierarchy*, *Compositional Framing Elements*) · CSP Help (Perspective Ruler, 3D material) |
-
-### 4.7 Mẹo tra cứu
-
-- Thêm *for beginners*, *exercise*, *warmup*, *timelapse* vào từ khóa tiếng Anh để ra video có bài tập hoặc có quy trình.
-- Tìm tiếng Nhật: thêm `描き方` hoặc `イラスト`; bật phụ đề tự dịch của YouTube.
-- Ưu tiên nguồn có **bài tập kèm số lượng** (dừng lại vẽ theo được). Video chỉ "ngắm tranh đẹp" thì bỏ qua.
-- Danh sách video trên kênh thay đổi theo thời gian: nếu không thấy đúng tiêu đề, hãy tìm theo từ khóa ở mục 4.2.
+### 2.5 Project Settings quan trọng ⭐⭐
+- [ ] Physics 2D settings (Gravity, Layer Collision Matrix, Velocity Iterations, Queries Start In Colliders, Auto Sync Transforms)
+- [ ] Time (Fixed Timestep, Maximum Allowed Timestep)
+- [ ] Graphics / Quality / URP Asset
+- [ ] Input Manager / Input System
+- [ ] Player Settings (resolution, orientation, icon, scripting backend Mono vs IL2CPP, API level)
+- [ ] Tags & Layers, Sorting Layers
+- [ ] Sprite import: Pixels Per Unit, Filter Mode (Point cho pixel art), Compression, Mesh Type, Pivot, Sprite Mode (Single/Multiple), Slice (Automatic/Grid), 9-slice border
 
 ---
 
-## BƯỚC TIẾP THEO
+## 3. Toán học & Vector
 
-- **Bắt đầu ngay:** Tuần 1 – Buổi 1 (setup + Baseline, 110').
-- Khi bạn xác nhận hoặc nêu điều muốn chỉnh (tốc độ A/B/C, loại bảng Wacom, bản CSP, nhân vật thiên về nữ/nam/chibi...), Tháng 2 — **Đầu, Khuôn mặt & Tóc** — sẽ được triển khai đúng cấu trúc này: lý thuyết, 7 buổi có số lượng và tiêu chí, lỗi kinh điển, Boss "Head Sheet" và kho tài nguyên.
+### 3.1 Vector2 / Vector3 ⭐
+- [ ] `Vector2(x,y)`, `Vector2.zero/one/up/down/left/right`
+- [ ] `magnitude`, `sqrMagnitude` (rẻ hơn, dùng để so sánh khoảng cách)
+- [ ] `normalized`, `Normalize()`
+- [ ] `Vector2.Distance(a,b)`, `Vector2.Dot(a,b)`, `Vector2.Angle(a,b)`, `Vector2.SignedAngle(a,b)`, `Vector2.Perpendicular(v)`, `Vector2.Reflect(dir, normal)`, `Vector2.Scale`, `Vector2.ClampMagnitude`
+- [ ] `Vector2.Lerp`, `LerpUnclamped`, `MoveTowards`, `SmoothDamp`, `Vector2.Max/Min`
+- [ ] `Vector3.Cross`, `Vector3.Project`, `Vector3.ProjectOnPlane`, `Vector3.Slerp`, `Vector3.RotateTowards`
+- [ ] Chuyển đổi: `(Vector2)transform.position`, `new Vector3(v.x, v.y, 0)`
+- [ ] `Vector2Int`, `Vector3Int` (toạ độ lưới / tile)
 
+**Ý nghĩa thực tế**
+| Phép toán | Dùng để |
+|---|---|
+| `(target - self).normalized` | hướng tới mục tiêu |
+| `Dot(forward, toTarget) > cos(half FOV)` | kiểm tra mục tiêu trong tầm nhìn / phía trước |
+| `Dot(a, b)` = 0 | vuông góc |
+| `Cross.z` dấu | mục tiêu bên trái hay phải |
+| `Reflect` | đạn nảy, bóng nảy |
+| `Perpendicular` | né, strafe, pháp tuyến |
+
+### 3.2 Mathf ⭐
+- [ ] `Abs`, `Sign`, `Min`, `Max`, `Clamp`, `Clamp01`, `Floor`, `Ceil`, `Round`, `RoundToInt`, `FloorToInt`, `CeilToInt`
+- [ ] `Pow`, `Sqrt`, `Exp`, `Log`, `Log10`
+- [ ] `Sin`, `Cos`, `Tan`, `Asin`, `Acos`, `Atan`, `Atan2` (góc từ vector)
+- [ ] `Deg2Rad`, `Rad2Deg`, `PI`, `Infinity`, `Epsilon`
+- [ ] `Lerp`, `LerpAngle`, `InverseLerp`, `MoveTowards`, `MoveTowardsAngle`, `SmoothDamp`, `SmoothDampAngle`, `SmoothStep`
+- [ ] `PingPong`, `Repeat`, `DeltaAngle`
+- [ ] `Approximately` (so sánh float an toàn), `Mathf.Epsilon`
+- [ ] `Remap` (tự viết): `Mathf.Lerp(outMin, outMax, Mathf.InverseLerp(inMin, inMax, v))`
+
+### 3.3 Quaternion & Góc ⭐⭐
+- [ ] Góc từ vector: `float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;`
+- [ ] Quay sprite 2D: `transform.rotation = Quaternion.Euler(0, 0, angle);` hoặc `transform.eulerAngles`
+- [ ] `Quaternion.AngleAxis`, `Quaternion.LookRotation`, `Quaternion.Slerp`, `Quaternion.RotateTowards`, `Quaternion.Inverse`
+- [ ] Xoay vector: `Quaternion.Euler(0,0,θ) * Vector2`
+- [ ] Công thức xoay tay: `x' = x cosθ − y sinθ`, `y' = x sinθ + y cosθ`
+- [ ] `transform.right` (hướng +X sau xoay), `transform.up`
+- [ ] Gimbal lock (không quan trọng trong 2D nhưng nên biết)
+
+### 3.4 Interpolation & Easing ⭐⭐
+- [ ] Linear: `a + (b−a)t`
+- [ ] Lerp "trượt mượt" (exponential smoothing): `x = Lerp(x, target, 1 − Mathf.Exp(−k·dt))` (frame-rate independent)
+- [ ] SmoothStep: `3t² − 2t³`; SmootherStep: `6t⁵ − 15t⁴ + 10t³`
+- [ ] Easing: In/Out/InOut của Quad, Cubic, Quart, Quint, Sine, Expo, Circ, Back, Elastic, Bounce
+- [ ] `AnimationCurve.Evaluate(t)` — vẽ đường cong trong Inspector
+- [ ] **Bezier**: quadratic `(1−t)²P0 + 2(1−t)tP1 + t²P2`, cubic (4 điểm)
+- [ ] **Catmull-Rom spline**, Hermite spline, B-spline (đường đi mượt qua nhiều điểm)
+- [ ] Arc length parameterization (đi đều trên đường cong)
+
+### 3.5 Hình học & Va chạm toán học ⭐⭐
+- [ ] Điểm trong hình chữ nhật / hình tròn / đa giác (Ray casting point-in-polygon, winding number)
+- [ ] Khoảng cách điểm – đoạn thẳng, điểm – đường thẳng
+- [ ] Giao điểm đoạn – đoạn, đường – hình tròn, tia – AABB (slab method)
+- [ ] Diện tích đa giác (shoelace), tâm khối (centroid)
+- [ ] Convex hull (Graham scan, Andrew monotone chain, Jarvis march)
+- [ ] Triangulation: ear clipping, Delaunay (Bowyer–Watson); Voronoi
+- [ ] Toạ độ barycentric
+- [ ] Chuyển toạ độ: `Camera.main.ScreenToWorldPoint`, `WorldToScreenPoint`, `ViewportToWorldPoint`, `RectTransformUtility.ScreenPointToLocalPointInRectangle`
+- [ ] Isometric ↔ Cartesian: `isoX = x − y`, `isoY = (x + y)/2`; ngược lại `x = (isoX + 2·isoY)/2`, `y = (2·isoY − isoX)/2`
+- [ ] Hex grid: toạ độ axial/cube/offset, khoảng cách hex, hex ↔ pixel
+
+### 3.6 Xác suất & Ngẫu nhiên ⭐⭐
+- [ ] `Random.Range(int min, int maxExclusive)` / `Random.Range(float, float)` (max inclusive với float)
+- [ ] `Random.value`, `Random.insideUnitCircle`, `Random.onUnitSphere`, `Random.rotation`, `Random.ColorHSV`
+- [ ] `Random.InitState(seed)` → game tái lập được (daily seed, share seed)
+- [ ] **Weighted random** (roulette wheel): cộng dồn trọng số rồi chọn
+- [ ] **Fisher–Yates shuffle** (xáo bài)
+- [ ] Shuffle bag (không lặp ngẫu nhiên "xui")
+- [ ] Reservoir sampling
+- [ ] Alias method (weighted random O(1))
+- [ ] Phân phối: uniform, normal/Gaussian (Box–Muller), Poisson, geometric
+- [ ] Pity system (bảo hiểm gacha): xác suất tăng dần theo số lần xui
+- [ ] Noise: **Perlin Noise** (`Mathf.PerlinNoise`), Simplex, Value noise, Worley/Cellular, fBm (octaves, lacunarity, persistence), domain warping
+
+```csharp
+// Weighted random
+int PickWeighted(float[] w) {
+    float total = 0; foreach (var x in w) total += x;
+    float r = Random.value * total, acc = 0;
+    for (int i = 0; i < w.Length; i++) { acc += w[i]; if (r <= acc) return i; }
+    return w.Length - 1;
+}
+
+// Fisher–Yates
+void Shuffle<T>(IList<T> list) {
+    for (int i = list.Count - 1; i > 0; i--) {
+        int j = Random.Range(0, i + 1);
+        (list[i], list[j]) = (list[j], list[i]);
+    }
+}
+
+// Lerp mượt độc lập framerate
+current = Vector2.Lerp(current, target, 1f - Mathf.Exp(-speed * Time.deltaTime));
+```
+
+---
+
+## 4. Input (điều khiển)
+
+### 4.1 Input cũ (`UnityEngine.Input`) ⭐
+- [ ] `Input.GetAxis("Horizontal")` (có smoothing) vs `GetAxisRaw` (−1, 0, 1)
+- [ ] `GetKey`, `GetKeyDown`, `GetKeyUp`
+- [ ] `GetButton`, `GetButtonDown`, `GetButtonUp`
+- [ ] `Input.mousePosition`, `GetMouseButtonDown(0)`
+- [ ] Touch: `Input.touchCount`, `Input.GetTouch(i)`, `Touch.phase` (Began/Moved/Stationary/Ended/Canceled), `deltaPosition`, `fingerId`
+- [ ] `Input.acceleration`, `Input.gyro`
+- [ ] Joystick: `Input.GetJoystickNames`
+
+### 4.2 Input System mới (`UnityEngine.InputSystem`) ⭐⭐
+- [ ] **Input Actions asset**: Action Maps, Actions, Bindings, Control Schemes
+- [ ] Action types: Value, Button, Pass-Through
+- [ ] Interactions: Press, Hold, Tap, SlowTap, MultiTap; Processors: Normalize, Invert, Deadzone, Scale
+- [ ] `PlayerInput` component (Send Messages / Unity Events / C# Events / Invoke)
+- [ ] `InputAction.ReadValue<Vector2>()`, `.performed`, `.started`, `.canceled`, `WasPressedThisFrame()`, `IsPressed()`
+- [ ] Rebinding runtime: `PerformInteractiveRebinding`, lưu override bằng `SaveBindingOverridesAsJson`
+- [ ] Gamepad, Keyboard, Mouse, Touchscreen, `InputUser`, `PlayerInputManager` (local multiplayer)
+- [ ] On-Screen Stick / On-Screen Button (mobile)
+
+### 4.3 Kỹ thuật xử lý input trong game ⭐⭐
+- [ ] **Input buffering**: lưu lệnh nhấn trong X ms để thực thi khi nhân vật sẵn sàng (combo, jump buffer)
+- [ ] **Deadzone** cho analog stick: radial vs axial, rescale
+- [ ] Chuẩn hoá đường chéo: `input = Vector2.ClampMagnitude(input, 1)`
+- [ ] **Command pattern** cho input (replay, undo, rebinding)
+- [ ] Combo detection: chuỗi lệnh + timing window (state machine / trie)
+- [ ] Fighting game motion input (↓↘→ + P): lưu history 10–20 frame, so khớp pattern
+- [ ] Double tap / long press / swipe detect (touch): ngưỡng thời gian & khoảng cách
+- [ ] Virtual joystick (mobile): vector từ tâm → clamp → normalize
+- [ ] Drag & drop, click-to-move, select box (RTS), pinch-zoom, two-finger pan
+- [ ] Kiểm tra click lên UI: `EventSystem.current.IsPointerOverGameObject()`
+- [ ] Raycast từ chuột trong 2D: `Physics2D.Raycast(mouseWorld, Vector2.zero)` hoặc `OverlapPoint`
+
+```csharp
+// Input buffer + coyote time (khung)
+float jumpBufferTimer, coyoteTimer;
+const float JumpBuffer = 0.12f, Coyote = 0.1f;
+
+void Update() {
+    if (Input.GetButtonDown("Jump")) jumpBufferTimer = JumpBuffer; else jumpBufferTimer -= Time.deltaTime;
+    if (isGrounded) coyoteTimer = Coyote; else coyoteTimer -= Time.deltaTime;
+
+    if (jumpBufferTimer > 0 && coyoteTimer > 0) {
+        Jump();
+        jumpBufferTimer = coyoteTimer = 0;
+    }
+}
+```
+
+---
+
+## 5. Vật lý 2D & Va chạm
+
+### 5.1 Component vật lý 2D ⭐
+- [ ] **Rigidbody2D**: Body Type (Dynamic / Kinematic / Static), Mass, Linear Drag, Angular Drag, Gravity Scale, Collision Detection (Discrete / Continuous), Sleeping Mode, Interpolate (None/Interpolate/Extrapolate), Constraints (Freeze X/Y/Rotation)
+- [ ] **Collider2D**: `BoxCollider2D`, `CircleCollider2D`, `CapsuleCollider2D`, `PolygonCollider2D`, `EdgeCollider2D`, `CompositeCollider2D` (gộp tilemap collider)
+- [ ] `isTrigger`, `usedByComposite`, `usedByEffector`, `offset`, `size`
+- [ ] **PhysicsMaterial2D**: Friction, Bounciness
+- [ ] **Joints 2D**: `HingeJoint2D`, `SpringJoint2D`, `DistanceJoint2D`, `FixedJoint2D`, `SliderJoint2D`, `WheelJoint2D`, `TargetJoint2D`, `RelativeJoint2D`, `FrictionJoint2D`
+- [ ] **Effectors 2D**: `AreaEffector2D` (gió), `BuoyancyEffector2D` (nước), `PointEffector2D` (nam châm/vụ nổ), `PlatformEffector2D` (one-way platform), `SurfaceEffector2D` (băng chuyền)
+- [ ] **Physics2D settings**: Layer Collision Matrix, `Physics2D.gravity`, `Physics2D.IgnoreCollision`, `Physics2D.IgnoreLayerCollision`
+
+### 5.2 Điều khiển Rigidbody2D ⭐
+| Cách | Khi nào dùng |
+|---|---|
+| `rb.velocity` (Unity 6: `rb.linearVelocity`) | di chuyển kiểu arcade, kiểm soát hoàn toàn |
+| `rb.AddForce(f, ForceMode2D.Force/Impulse)` | di chuyển vật lý thực, nhảy bằng impulse, knockback |
+| `rb.MovePosition(pos)` | kinematic body / di chuyển có va chạm |
+| `rb.MoveRotation(angle)` | xoay |
+| `rb.position`, `rb.rotation` | set trực tiếp (teleport) |
+| `rb.AddTorque`, `angularVelocity` | quay |
+| `rb.Cast(dir, results, dist)` | dự đoán va chạm trước khi di chuyển (kinematic controller) |
+| `rb.GetContacts`, `GetContact`, `GetPointVelocity`, `GetRelativePoint` | tiếp xúc, tốc độ điểm |
+| `rb.simulated`, `rb.bodyType`, `rb.WakeUp/Sleep` | bật/tắt |
+
+- [ ] Chạy di chuyển vật lý trong `FixedUpdate`, đọc input trong `Update`
+- [ ] Không di chuyển Rigidbody bằng `transform.position` (làm hỏng interpolation/va chạm)
+- [ ] Gravity tuỳ biến: tăng gravity khi rơi (`fallMultiplier`), giảm khi buông phím nhảy (`lowJumpMultiplier`)
+
+### 5.3 Callback va chạm ⭐
+- [ ] `OnCollisionEnter2D / Stay2D / Exit2D(Collision2D c)` → `c.contacts`, `c.gameObject`, `c.relativeVelocity`, `c.collider`, `c.otherCollider`, `c.GetContact(0).normal/point`
+- [ ] `OnTriggerEnter2D / Stay2D / Exit2D(Collider2D other)`
+- [ ] **Bảng điều kiện** gây callback: cần ít nhất 1 bên có Rigidbody2D; trigger vs collision; Static vs Kinematic không va chạm nhau (trừ khi bật `useFullKinematicContacts`)
+- [ ] **ContactFilter2D** (lọc layer, normal angle, trigger)
+
+### 5.4 Truy vấn vật lý (Physics Queries) ⭐
+| Hàm | Mục đích |
+|---|---|
+| `Physics2D.Raycast(origin, dir, dist, layerMask)` | tia thẳng: ground check, line of sight, hitscan |
+| `Physics2D.RaycastAll`, `RaycastNonAlloc` / `Raycast(..., ContactFilter2D, RaycastHit2D[])` | nhiều kết quả, không tạo rác |
+| `Physics2D.CircleCast`, `BoxCast`, `CapsuleCast` | quét hình khối (ground check tốt hơn ray) |
+| `Physics2D.LinecastXXX` | tia theo 2 điểm |
+| `Physics2D.OverlapCircle`, `OverlapBox`, `OverlapCapsule`, `OverlapArea`, `OverlapPoint` | chọn mục tiêu trong vùng (AoE, detection) |
+| `Physics2D.OverlapCircleAll`, `OverlapCircleNonAlloc` | nhiều kết quả |
+| `Collider2D.Distance(other)`, `OverlapCollider`, `IsTouching`, `IsTouchingLayers`, `ClosestPoint` | quan hệ giữa 2 collider |
+| `Physics2D.GetRayIntersection` | ray từ camera tới 2D collider |
+| `Physics2D.SyncTransforms()` | đồng bộ sau khi đổi transform |
+
+- [ ] LayerMask: `1 << layer`, `LayerMask.GetMask("Ground")`, `[SerializeField] LayerMask groundMask`
+- [ ] `Gizmos.DrawWireSphere/Cube/Line` để vẽ vùng kiểm tra trong Scene view
+
+```csharp
+// Ground check bằng BoxCast
+bool IsGrounded() {
+    var hit = Physics2D.BoxCast(col.bounds.center, col.bounds.size, 0f, Vector2.down, 0.05f, groundMask);
+    return hit.collider != null;
+}
+
+// AoE damage
+var hits = Physics2D.OverlapCircleAll(center, radius, enemyMask);
+foreach (var h in hits) if (h.TryGetComponent<IDamageable>(out var d)) d.TakeDamage(10);
+```
+
+### 5.5 Thuật toán va chạm tự cài (để hiểu bản chất / khi không dùng Physics2D) ⭐⭐⭐
+- [ ] **AABB vs AABB**: `a.minX < b.maxX && a.maxX > b.minX && a.minY < b.maxY && a.maxY > b.minY`
+- [ ] **Circle vs Circle**: `sqrDist < (r1+r2)²`
+- [ ] **Circle vs AABB**: clamp tâm tròn vào AABB rồi so khoảng cách
+- [ ] **Point in AABB / Circle**
+- [ ] **SAT (Separating Axis Theorem)** cho đa giác lồi / OBB
+- [ ] **GJK + EPA** (va chạm lồi tổng quát)
+- [ ] **Swept AABB** (chống tunneling, trả về thời gian va chạm & pháp tuyến)
+- [ ] **Raycast vs AABB** (slab), **Ray vs Circle**, **Ray vs Segment**
+- [ ] Phân giải va chạm: Minimum Translation Vector, impulse resolution (`j = −(1+e)·v_rel·n / (1/m1 + 1/m2)`), trượt dọc tường (project velocity lên tiếp tuyến)
+- [ ] **Broad phase**: Spatial Hash Grid, Uniform Grid, Quadtree, Sweep & Prune (SAP), BVH, Dynamic AABB Tree
+- [ ] **Narrow phase** sau broad phase
+- [ ] Tunneling: vật nhanh xuyên tường → Continuous detection, Raycast trước khi di chuyển, giảm timestep
+- [ ] Pixel-perfect collision (đọc alpha texture — chậm, hiếm dùng)
+- [ ] Kinematic Character Controller: `Cast → di chuyển tới sát bề mặt (skin width) → project phần còn lại lên mặt phẳng trượt → lặp tối đa N lần`
+
+### 5.6 Công thức vật lý cơ bản ⭐⭐
+- [ ] Chuyển động đều / biến đổi đều: `v = v0 + a·t`, `s = s0 + v0·t + ½a·t²`
+- [ ] Nhảy: vận tốc ban đầu để đạt độ cao h: `v0 = √(2·g·h)`; thời gian tới đỉnh `t = v0/g`
+- [ ] Tính gravity & jumpVelocity từ `jumpHeight` và `timeToApex`: `g = 2h/t²`, `v0 = 2h/t`
+- [ ] Ném xiên / đạn đạo: `x = v·cosθ·t`, `y = v·sinθ·t − ½gt²`; góc để bắn trúng mục tiêu (nghiệm phương trình bậc 2)
+- [ ] Dự đoán vị trí mục tiêu (**lead target / predictive aiming**): giải `|P + V·t − S| = bulletSpeed·t`
+- [ ] Ma sát / Drag: `v *= 1/(1 + drag·dt)`; `v = MoveTowards(v, 0, friction·dt)`
+- [ ] Gia tốc / giảm tốc di chuyển ngang (acceleration, deceleration, turn-around speed)
+- [ ] Lò xo Hooke: `F = −k·x − c·v`; spring damper critically damped
+- [ ] Lực hướng tâm, orbit, `F = G·m1·m2/r²`
+- [ ] Va chạm đàn hồi / không đàn hồi, hệ số phục hồi
+- [ ] Verlet integration (dây, vải, rope), Euler / Semi-implicit Euler / RK4
+- [ ] Rope / chain bằng nhiều `HingeJoint2D` hoặc Verlet + `LineRenderer`
+- [ ] Ragdoll 2D (Rigidbody2D + joints cho mỗi xương)
+- [ ] Buoyancy, wind, explosion force (`AddExplosionForce2D` tự viết)
+- [ ] Thời gian chậm (bullet time): `Time.timeScale` + chỉnh `Time.fixedDeltaTime = 0.02f * Time.timeScale`
+
+---
+
+## 6. Di chuyển nhân vật
+
+### 6.1 Platformer ⭐
+- [ ] Chạy ngang: acceleration / deceleration / max speed / air control / turn speed
+- [ ] **Ground check** (BoxCast / OverlapBox / raycast nhiều tia / `IsTouchingLayers`)
+- [ ] **Nhảy**: impulse vs set velocity; **variable jump height** (nhả phím → cắt vận tốc: `if (vy > 0) vy *= 0.5f`)
+- [ ] **Coyote time** (nhảy trễ sau khi rời mép)
+- [ ] **Jump buffering** (nhấn sớm trước khi chạm đất)
+- [ ] **Apex modifiers** (giảm gravity ở đỉnh nhảy để dễ điều khiển)
+- [ ] **Fast fall / fall multiplier**, **max fall speed (terminal velocity)**
+- [ ] **Double jump / multi-jump / air jump counter**
+- [ ] **Wall slide, wall cling, wall jump** (đẩy ngược ra khỏi tường + khoá input ngắn)
+- [ ] **Dash** (set velocity cố định trong X giây, tắt gravity, i-frames, cooldown, air dash chỉ 1 lần)
+- [ ] **Slope handling** (pháp tuyến mặt dốc, project velocity lên mặt dốc, chống trượt khi đứng, ép sát đất khi đi xuống)
+- [ ] **One-way platform** (PlatformEffector2D, hoặc tự `IgnoreCollision` tạm thời khi nhấn Down + Jump)
+- [ ] **Moving platform** (cha–con transform, hoặc cộng velocity của platform vào nhân vật)
+- [ ] **Corner correction** (đẩy nhân vật qua mép khi đụng nhẹ đầu/chân vào góc)
+- [ ] **Ledge grab / climb**
+- [ ] **Ladder / rope climbing**
+- [ ] **Crouch / slide / roll** (đổi kích thước collider)
+- [ ] **Swimming**, **grappling hook** (DistanceJoint2D / SpringJoint2D hoặc tự viết), **swing** (con lắc)
+- [ ] **Knockback, hitstun, invulnerability frames**
+- [ ] **Respawn / checkpoint**
+- [ ] **Stomp enemy** (kiểm tra va chạm từ phía trên: `contact.normal.y > 0.5`)
+- [ ] **Sticking to ground** & **step offset** (bậc thang nhỏ)
+- [ ] Hướng nhìn: `sr.flipX` hoặc `transform.localScale = new Vector3(dir, 1, 1)`
+
+```csharp
+// Platformer controller rút gọn (Rigidbody2D, Dynamic)
+[SerializeField] float maxSpeed = 8, accel = 60, decel = 70, jumpHeight = 3.5f, timeToApex = .4f;
+[SerializeField] float fallMul = 1.8f, cutMul = 2.2f, maxFall = -20;
+Rigidbody2D rb; float gravity, jumpVel;
+
+void Awake() {
+    rb = GetComponent<Rigidbody2D>();
+    gravity = 2 * jumpHeight / (timeToApex * timeToApex);
+    jumpVel = gravity * timeToApex;
+    rb.gravityScale = 0;                   // tự tính gravity
+}
+
+void FixedUpdate() {
+    Vector2 v = rb.linearVelocity;         // Unity 6 (cũ: rb.velocity)
+    float target = input.x * maxSpeed;
+    float rate = Mathf.Abs(target) > 0.01f ? accel : decel;
+    v.x = Mathf.MoveTowards(v.x, target, rate * Time.fixedDeltaTime);
+
+    float g = gravity;
+    if (v.y < 0) g *= fallMul;                         // rơi nhanh hơn
+    else if (v.y > 0 && !jumpHeld) g *= cutMul;        // nhả phím → cắt nhảy
+    v.y = Mathf.Max(v.y - g * Time.fixedDeltaTime, maxFall);
+
+    rb.linearVelocity = v;
+}
+```
+
+### 6.2 Top-down ⭐
+- [ ] 4 hướng / 8 hướng, chuẩn hoá vector chéo
+- [ ] `rb.MovePosition(rb.position + dir * speed * Time.fixedDeltaTime)`
+- [ ] Di chuyển theo lưới (grid-based): Lerp/MoveTowards giữa các ô, hàng đợi input, kiểm tra ô đích bằng Tilemap / `OverlapPoint`
+- [ ] Click-to-move (A* + follow path), Waypoint following
+- [ ] Hướng nhìn & aim theo chuột: `Atan2(mouse - player)`
+- [ ] Twin-stick shooter (di chuyển + aim độc lập)
+- [ ] Y-sorting (sắp xếp độ sâu theo Y): `sr.sortingOrder = -(int)(y * 100)` hoặc Transparency Sort Mode = Custom Axis `(0,1,0)`
+- [ ] Interact (E để tương tác): `OverlapCircle` + chọn gần nhất
+- [ ] Slide along wall (collide-and-slide)
+
+### 6.3 Các kiểu khác
+- [ ] **Endless runner**: auto-run, chuyển làn, cuộn nền (parallax / scroll offset), tăng tốc dần
+- [ ] **Flappy-style**: impulse + gravity, pipe spawner
+- [ ] **Space shooter**: inertia thruster, bắn đạn, wrap màn hình
+- [ ] **Car 2D** (top-down): lateral friction, steering, drift (loại bỏ vận tốc ngang)
+- [ ] **Side-scroller vehicle**: WheelJoint2D, motor
+- [ ] **Physics puzzle**: kéo thả vật thể, rope, balance
+- [ ] **Fighting**: state machine frame-data (startup / active / recovery), hitbox/hurtbox, cancel, cooldown, block, throw, combo counter
+- [ ] **Pinball / Breakout**: paddle, reflect bóng, góc bật phụ thuộc điểm va chạm
+
+---
+
+## 7. Animation
+
+### 7.1 Sprite animation ⭐
+- [ ] Cắt sprite sheet (Sprite Editor → Slice), thêm Animation Clip bằng kéo thả
+- [ ] **Animation window**: keyframe, curve, event, loop, frame rate (samples), tạo animation cho `sprite`, `position`, `scale`, `color`, `enabled`, `material property`
+- [ ] **Animator Controller**: State, Transition (has exit time, duration, conditions), Any State, Entry/Exit, Sub-state machine, Layers (weight, avatar mask — trong 2D dùng ít), Parameters (Float, Int, Bool, Trigger)
+- [ ] `animator.SetBool/SetFloat/SetInteger/SetTrigger/ResetTrigger`, `Animator.StringToHash` (cache hash)
+- [ ] `animator.Play("State")`, `CrossFade`, `GetCurrentAnimatorStateInfo(0).normalizedTime / IsName`, `animator.speed`
+- [ ] **Blend Tree 2D** (chọn animation theo hướng di chuyển: Simple Directional, Freeform)
+- [ ] **Animation Events** (gọi hàm tại frame: sát thương, tiếng bước chân, bắn đạn)
+- [ ] **StateMachineBehaviour** (OnStateEnter/Update/Exit)
+- [ ] **Animator Override Controller** (đổi bộ animation cho nhiều nhân vật)
+- [ ] **Root motion** (ít dùng 2D)
+- [ ] Animation bằng code: đổi `sprite` theo timer (flipbook), coroutine, DOTween
+- [ ] Sprite Atlas / Texture Packer cho animation
+- [ ] **Playables API** (nâng cao: trộn clip bằng code)
+- [ ] **Timeline** (cutscene, trình tự sự kiện): Animation Track, Activation Track, Signal, Cinemachine Track, Audio Track, Control Track, Custom Track
+- [ ] **Cutscene / Dialogue sequence** với Timeline + Signal
+
+### 7.2 Skeletal 2D ⭐⭐
+- [ ] **2D Animation package**: Sprite Editor → Skinning Editor (bone, weight, geometry), Sprite Skin, Sprite Library / Sprite Resolver (đổi trang phục, swap part)
+- [ ] **2D IK** (Inverse Kinematics): CCD, FABRIK, Limb Solver
+- [ ] **Spine** / **DragonBones** / **Live2D** (runtime ngoài)
+- [ ] Bone-based animation: scale/rotate/translate bone, mesh deformation
+- [ ] Mesh deformation, skin weights
+
+### 7.3 Tweening (animation bằng code) ⭐⭐
+- [ ] **DOTween**: `transform.DOMove/DOScale/DORotate/DOColor/DOFade`, `.SetEase()`, `.SetLoops()`, `.OnComplete()`, `Sequence`, `DOPunchScale`, `DOShakePosition`, `DOTween.To()`, `DOPath`
+- [ ] **LeanTween**, **PrimeTween** (không alloc), **LitMotion**
+- [ ] Tự viết tween: coroutine + `AnimationCurve` / easing function
+- [ ] State machine animation bằng code (idle/run/jump/attack)
+
+### 7.4 Một số kỹ thuật animation game ⭐⭐
+- [ ] Squash & stretch khi nhảy / đáp
+- [ ] Anticipation (lùi lại trước khi đánh), Follow-through
+- [ ] Hit flash (shader/material đổi trắng 0.1s)
+- [ ] Hit stop / freeze frame (xem mục 24)
+- [ ] Afterimage / ghost trail khi dash
+- [ ] Idle breathing, bobbing (sin wave)
+- [ ] Sprite flipping theo hướng, mirror animation
+- [ ] Ghép layer (body + weapon + equipment) theo frame (sync animation nhiều sprite renderer)
+
+---
+
+## 8. Camera
+
+### 8.1 Cơ bản ⭐
+- [ ] `Camera.orthographic`, `orthographicSize` (nửa chiều cao theo world unit), aspect ratio, `Camera.main`
+- [ ] Culling Mask, Clear Flags, Background, Depth, Viewport Rect (split-screen, minimap)
+- [ ] Render Texture (minimap, camera an ninh, portal)
+- [ ] Follow bằng code: `LateUpdate` + `SmoothDamp`
+- [ ] Giữ z cố định (ví dụ −10)
+- [ ] Hỗ trợ nhiều tỉ lệ màn hình: letterbox, fit-by-width/height, `orthographicSize = targetWidth / (2 * aspect)`
+- [ ] **Pixel Perfect Camera** (URP 2D) — Assets PPU, Reference Resolution, Upscale RT, Crop Frame
+
+### 8.2 Hiệu ứng camera ⭐⭐
+- [ ] **Dead zone** (vùng chết) / soft zone
+- [ ] **Look-ahead** (nhìn trước theo hướng chạy)
+- [ ] **Camera bounds / confiner** (giới hạn bản đồ): `Mathf.Clamp(pos, min, max)`; `CinemachineConfiner2D`
+- [ ] **Screen shake**: Perlin noise offset × trauma², decay theo thời gian (trauma-based); `CinemachineImpulseSource`
+- [ ] **Zoom** (cận cảnh khi boss, zoom khi pinch)
+- [ ] **Camera lock room** (kiểu Zelda/Metroidvania: snap sang phòng kế)
+- [ ] **Multi-target framing** (co giãn zoom để chứa nhiều người chơi)
+- [ ] **Parallax scrolling**: `layer.position.x = camPos.x * (1 - factor)` + lặp (infinite scrolling) bằng cách dịch chuyển khi vượt chiều rộng
+- [ ] **Transition**: fade, wipe, iris
+- [ ] **Camera shake theo đơn vị pixel** để tránh sub-pixel jitter (pixel art)
+- [ ] **Cinemachine**: Virtual Camera, Follow, Look At, Body (Framing Transposer), Dead Zone, Damping, Lookahead, Impulse, Confiner 2D, State-Driven Camera, Mixing/Blending, Priority, Target Group, Cinemachine Brain
+
+```csharp
+// Follow mượt + giới hạn bản đồ
+void LateUpdate() {
+    Vector3 desired = target.position + offset;
+    Vector3 smooth = Vector3.SmoothDamp(transform.position, desired, ref vel, smoothTime);
+    smooth.x = Mathf.Clamp(smooth.x, minX, maxX);
+    smooth.y = Mathf.Clamp(smooth.y, minY, maxY);
+    transform.position = smooth;
+}
+
+// Trauma-based shake
+trauma = Mathf.Max(0, trauma - decay * Time.deltaTime);
+float shake = trauma * trauma;
+float ox = maxOffset * shake * (Mathf.PerlinNoise(seed, Time.time * freq) * 2 - 1);
+float oy = maxOffset * shake * (Mathf.PerlinNoise(seed + 1, Time.time * freq) * 2 - 1);
+```
+
+---
+
+## 9. Rendering 2D, Shader, Ánh sáng, VFX
+
+### 9.1 Sprite & Renderer ⭐
+- [ ] **SpriteRenderer**: sprite, color, flipX/Y, material, Sorting Layer, Order in Layer, Draw Mode (Simple / Sliced / Tiled), Mask Interaction, Sprite Sort Point
+- [ ] **Sorting**: Sorting Layer > Order in Layer > khoảng cách tới camera; Transparency Sort Mode / Axis; **Sorting Group** (gộp nhiều sprite thành 1 nhóm khi sắp xếp)
+- [ ] **Sprite Mask** (cắt hiển thị, scrolling reveal, kính, cửa sổ)
+- [ ] **Sprite Atlas** (đóng gói, giảm draw call), Sprite Packer
+- [ ] **9-slice** (UI panel, platform kéo giãn)
+- [ ] **Pixels Per Unit**, Filter Mode Point, Compression None, Mesh Type Full Rect/Tight
+- [ ] **SpriteShape** (địa hình đường cong), **Sprite Atlas V2**
+- [ ] **TrailRenderer**, **LineRenderer** (dây, laser, đường đạn, đường dự đoán nhảy)
+- [ ] **Tilemap Renderer** (Chunk / Individual mode)
+- [ ] **Canvas** World Space (thanh máu trên đầu enemy, damage numbers)
+- [ ] **Texture import**: sRGB, alpha is transparency, wrap mode (Repeat/Clamp), mipmaps (tắt trong 2D thường)
+
+### 9.2 Render Pipeline ⭐⭐
+- [ ] **Built-in** vs **URP (Universal Render Pipeline) 2D Renderer** (khuyến nghị cho game 2D hiện đại)
+- [ ] 2D Renderer Data: Light Blend Styles, Camera Sorting Layer Texture
+- [ ] **Material**: Sprite-Default, Sprite-Lit-Default, Sprite-Unlit-Default, custom shader
+- [ ] **Draw call / batching**: SRP Batcher, Dynamic Batching, Sprite Atlas, GPU Instancing
+- [ ] Overdraw (nhiều sprite trong suốt chồng nhau)
+
+### 9.3 Ánh sáng 2D (URP) ⭐⭐
+- [ ] **Light 2D**: Global, Freeform, Sprite, Spot, Point; Intensity, Color, Falloff, Volume Opacity, Blend Style, Target Sorting Layers, Normal Maps
+- [ ] **Shadow Caster 2D**, **Composite Shadow Caster**
+- [ ] **Normal Map** cho sprite (đèn tạo chiều sâu), **Mask Map**
+- [ ] Light cookie, light layers
+- [ ] Day-night cycle: nội suy màu `Global Light 2D` theo `Gradient` + thời gian
+- [ ] Flicker đèn, torch (Perlin noise cường độ)
+- [ ] Fake light bằng sprite additive blend
+
+### 9.4 Shader & Shader Graph ⭐⭐⭐
+- [ ] **Shader Graph** (2D Sprite Lit/Unlit): node Sample Texture 2D, UV, Time, Sine, Lerp, Step, Smoothstep, Gradient Noise, Voronoi, Property (exposed)
+- [ ] Hiệu ứng tiêu biểu:
+  - [ ] **Hit flash / white flash** (lerp màu về trắng)
+  - [ ] **Outline** (lấy mẫu 4–8 hướng lân cận alpha)
+  - [ ] **Dissolve** (noise + threshold + viền phát sáng)
+  - [ ] **Palette swap** (lookup texture)
+  - [ ] **Grayscale / Sepia / Invert / Hue shift**
+  - [ ] **Wave / Water distortion** (offset UV bằng sin)
+  - [ ] **Scrolling texture** (nước, lava, mây, UV offset theo thời gian)
+  - [ ] **Glow / Bloom** (kết hợp Post Processing)
+  - [ ] **Pixelate** (làm tròn UV)
+  - [ ] **Shockwave / Ripple** (screen distortion)
+  - [ ] **Fog / Vignette / Chromatic aberration / CRT scanline**
+  - [ ] **Sprite blur**, **Heat haze**
+  - [ ] **Silhouette / Occluded character** (nhân vật sau tường)
+- [ ] HLSL / ShaderLab cơ bản: `Properties`, `SubShader`, `Pass`, vertex/fragment, `_MainTex`, `_Color`, `Blend`, `ZWrite`, `Cull`
+- [ ] **MaterialPropertyBlock** (đổi thuộc tính không tạo material mới → không phá batching)
+- [ ] `renderer.material` (tạo instance) vs `sharedMaterial`
+- [ ] **Graphics.Blit / CommandBuffer / Renderer Feature** (post-process tùy biến)
+
+### 9.5 Post Processing (URP Volume) ⭐⭐
+- [ ] Bloom, Vignette, Color Adjustments, Color Curves, Chromatic Aberration, Film Grain, Lens Distortion, Depth of Field, Motion Blur (ít 2D), Tonemapping, White Balance, Lift Gamma Gain, Split Toning
+- [ ] Volume Profile, Global vs Local, Weight blend, đổi runtime (`volume.profile.TryGet<Bloom>(out var b)`)
+- [ ] Hiệu ứng chuyển cảnh / low-health vignette đỏ / hit chromatic
+
+### 9.6 Particle System & VFX ⭐⭐
+- [ ] **Particle System (Shuriken)** modules: Main (duration, looping, start lifetime/speed/size/rotation/color, gravity modifier, simulation space, max particles), Emission (rate, bursts), Shape, Velocity over Lifetime, Limit Velocity, Inherit Velocity, Force over Lifetime, Color over Lifetime, Color by Speed, Size over Lifetime, Rotation over Lifetime, Noise, Collision, Triggers, Sub Emitters, Texture Sheet Animation, Lights, Trails, Renderer (sorting, material, sort mode)
+- [ ] `ps.Play/Stop/Clear/Emit(count)`, `ps.main`, `ps.emission`, `ps.isPlaying`, `Stop Action = Destroy/Disable`
+- [ ] VFX phổ biến: bụi khi chạy/đáp, hit spark, máu, lửa, khói, nổ, lấp lánh coin, mưa/tuyết/lá rơi, ánh sáng xuyên lá, muzzle flash, trail đạn, aura, heal, level up, teleport portal
+- [ ] **VFX Graph** (chủ yếu 3D/GPU, vẫn dùng được cho 2D)
+- [ ] Pool particle prefab
+- [ ] **Sprite sheet VFX** (animation frame-by-frame), **Decals** (vệt máu, vết đạn: sprite spawn + fade)
+- [ ] **Trail/ghost effect**: sinh clone sprite mờ dần mỗi X giây
+
+---
+
+## 10. Tilemap & Thiết kế màn chơi
+
+### 10.1 Tilemap Unity ⭐
+- [ ] **Grid** component (Cell Size, Cell Layout: Rectangle / Hexagon / Isometric / Isometric Z as Y), **Tilemap**, **TilemapRenderer**, **TilemapCollider2D**, **CompositeCollider2D**
+- [ ] **Tile Palette**, brush: Default, Line, Rectangle, Fill (Box Fill), Pick, Erase, Group Brush, Random Brush, Prefab Brush
+- [ ] Tile types: `Tile`, **Rule Tile** (auto-tiling), **Animated Tile**, **Rule Override Tile**, **Isometric Rule Tile**, custom `TileBase` / `Tile` subclass
+- [ ] API: `tilemap.SetTile(Vector3Int, TileBase)`, `GetTile`, `SetTiles`, `SetTilesBlock`, `HasTile`, `RefreshTile`, `RefreshAllTiles`, `ClearAllTiles`, `BoxFill`, `FloodFill`, `CompressBounds`, `cellBounds`, `origin`, `size`
+- [ ] Chuyển đổi toạ độ: `tilemap.WorldToCell(worldPos)`, `CellToWorld`, `GetCellCenterWorld`, `grid.WorldToCell`
+- [ ] Nhiều tilemap layer: Ground, Wall, Decor, Foreground, Water, Collision, Fog
+- [ ] **Tile data**: `TileData`, `GetTileData`, `tilemap.GetInstantiatedObject`, flags (`TileFlags.LockTransform`), colliderType (None/Sprite/Grid)
+- [ ] **Tile properties lưu ngoài** (ScriptableObject/Dictionary<TileBase, TileData>): tốc độ, sát thương, có đi qua được không (như đầm lầy, băng, lava)
+- [ ] **Auto-tiling bitmask** (4-bit, 8-bit/47 blob, Wang tiles, marching squares): tính chỉ số theo ô lân cận → chọn tile
+- [ ] **Chunk-based world** (load/unload chunk theo vị trí người chơi) cho map lớn/vô hạn
+- [ ] **Tiled (.tmx)**, **LDtk**, **SuperTiled2Unity**, **LDtkToUnity** (công cụ vẽ map ngoài)
+- [ ] **Fog of war**: mảng visited/visible, tilemap overlay, FOV
+
+### 10.2 Thiết kế màn chơi ⭐⭐
+- [ ] Level flow, pacing, difficulty curve (đường cong độ khó), teaching → testing → twist
+- [ ] Checkpoint, spawn point, kill zone, bounds, trigger zone, secret area
+- [ ] Hazards: spike, saw, lava, falling platform, laser, crusher
+- [ ] Interactable: door/key, switch/lever, pressure plate, teleporter, chest, NPC, shop, sign
+- [ ] Moving platform, conveyor, bounce pad, ice, water, wind zone
+- [ ] Room-based (Metroidvania): room transitions, map screen, ability-gating
+- [ ] Multi-scene vs single-scene levels; additive scene loading
+- [ ] Level data trong ScriptableObject / JSON; level select, star rating, unlock
+- [ ] Grid snapping, `OnDrawGizmos` để hiển thị vùng
+- [ ] Level editor trong game (người chơi tự tạo map): lưu tile array → JSON
+- [ ] Playtest, heatmap chết, analytics
+
+---
+
+## 11. Cấu trúc dữ liệu
+
+### 11.1 Cấu trúc cơ bản ⭐
+| Cấu trúc | Dùng trong game để |
+|---|---|
+| `T[]` / `List<T>` | danh sách enemy, bullet, item, inventory slot |
+| `Dictionary<K,V>` | tra cứu item theo ID, cache component, map tile → data |
+| `HashSet<T>` | tập đã thăm (visited), tập va chạm đã xử lý, kiểm tra trùng |
+| `Queue<T>` | hàng đợi lệnh, BFS, event queue, input buffer, spawn queue |
+| `Stack<T>` | undo, menu stack, DFS, state stack (pause → menu), backtracking |
+| `LinkedList<T>` | thêm/xoá giữa danh sách O(1), LRU cache |
+| `Heap / PriorityQueue` | A*, Dijkstra, scheduler sự kiện theo thời gian |
+| `SortedList / SortedSet` | bảng xếp hạng, danh sách có thứ tự |
+| `Tuple / ValueTuple / struct` | gói dữ liệu nhỏ không GC |
+| `BitArray / bit flags (enum [Flags])` | trạng thái, layer, quyền, mask tile |
+| `2D array T[,]` / jagged `T[][]` / flat 1D `T[y*w+x]` | grid map, board puzzle (flat 1D nhanh nhất) |
+| `Ring buffer (circular)` | input history, replay, log, trail |
+| `NativeArray<T>`, `NativeList<T>`, `NativeHashMap` | Job System / Burst |
+| `Span<T>`, `ArraySegment<T>` | cắt mảng không cấp phát |
+
+### 11.2 Cấu trúc nâng cao ⭐⭐⭐
+- [ ] **Binary Heap** (min-heap) — tự cài cho A*
+- [ ] **Quadtree** — broad-phase va chạm, truy vấn gần nhất, culling, nén ảnh
+- [ ] **Spatial Hash Grid** — tìm hàng xóm O(1), boids, bullet hell
+- [ ] **KD-Tree** — nearest neighbor
+- [ ] **BVH / AABB Tree**
+- [ ] **Trie** — combo input, tìm kiếm chuỗi/gợi ý, chat filter
+- [ ] **Graph** (adjacency list/matrix) — waypoint, skill tree, dialogue tree, quest dependency
+- [ ] **Tree** (cây quyết định, behavior tree, skill tree)
+- [ ] **Disjoint Set (Union-Find)** — Kruskal, nhóm vùng, kết nối mê cung, đảo
+- [ ] **Object Pool** (xem mục 14)
+- [ ] **Circular linked list**, **Skip list** (hiếm)
+- [ ] **Bloom filter** (hiếm)
+- [ ] **LRU Cache** (cache asset)
+
+### 11.3 Thuật toán duyệt / sắp xếp / tìm kiếm ⭐
+- [ ] Độ phức tạp **Big-O** (O(1), O(log n), O(n), O(n log n), O(n²)) — để biết khi nào code chậm
+- [ ] **Linear search**, **Binary search** (trên danh sách có thứ tự)
+- [ ] **Sort**: Bubble, Insertion, Selection (học khái niệm), **Quick, Merge, Heap** (thực tế), `List.Sort(Comparison<T>)`, `Array.Sort`, `OrderBy` (LINQ)
+- [ ] **Stable sort** (khi sắp xếp sorting order, UI)
+- [ ] **BFS** (breadth-first), **DFS** (depth-first), **Iterative deepening**
+- [ ] **Flood fill** (4-hướng/8-hướng; scanline flood fill) — tô màu, đếm vùng, kiểm tra khu vực kín, bomb Minesweeper, tìm đảo
+- [ ] **Connected component labeling**
+- [ ] **Topological sort** (phụ thuộc quest/skill, thứ tự cập nhật)
+- [ ] **Dynamic Programming** cơ bản (knapsack cho loot/balance, đếm đường đi, edit distance)
+- [ ] **Backtracking** (Sudoku, N-Queens, puzzle solver)
+- [ ] **Minimax + Alpha-Beta pruning**, **MCTS** (cờ vua, caro, board game AI)
+- [ ] **Greedy**, **Divide & Conquer**
+- [ ] **Bresenham line** (vẽ đường trên lưới, line-of-sight, laser tile)
+- [ ] **Midpoint circle** (vẽ vòng tròn tile)
+- [ ] **DDA / Amanatides-Woo** (ray traversal trên grid)
+- [ ] **Hash functions**, **Checksum / CRC / MD5 / SHA** (save integrity)
+- [ ] **Run-Length Encoding**, Huffman, LZ (nén save/map)
+- [ ] **String algorithms**: Levenshtein, KMP (hiếm)
+
+```csharp
+// Binary min-heap tối giản cho A*
+public class MinHeap<T> where T : System.IComparable<T> {
+    readonly System.Collections.Generic.List<T> a = new();
+    public int Count => a.Count;
+    public void Push(T x){ a.Add(x); int i=a.Count-1;
+        while(i>0){ int p=(i-1)/2; if(a[i].CompareTo(a[p])>=0)break; (a[i],a[p])=(a[p],a[i]); i=p; } }
+    public T Pop(){ T top=a[0]; a[0]=a[^1]; a.RemoveAt(a.Count-1); int i=0;
+        while(true){ int l=2*i+1,r=l+1,m=i;
+            if(l<a.Count&&a[l].CompareTo(a[m])<0)m=l;
+            if(r<a.Count&&a[r].CompareTo(a[m])<0)m=r;
+            if(m==i)break; (a[i],a[m])=(a[m],a[i]); i=m; } return top; }
+}
+
+// Flood fill (BFS) trên grid
+void FloodFill(bool[,] passable, Vector2Int start, System.Action<Vector2Int> visit) {
+    var q = new Queue<Vector2Int>(); var seen = new HashSet<Vector2Int>();
+    q.Enqueue(start); seen.Add(start);
+    Vector2Int[] dirs = { Vector2Int.up, Vector2Int.down, Vector2Int.left, Vector2Int.right };
+    while (q.Count > 0) {
+        var c = q.Dequeue(); visit(c);
+        foreach (var d in dirs) {
+            var n = c + d;
+            if (n.x < 0 || n.y < 0 || n.x >= passable.GetLength(0) || n.y >= passable.GetLength(1)) continue;
+            if (!passable[n.x, n.y] || !seen.Add(n)) continue;
+            q.Enqueue(n);
+        }
+    }
+}
+
+// Bresenham line
+IEnumerable<Vector2Int> Line(Vector2Int a, Vector2Int b) {
+    int dx = Mathf.Abs(b.x - a.x), dy = -Mathf.Abs(b.y - a.y);
+    int sx = a.x < b.x ? 1 : -1, sy = a.y < b.y ? 1 : -1, err = dx + dy;
+    while (true) {
+        yield return a;
+        if (a == b) yield break;
+        int e2 = 2 * err;
+        if (e2 >= dy) { err += dy; a.x += sx; }
+        if (e2 <= dx) { err += dx; a.y += sy; }
+    }
+}
+```
+
+---
+
+## 12. AI & Tìm đường
+
+### 12.1 Mô hình ra quyết định ⭐
+- [ ] **FSM – Finite State Machine** (Idle / Patrol / Chase / Attack / Flee / Stunned / Dead): enum + switch, hoặc State pattern (class mỗi state có `Enter/Tick/Exit`)
+- [ ] **Hierarchical FSM / Pushdown Automaton** (stack of states)
+- [ ] **Behavior Tree** (Selector, Sequence, Parallel, Decorator: Inverter/Repeater/Cooldown/Succeeder, Condition, Action, Blackboard)
+- [ ] **Utility AI** (chấm điểm hành động theo response curves rồi chọn điểm cao nhất — kiểu The Sims)
+- [ ] **GOAP** (Goal-Oriented Action Planning — lập kế hoạch bằng A* trên không gian trạng thái)
+- [ ] **HTN planner** (Hierarchical Task Network)
+- [ ] **Decision tree**, **Rule-based / Scripted AI**
+- [ ] **Fuzzy logic**
+- [ ] **Monte Carlo Tree Search**, **Minimax/Alpha-beta** (game đối kháng theo lượt)
+- [ ] **Influence map / Threat map** (RTS, tactics)
+- [ ] **Machine learning**: **Unity ML-Agents** (PPO, SAC, imitation learning, curriculum), **Neural net tự viết**, **Genetic algorithm / Neuroevolution (NEAT)**, **Q-learning**
+- [ ] **Director AI** (kiểu Left 4 Dead: điều chỉnh độ khó theo cảm xúc/performance người chơi), **Dynamic Difficulty Adjustment**
+- [ ] Squad AI, formation, command hierarchy, role assignment, token system (giới hạn số enemy tấn công cùng lúc)
+
+### 12.2 Cảm nhận (Perception) ⭐
+- [ ] **Vision cone / FOV**: khoảng cách + góc (`Vector2.Angle(forward, toTarget) < fov/2`) + Raycast kiểm tra vật cản
+- [ ] **Hearing**: bán kính tiếng ồn, giảm theo khoảng cách
+- [ ] **Memory**: nhớ vị trí cuối cùng thấy người chơi, timer quên
+- [ ] **Alert level / suspicion meter** (stealth)
+- [ ] **Line of sight** (Raycast, Bresenham trên grid)
+- [ ] **FOV shadowcasting / Recursive shadowcasting / Permissive FOV** (roguelike)
+- [ ] **Visible mesh FOV** (vẽ vùng nhìn thấy bằng raycast xoay vòng + mesh)
+
+### 12.3 Steering Behaviors (Craig Reynolds) ⭐⭐
+- [ ] **Seek**, **Flee**, **Arrive** (giảm tốc khi gần), **Pursuit** (đón đầu), **Evade**
+- [ ] **Wander** (đi lang thang: điểm trên vòng tròn trước mặt)
+- [ ] **Obstacle avoidance**, **Wall following**, **Path following**
+- [ ] **Separation / Alignment / Cohesion → Flocking (Boids)** (đàn cá, chim, zombie horde)
+- [ ] **Leader following**, **Queue**, **Containment**, **Offset pursuit**
+- [ ] **Collision avoidance**: **RVO / ORCA** (Reciprocal Velocity Obstacles), velocity obstacles
+- [ ] Kết hợp nhiều lực: weighted sum, priority arbitration, context steering
+
+```csharp
+// Seek / Arrive
+Vector2 Arrive(Vector2 pos, Vector2 target, float maxSpeed, float slowRadius) {
+    Vector2 to = target - pos; float d = to.magnitude;
+    if (d < 0.01f) return Vector2.zero;
+    float speed = d < slowRadius ? maxSpeed * (d / slowRadius) : maxSpeed;
+    return to / d * speed;      // desired velocity
+}
+// steering = desiredVelocity - currentVelocity (clamp theo maxForce)
+
+// Boids: tổng 3 lực
+Vector2 sep, ali, coh;  // tính từ hàng xóm trong bán kính
+Vector2 acc = sep * wSep + ali * wAli + coh * wCoh;
+```
+
+### 12.4 Tìm đường (Pathfinding) ⭐
+- [ ] **Biểu diễn không gian**: Grid (4/8 hướng), Waypoint graph, **Navigation mesh**, Visibility graph, Hex grid, Quadtree/Octree, Tilemap
+- [ ] **BFS** (đường ngắn nhất khi mọi cạnh bằng nhau)
+- [ ] **Dijkstra** (cost khác nhau; cũng dùng để tạo **Dijkstra map / distance field**)
+- [ ] **A\*** (f = g + h) — heuristic: **Manhattan** (4-hướng), **Chebyshev** (8-hướng), **Octile** (8-hướng chéo √2), **Euclidean**
+- [ ] Tie-breaking, closed set, open set (heap), reconstruct path (`cameFrom`)
+- [ ] **Chống cắt góc** (không đi chéo qua góc tường)
+- [ ] **Weighted A\*** (nhanh, gần tối ưu), **Bidirectional A\***
+- [ ] **IDA\***, **Fringe search**
+- [ ] **Jump Point Search (JPS)** — grid đều, cực nhanh
+- [ ] **Theta\*** / **Lazy Theta\*** (any-angle), **String pulling / Funnel algorithm** (làm mượt đường trên navmesh)
+- [ ] **Path smoothing**: bỏ điểm thừa bằng line-of-sight, spline
+- [ ] **Hierarchical Pathfinding (HPA\*)** cho map lớn
+- [ ] **D\* / D\* Lite / LPA\*** (đường động, thay đổi vật cản)
+- [ ] **Flow Field / Vector Field** (RTS: hàng trăm đơn vị cùng đích)
+- [ ] **Potential Field / Artificial Potential Field**
+- [ ] **Dynamic obstacle**, đường bị chặn → repath theo thời gian / sự kiện (không repath mỗi frame)
+- [ ] Path caching, async pathfinding (Job System/Coroutine chia nhỏ)
+- [ ] **NavMesh 2D**: Unity không có NavMesh 2D chính thức → dùng **NavMeshPlus** (cộng đồng), **A\* Pathfinding Project** (Aron Granberg), hoặc tự viết trên Tilemap
+- [ ] Platformer pathfinding (AI nhảy giữa platform): node-graph với cạnh "walk / jump / drop", mô phỏng quỹ đạo nhảy
+- [ ] **TSP / Vehicle routing** (hiếm)
+
+```csharp
+// A* trên grid 8 hướng (khung)
+class Node { public Vector2Int p; public float g, h; public Node parent; public float f => g + h; }
+
+List<Vector2Int> AStar(Vector2Int start, Vector2Int goal, System.Func<Vector2Int,bool> walkable) {
+    var open = new List<Node>(); var closed = new HashSet<Vector2Int>();
+    open.Add(new Node { p = start, g = 0, h = Octile(start, goal) });
+    while (open.Count > 0) {
+        Node cur = open[0]; foreach (var n in open) if (n.f < cur.f) cur = n;   // dùng heap thì nhanh hơn
+        open.Remove(cur);
+        if (cur.p == goal) return Rebuild(cur);
+        closed.Add(cur.p);
+        for (int dx = -1; dx <= 1; dx++) for (int dy = -1; dy <= 1; dy++) {
+            if (dx == 0 && dy == 0) continue;
+            var np = cur.p + new Vector2Int(dx, dy);
+            if (closed.Contains(np) || !walkable(np)) continue;
+            if (dx != 0 && dy != 0 && (!walkable(cur.p + new Vector2Int(dx,0)) || !walkable(cur.p + new Vector2Int(0,dy)))) continue; // chống cắt góc
+            float g = cur.g + (dx != 0 && dy != 0 ? 1.4142f : 1f);
+            var ex = open.Find(n => n.p == np);
+            if (ex == null) open.Add(new Node { p = np, g = g, h = Octile(np, goal), parent = cur });
+            else if (g < ex.g) { ex.g = g; ex.parent = cur; }
+        }
+    }
+    return null;
+}
+float Octile(Vector2Int a, Vector2Int b) {
+    int dx = Mathf.Abs(a.x - b.x), dy = Mathf.Abs(a.y - b.y);
+    return (dx + dy) + (1.4142f - 2) * Mathf.Min(dx, dy);
+}
+```
+
+### 12.5 AI chiến đấu & hành vi enemy điển hình ⭐
+- [ ] Patrol (waypoint / ping-pong / loop / random), turn at ledge / wall (raycast phía trước & dưới)
+- [ ] Chase → Attack range → Cooldown → Retreat
+- [ ] Ranged enemy giữ khoảng cách (kiting), bắn dự đoán (lead target)
+- [ ] Charger (lao thẳng), jumper, flyer (sin wave + dive-bomb), turret (xoay theo mục tiêu + giới hạn góc), summoner, shielded, exploder
+- [ ] **Boss**: phase theo % máu, pattern bắn đạn, telegraph (cảnh báo), attack queue, enrage
+- [ ] **Bullet pattern**: spiral, ring, fan, aimed, wave, sinusoidal, random burst, homing, bouncing, delay-then-fire
+- [ ] **Aggro / threat table**, **Leash** (quay về nếu đi quá xa)
+- [ ] **Stagger / poise**, **hit reaction**
+- [ ] **Boss rush / wave director**
+- [ ] **Companion / pet AI** (follow, assist, fetch)
+- [ ] **Crowd**: separation, queue, spawn pacing
+- [ ] **NPC schedule** (daily routine bằng thời gian game)
+
+---
+
+## 13. Procedural Generation
+
+### 13.1 Sinh bản đồ / dungeon ⭐⭐
+- [ ] **Random Walk / Drunkard's Walk** (hang động, đảo)
+- [ ] **Cellular Automata** (hang động: khởi tạo ngẫu nhiên ~45% tường → lặp luật 4-5 → làm mịn; sau đó flood fill để nối các hang)
+- [ ] **BSP Tree (Binary Space Partition)** dungeon: chia đệ quy → đặt phòng trong lá → nối hành lang
+- [ ] **Room placement + corridor** (đặt phòng ngẫu nhiên không chồng → Delaunay/MST → hành lang)
+- [ ] **Minimum Spanning Tree** (Prim, Kruskal) nối các phòng; thêm vài cạnh dư tạo vòng (loop)
+- [ ] **Voronoi diagram / Lloyd relaxation** (vùng, biome, lãnh thổ)
+- [ ] **Perlin / Simplex noise** thành heightmap → ngưỡng → biome (nước, cát, cỏ, rừng, núi, tuyết); kết hợp 2 noise (độ cao + độ ẩm) → bảng Whittaker
+- [ ] **Wave Function Collapse (WFC)** — simple tiled model & overlapping model (entropy, propagation, backtrack)
+- [ ] **Maze generation**: Recursive Backtracker (DFS), Prim, Kruskal, Aldous-Broder, Wilson, Eller, Recursive Division, Growing Tree, Hunt-and-Kill
+- [ ] **L-system** (cây, hoa, sông)
+- [ ] **Poisson Disk Sampling (Bridson)** — rải đối tượng đều nhưng tự nhiên (cây, đá, spawn)
+- [ ] **Metroidvania / Spelunky-style**: lưới 4×4 phòng, đường đi chính (solution path) + template phòng
+- [ ] **Graph grammar / Mission-space** (Dormans) — nhiệm vụ → không gian
+- [ ] **Diffusion-limited aggregation**, **Marching Squares** (bề mặt hang mượt), **Marching Cubes** (3D)
+- [ ] **Rivers / Roads**: A* với cost địa hình, Bezier/Catmull-Rom làm mượt
+- [ ] **Infinite world**: chunk, seed + toạ độ → hash → deterministic
+- [ ] **Terrain 2D destructible** (Worms): bitmap/texture modify, marching squares, Polygon Clipper (Clipper lib)
+
+### 13.2 Sinh nội dung khác ⭐⭐
+- [ ] **Loot tables** (weighted, rarity tiers, pity, độc lập vs phụ thuộc)
+- [ ] **Item affixes / procedural stats** (Diablo-like: prefix/suffix, roll range, item level scaling)
+- [ ] **Enemy wave generator** (ngân sách điểm: "budget" cho mỗi wave, chọn enemy tới khi hết điểm)
+- [ ] **Quest generator**, **Name generator** (Markov chain, syllable grammar), **Dialogue grammar**
+- [ ] **Sprite / Character generator** (ghép part, palette random)
+- [ ] **Music procedural** (nhạc thích ứng: layered stems, horizontal re-sequencing)
+- [ ] **Seeded RNG** tách luồng (một RNG cho map, một cho loot…) để deterministic
+- [ ] **Validation**: đảm bảo map có thể hoàn thành (flood fill / path check)
+- [ ] **Hash noise** (hash toạ độ + seed) để deterministic không cần lưu
+
+```csharp
+// Cellular automata hang động (rút gọn)
+bool[,] Generate(int w, int h, float fill, int iter, int seed) {
+    var rnd = new System.Random(seed); var m = new bool[w, h];      // true = tường
+    for (int x = 0; x < w; x++) for (int y = 0; y < h; y++)
+        m[x, y] = x == 0 || y == 0 || x == w-1 || y == h-1 || rnd.NextDouble() < fill;
+    for (int i = 0; i < iter; i++) {
+        var n = new bool[w, h];
+        for (int x = 0; x < w; x++) for (int y = 0; y < h; y++) {
+            int c = 0;
+            for (int dx = -1; dx <= 1; dx++) for (int dy = -1; dy <= 1; dy++) {
+                if (dx == 0 && dy == 0) continue;
+                int nx = x + dx, ny = y + dy;
+                if (nx < 0 || ny < 0 || nx >= w || ny >= h || m[nx, ny]) c++;
+            }
+            n[x, y] = c > 4 || (c == 4 && m[x, y]);
+        }
+        m = n;
+    }
+    return m;
+}
+
+// Perlin fBm
+float Fbm(float x, float y, int oct, float lac, float gain) {
+    float amp = 1, freq = 1, sum = 0, norm = 0;
+    for (int i = 0; i < oct; i++) {
+        sum += amp * Mathf.PerlinNoise(x * freq, y * freq); norm += amp;
+        amp *= gain; freq *= lac;
+    }
+    return sum / norm;
+}
+```
+
+---
+
+## 14. Design Patterns & Kiến trúc game
+
+### 14.1 Game Programming Patterns ⭐
+- [ ] **Singleton** (GameManager, AudioManager — dùng có kiểm soát; cẩn thận thứ tự khởi tạo, `DontDestroyOnLoad`, thoát game)
+- [ ] **Object Pool** (đạn, VFX, enemy, damage text) — `UnityEngine.Pool.ObjectPool<T>`, `ListPool`, `HashSetPool`
+- [ ] **Observer / Event** (C# event, UnityEvent, SO event channel, EventBus tĩnh/generic, `MessagePipe`)
+- [ ] **State** (FSM cho Player, Enemy, GameState, UI)
+- [ ] **Command** (input → lệnh; undo/redo; replay; AI ra lệnh)
+- [ ] **Factory / Abstract Factory / Builder** (tạo enemy, item, UI)
+- [ ] **Strategy** (hành vi hoán đổi: kiểu di chuyển, kiểu tấn công, kiểu tính sát thương)
+- [ ] **Decorator** (buff/debuff bọc lên stat; weapon modifier)
+- [ ] **Flyweight** (chia sẻ dữ liệu: SO stats dùng chung cho hàng nghìn enemy)
+- [ ] **Component pattern** (Unity gốc)
+- [ ] **Service Locator**, **Dependency Injection** (Zenject/Extenject, VContainer, Reflex, Manual DI)
+- [ ] **Mediator**, **Facade**, **Adapter**, **Proxy**
+- [ ] **Template Method** (lớp cơ sở Enemy, ghi đè `OnAttack`)
+- [ ] **Chain of Responsibility** (xử lý sát thương qua nhiều bước: shield → armor → hp)
+- [ ] **Visitor**, **Iterator**, **Memento** (snapshot lưu/hoàn tác), **Prototype** (clone prefab/SO), **Bridge**
+- [ ] **Double Buffer**, **Game Loop** (fixed timestep, variable timestep, semi-fixed, interpolation), **Update Method**, **Dirty Flag**, **Spatial Partition**, **Data Locality**, **Event Queue**, **Bytecode / Scripting**, **Type Object**, **Subclass Sandbox**
+- [ ] **Lazy initialization**, **Null Object**
+- [ ] **Repository** (truy cập dữ liệu), **Unit of Work** (hiếm)
+
+### 14.2 Kiến trúc tổng thể ⭐⭐
+- [ ] **Game Loop & Game State Machine**: Boot → MainMenu → Loading → Gameplay → Pause → GameOver → Results
+- [ ] **Manager pattern** (GameManager, UIManager, AudioManager, SaveManager, InputManager, SceneLoader, PoolManager, EventManager)
+- [ ] **Bootstrapper scene** (khởi tạo mọi service rồi load scene thực)
+- [ ] **ScriptableObject Architecture** (Ryan Hipple): SO variables, SO events, runtime sets, SO enum-ish
+- [ ] **MVC / MVP / MVVM** cho UI (Presenter/ViewModel + binding)
+- [ ] **Model–View separation**: logic thuần C# (không MonoBehaviour) → dễ test, dễ network
+- [ ] **ECS (Entity Component System)**: Unity **DOTS** (Entities, Jobs, Burst, Collections, Physics 2D chưa chính thức), tự viết ECS nhỏ; **Archetypes, Systems, Query, Chunk**
+- [ ] **Data-Oriented Design**, **Structure of Arrays vs Array of Structures**
+- [ ] **Modular / Plug-in architecture**, **Assembly Definitions**, **Packages (UPM)**
+- [ ] **Event-driven architecture**, **Reactive programming** (UniRx / R3 / `ReactiveProperty`)
+- [ ] **Entity–Stat–Modifier system**, **Gameplay Ability System (GAS-like)**: Ability, Effect, Attribute, Tag, Cue
+- [ ] **Data-driven design**: toàn bộ stat/skill/enemy/level trong SO / JSON / CSV / Google Sheet
+- [ ] **Hot-reload config**, **Feature flag**, **Remote Config**
+- [ ] **Deterministic simulation** (fixed-point math, seeded RNG) cho replay / lockstep netcode
+- [ ] **Clean Code, SOLID** (SRP, OCP, LSP, ISP, DIP), **DRY, KISS, YAGNI**, **Law of Demeter**
+- [ ] **Version control**: Git, `.gitignore` Unity, Git LFS, **UnityYAMLMerge / Smart Merge**, branching, `.meta` files, Plastic SCM
+- [ ] **Code conventions**, **Documentation**, **Prototype → Vertical Slice → Production** workflow
+
+```csharp
+// Event channel bằng ScriptableObject
+[CreateAssetMenu(menuName = "Events/Void Event")]
+public class VoidEventSO : ScriptableObject {
+    public event System.Action OnRaised;
+    public void Raise() => OnRaised?.Invoke();
+}
+
+// Object pool dùng UnityEngine.Pool
+ObjectPool<Bullet> pool = new(
+    createFunc:      () => Instantiate(prefab),
+    actionOnGet:     b => b.gameObject.SetActive(true),
+    actionOnRelease: b => b.gameObject.SetActive(false),
+    actionOnDestroy: b => Destroy(b.gameObject),
+    defaultCapacity: 20, maxSize: 200);
+
+// FSM kiểu State pattern
+public interface IState { void Enter(); void Tick(); void Exit(); }
+public class StateMachine {
+    IState cur;
+    public void Change(IState next) { cur?.Exit(); cur = next; cur?.Enter(); }
+    public void Tick() => cur?.Tick();
+}
+
+// Singleton an toàn
+public class GameManager : MonoBehaviour {
+    public static GameManager I { get; private set; }
+    void Awake() { if (I != null && I != this) { Destroy(gameObject); return; } I = this; DontDestroyOnLoad(gameObject); }
+}
+```
+
+---
+
+## 15. Hệ thống gameplay
+
+### 15.1 Máu, sát thương, chiến đấu ⭐
+- [ ] **Health component** (`maxHp`, `currentHp`, `TakeDamage`, `Heal`, `OnDeath`, `OnHealthChanged` event)
+- [ ] Interface `IDamageable`, `IKnockbackable`, `IHealable`
+- [ ] **Hitbox / Hurtbox** (collider tấn công và collider chịu đòn tách riêng, bật/tắt theo frame animation)
+- [ ] **Melee**: arc check (`OverlapCircle` + góc), `OverlapBox` phía trước, animation event mở/đóng hitbox, tránh đánh trúng 1 mục tiêu nhiều lần (`HashSet<Collider2D> alreadyHit`)
+- [ ] **Ranged**: hitscan (`Raycast`) vs projectile (đạn vật lý)
+- [ ] **Projectile**: thẳng, gia tốc, **homing** (xoay dần về mục tiêu: `RotateTowards`), parabol, nảy (`Reflect`), xuyên (pierce count), nổ AoE, boomerang (quay về), chia nhỏ (split), chùm (shotgun spread)
+- [ ] **Knockback**: `AddForce(dir * force, Impulse)` + khoá input ngắn (hitstun)
+- [ ] **Invincibility frames (i-frames)** + nhấp nháy sprite
+- [ ] **Combo system**: chuỗi đòn, cửa sổ thời gian, input buffer, cancel window
+- [ ] **Block / Parry / Dodge** (cửa sổ parry perfect), **Counter attack**
+- [ ] **Critical hit** (xác suất + hệ số), **Armor / Defense / Resistance**
+- [ ] **Công thức sát thương**: cộng–nhân, `dmg = atk * (100 / (100 + def))`, `dmg = max(1, atk − def)`, % theo máu, true damage, element multiplier (bảng khắc hệ)
+- [ ] **Friendly fire**, team/faction (layer hoặc `teamId`)
+- [ ] **Damage number popup** (pool + DOTween)
+- [ ] **Health bar** (UI world-space, delayed bar "trắng đỏ" tụt dần)
+- [ ] **Death**: animation, drop loot, respawn, ragdoll, dissolve
+- [ ] **Lifesteal, thorns, shield (overheal), regen, DoT**
+
+### 15.2 Chỉ số & Buff / Debuff ⭐⭐
+- [ ] **Stat system**: base + modifiers (flat, additive %, multiplicative %) — công thức `final = (base + flat) * (1 + sumPercentAdd) * Π(mult)`
+- [ ] **Status effects**: poison, burn, freeze, stun, slow, silence, root, bleed, haste, shield, invisibility (duration, stack rule: refresh / stack / replace, tick interval)
+- [ ] **Cooldown manager**, **Resource** (mana/energy/stamina/rage) + regen
+- [ ] **Elemental system** (reactions: nước + lửa = hơi nước)
+- [ ] **Tags** (kiểu GameplayTag) để query/chặn/miễn nhiễm
+
+### 15.3 Kỹ năng & Vũ khí ⭐⭐
+- [ ] **Skill/Ability system**: dữ liệu SO (cost, cooldown, range, cast time, effects), Targeting (self, single, AoE, cone, line, ground-target), Cast bar, Interrupt, Channeling
+- [ ] **Skill tree / Talent tree** (đồ thị phụ thuộc, điểm kỹ năng, respec)
+- [ ] **Weapon system**: fire rate, ammo, reload, spread/recoil, charge shot, weapon swap, melee/ranged, modifier
+- [ ] **Equipment & Modifier**: slot, set bonus, rarity
+- [ ] **Passive & Triggered effects** (on-hit, on-kill, on-dodge)
+
+### 15.4 Inventory, Item, Economy ⭐
+- [ ] **Item data** (SO): id, tên, icon, loại, stack size, giá, mô tả, hiệu ứng
+- [ ] **Inventory**: list slot, stack/merge/split, sort, filter, drag & drop, quick slot/hotbar, weight/capacity
+- [ ] **Equipment slots**, **Crafting** (recipe: danh sách nguyên liệu → kết quả; tìm recipe khả dụng), **Upgrade / Enchant / Socket**
+- [ ] **Shop** (mua/bán, giá thay đổi theo tồn kho/độ hiếm), **Currency** (nhiều loại), **Drop/Loot** (xem mục 13)
+- [ ] **Pickup** (trigger, magnet hút về người chơi: `MoveTowards` khi trong bán kính)
+- [ ] **Consumable**, **Key item**, **Quest item**
+- [ ] **Item ID registry** (Dictionary<string, ItemSO>), serialize theo ID thay vì reference
+
+### 15.5 Cấp độ & Tiến triển ⭐
+- [ ] **XP / Level curve**: tuyến tính, đa thức `xp = a·level^b`, mũ `base·growth^level`, bảng tra
+- [ ] **Stat scaling** theo level, **Prestige / Rebirth** (idle)
+- [ ] **Achievement / Trophy**, **Daily quest / Streak / Battle pass**
+- [ ] **Unlock / Progression gating**, **Meta-progression** (roguelite)
+- [ ] **Difficulty modes**, **New Game+**
+
+### 15.6 Tương tác thế giới ⭐
+- [ ] **Interaction system** (`IInteractable.Interact()`, prompt "Press E", chọn mục tiêu gần nhất / theo hướng nhìn)
+- [ ] **Door & Key**, **Switch & Puzzle logic** (AND/OR gate bằng event), **Pressure plate**
+- [ ] **Destructible object** (hp, mảnh vỡ spawn, thay sprite), **Breakable tile** (`tilemap.SetTile(pos, null)`)
+- [ ] **Pushable block** (Sokoban-like hoặc vật lý)
+- [ ] **Teleporter, Portal**, **Zone trigger** (cutscene, music change, spawn enemy)
+- [ ] **Checkpoint / Respawn manager**, **Save point**
+- [ ] **Chest / Loot container**, **Destructible environment**
+- [ ] **Day/Night cycle, Weather, Season** (State + Gradient + Time)
+- [ ] **Game clock** (1 phút thực = N phút game), **Calendar**
+
+### 15.7 Narrative ⭐⭐
+- [ ] **Dialogue system**: node graph (id, speaker, text, choices, condition, event), typewriter effect (`maxVisibleCharacters` của TMP), skip, portrait, voice, localization, variables
+- [ ] Công cụ: **Yarn Spinner**, **Ink (inkle)**, **Dialogue System for Unity**, **Articy:Draft**, Node-based tự viết
+- [ ] **Quest system**: Quest state machine (NotStarted → Active → Completed → Failed), Objective (kill N, collect, reach, talk, escort), điều kiện, phần thưởng, quest log, quest tracker UI, quest chain, flag/blackboard
+- [ ] **Cutscene** (Timeline, script, camera, dialogue)
+- [ ] **Story flags / Global variables**, **Branching narrative**, **Relationship / Affection system**
+- [ ] **Lore / Codex / Journal** (mở khoá khi gặp)
+- [ ] **Tutorial system** (step sequence, highlight UI, gating input)
+
+---
+
+## 16. Thuật toán & mô hình theo thể loại game
+
+| Thể loại | Thuật toán / kỹ thuật chính |
+|---|---|
+| **Platformer** | Kinematic/dynamic controller, coyote/buffer, one-way, moving platform, slope, wall jump, checkpoint, camera room |
+| **Metroidvania** | Ability gating, map graph, save room, backtracking, door/key, minimap, room transition |
+| **Top-down RPG / Zelda-like** | Tilemap, Y-sort, grid/free move, NPC dialogue, quest, inventory, A*, scene transition, save |
+| **JRPG / Turn-based** | Turn order (speed/ATB/CTB), action queue, command pattern, damage formula, status, party, encounter rate, battle state machine |
+| **Tactics / SRPG (Fire Emblem)** | Grid, BFS/Dijkstra tầm di chuyển, tầm đánh (Manhattan/Chebyshev), A*, threat range, AI chọn mục tiêu (score), terrain cost, undo |
+| **Roguelike / Roguelite** | Procedural dungeon, seed, permadeath, loot, FOV shadowcasting, turn scheduling, meta-progress, synergy items |
+| **Shoot'em up / Bullet hell** | Bullet pooling, pattern generator (math), spatial hash collision, scrolling, boss phase, scoring, bomb, graze |
+| **Twin-stick shooter** | Aim mouse/stick, wave director, pickup, screen shake |
+| **Tower Defense** | Waypoint/flow-field path, targeting strategy (first/last/strongest/closest), range check, upgrade tree, wave spawner, economy, status effect, grid placement |
+| **Puzzle – Match-3** | Grid, swap, match detection (scan hàng/cột), cascade, gravity fall, refill, combo, booster, hint (tìm nước đi), shuffle khi hết nước |
+| **Puzzle – Sokoban / Block** | Grid state, undo stack, win condition, level format (text), deadlock detect |
+| **Puzzle – Tetris** | Tetromino rotation (SRS), collision with grid, line clear, gravity timer, lock delay, hold/next queue, 7-bag random |
+| **Puzzle – 2048 / Sudoku / Minesweeper** | Array ops, merge rule, backtracking / constraint propagation, flood fill, first-click safe |
+| **Card game / Deckbuilder** | Deck/Hand/Discard (List + shuffle), draw, effect resolution (stack/queue), targeting, energy, AI chọn lá, Command + undo, data-driven card SO, Slay-the-Spire map (graph) |
+| **Board game / Cờ** | Minimax + alpha-beta, MCTS, bitboard, Zobrist hashing, transposition table, move generation, evaluation function |
+| **Rhythm (osu!mania, Guitar Hero)** | Đồng bộ nhạc `AudioSettings.dspTime`, note spawn theo thời gian (chart file), judgement window (Perfect/Great/Good/Miss ± ms), combo/score/accuracy, hold note, latency calibration, scrolling speed, chart parser (.osu, .sm, JSON) |
+| **Endless runner** | Procedural chunk spawning, difficulty ramp, object pool, lane switching, parallax |
+| **Fighting** | Frame data, hitbox/hurtbox per frame, state machine, input buffer, motion inputs, combo scaling, rollback netcode |
+| **Racing 2D** | Steering, lateral friction, drift, checkpoints/lap, rubber-banding AI, waypoint AI |
+| **Physics sandbox / Worms** | Destructible terrain (bitmap), projectile arc, turn system, wind, explosion radius |
+| **Farming / Life sim** | Calendar, crop growth state, tile state map, inventory, NPC schedule, shop, energy, save |
+| **City builder / Management** | Grid placement, resource flow, simulation tick, pathfinding agents, happiness, economy graph |
+| **Idle / Incremental** | Big numbers (`BigInteger`/`double` + formatter K/M/B), offline progress (`now − lastSave`), exponential cost `base·rate^n`, prestige |
+| **Visual novel** | Dialogue script, background/character layers, choices, save/load state, rollback history, auto/skip |
+| **Survival / Crafting** | Needs (hunger/thirst), inventory, crafting, day-night, enemy spawn, building |
+| **Stealth** | Vision cone, noise, alert state, patrol, cover, takedown |
+| **Gacha** | Weighted + pity, rate-up, duplicates → shards, inventory |
+| **Educational / Quiz** | Question bank, shuffle, timer, scoring, adaptive difficulty |
+| **Hyper-casual** | One-tap mechanic, rapid restart, ads integration, juice |
+
+### 16.1 Chi tiết một số thuật toán thể loại ⭐⭐
+- [ ] **Match-3**: tìm match = duyệt từng hàng/cột đếm chuỗi ≥3 liên tiếp cùng loại; sau khi xoá → mỗi cột "rơi" (dồn ô trống lên trên) → spawn mới → lặp tới khi không còn match
+- [ ] **Tetris**: ma trận 4×4 / toạ độ ô tương đối; xoay = đổi toạ độ `(x,y)→(y,−x)`; kiểm tra va chạm trước khi di chuyển; wall kick (SRS); xoá hàng đầy; level → tốc độ rơi
+- [ ] **Turn-based**: `Queue<Unit>` sắp xếp theo speed; **ATB** thanh tăng theo thời gian; vòng lặp `while(!battleOver) { unit = next(); await unit.TakeTurn(); }` bằng coroutine/async
+- [ ] **Tactics range**: **Dijkstra có giới hạn cost** từ ô đơn vị → các ô đến được; tầm đánh = ô trong khoảng Manhattan; vùng đỏ nguy hiểm = hợp tầm đánh enemy
+- [ ] **Tower defense targeting**: `OverlapCircle` → chọn theo chiến lược (min khoảng cách tới đích, max HP…); **dự đoán** vị trí khi bắn
+- [ ] **Rhythm**: `songTime = AudioSettings.dspTime − dspStartTime − offset`; note ở `y = (noteTime − songTime) * scrollSpeed`; sai lệch `delta = |hitTime − noteTime|` so với cửa sổ (ví dụ ±22/45/90/135 ms)
+- [ ] **Idle**: chi phí lần mua thứ n: `cost = baseCost * growth^n`; tổng chi phí mua k cái: công thức cấp số nhân; offline gain `= rate * min(elapsed, cap)`
+- [ ] **Deckbuilder**: draw pile rỗng → xáo discard thành draw pile; effect stack để resolve có thứ tự; card = SO + danh sách `CardEffect` (Strategy)
+- [ ] **Minimax**: `eval(state)`, độ sâu giới hạn, **alpha–beta** cắt nhánh, sắp xếp nước đi tốt trước, **iterative deepening**, **transposition table (Zobrist)**
+- [ ] **Roguelike turn scheduler**: energy-based (mỗi đơn vị tích energy theo speed, đủ ngưỡng thì hành động)
+
+```csharp
+// Rhythm: thời gian bài hát chính xác
+double dspStart;
+void StartSong(){ dspStart = AudioSettings.dspTime + 0.1; audioSource.PlayScheduled(dspStart); }
+double SongTime => AudioSettings.dspTime - dspStart - userOffset;
+
+// Phán định
+Judgement Judge(double noteTime) {
+    double d = System.Math.Abs(SongTime - noteTime) * 1000.0;   // ms
+    if (d <= 22) return Judgement.Perfect;
+    if (d <= 45) return Judgement.Great;
+    if (d <= 90) return Judgement.Good;
+    return Judgement.Miss;
+}
+
+// Match-3: tìm chuỗi ngang
+for (int y = 0; y < H; y++) {
+    int run = 1;
+    for (int x = 1; x <= W; x++) {
+        if (x < W && grid[x,y] == grid[x-1,y] && grid[x,y] != Empty) run++;
+        else { if (run >= 3) MarkMatch(x - run, y, run, true); run = 1; }
+    }
+}
+```
+
+---
+
+## 17. UI / UX
+
+### 17.1 Unity UI (uGUI) ⭐
+- [ ] **Canvas**: Render Mode (Screen Space Overlay / Camera / World Space), **Canvas Scaler** (Scale With Screen Size, Reference Resolution, Match Width/Height), Pixel Perfect, Sort Order, Graphic Raycaster
+- [ ] **RectTransform**: Anchors, Pivot, Anchored Position, SizeDelta, Offset; preset anchor; Stretch
+- [ ] Components: `Image` (Simple/Sliced/Tiled/Filled), `RawImage`, `Text` (legacy), **TextMeshPro** (`TMP_Text`, `TMP_InputField`, `TMP_Dropdown`, rich text, sprite asset, font asset SDF, `maxVisibleCharacters`, link/`<link>`), `Button`, `Toggle`, `ToggleGroup`, `Slider`, `Scrollbar`, `ScrollRect`, `InputField`, `Dropdown`, `Mask`, `RectMask2D`, `Outline`, `Shadow`
+- [ ] **Layout**: `HorizontalLayoutGroup`, `VerticalLayoutGroup`, `GridLayoutGroup`, `ContentSizeFitter`, `LayoutElement`, `AspectRatioFitter`, `Canvas Group` (alpha, interactable, blocksRaycasts)
+- [ ] **EventSystem**, `StandaloneInputModule` / `InputSystemUIInputModule`, `IPointerClickHandler`, `IPointerEnterHandler/ExitHandler`, `IBeginDragHandler`, `IDragHandler`, `IEndDragHandler`, `IDropHandler`, `ISelectHandler`, `ISubmitHandler`, `ExecuteEvents`
+- [ ] **Navigation** (điều khiển bằng gamepad/bàn phím: Explicit navigation, `EventSystem.SetSelectedGameObject`)
+- [ ] `Button.onClick.AddListener(...)`, `Slider.onValueChanged`, `Toggle.onValueChanged`
+- [ ] **Safe Area** (`Screen.safeArea` — tai thỏ iPhone)
+- [ ] Tối ưu UI: tách Canvas động/tĩnh, tắt Raycast Target không cần, tránh `Layout Group` lồng nhiều, **object pooling cho ScrollView (virtualized list)**
+
+### 17.2 UI Toolkit (UIElements) ⭐⭐
+- [ ] **UXML** (cấu trúc), **USS** (style kiểu CSS), **C# query** (`root.Q<Button>("name")`), **UI Builder**, flexbox, data binding (Unity 6), `VisualElement`, `ListView`, runtime UI (UIDocument, PanelSettings)
+
+### 17.3 Mô hình & kỹ thuật UI game ⭐⭐
+- [ ] **UI Manager + Screen stack** (push/pop panel, back button)
+- [ ] **Screen state**: MainMenu, Settings, Pause, HUD, Inventory, Shop, Dialogue, GameOver, Loading, Popup/Modal, Toast, Tooltip
+- [ ] **HUD**: health bar, mana, minimap, cooldown icon (Image.fillAmount radial), score, combo, timer, ammo, quest tracker, crosshair
+- [ ] **Cooldown overlay**: `image.fillAmount = remaining / total`
+- [ ] **Smooth bar** (lerp giá trị hiển thị), **delayed damage bar**
+- [ ] **Tooltip** (theo chuột, giữ trong màn hình)
+- [ ] **Drag & drop inventory**, **context menu**, **radial menu**
+- [ ] **Minimap** (camera render texture / icon trên world), **Compass / off-screen indicator** (mũi tên chỉ hướng mục tiêu)
+- [ ] **World-space UI**: tên, thanh máu, "!" trên NPC (billboard không cần ở 2D)
+- [ ] **Number formatting** (1.2K, 3.4M), **Localization** (`com.unity.localization`, Smart String, table, font fallback, RTL), **thời gian** (mm:ss)
+- [ ] **Animation UI**: fade, slide, scale pop, bounce (DOTween / Animator), **transitions** giữa màn
+- [ ] **Responsive layout** nhiều tỉ lệ, **Gamepad UI navigation**, **Controller glyph** theo thiết bị
+- [ ] **Accessibility**: cỡ chữ, màu mù màu, subtitle, remap phím, hold-vs-toggle
+- [ ] **Settings**: âm lượng (AudioMixer), đồ hoạ (quality, resolution, fullscreen, vsync), điều khiển (rebind), ngôn ngữ — lưu `PlayerPrefs` / JSON
+- [ ] **Loading screen** (progress bar với `AsyncOperation.progress`, tip ngẫu nhiên)
+- [ ] **Pause menu** (`Time.timeScale = 0`, dùng `unscaledDeltaTime` cho UI animation)
+- [ ] **Popup / confirm dialog**, **Toast notification**, **Floating text**
+- [ ] **Leaderboard UI**, **Rewards screen**, **Level select** (map, stars)
+- [ ] **UX**: feedback tức thì (âm thanh + animation khi bấm), kích thước nút touch ≥ 44px, onboarding, màu sắc & độ tương phản, đọc được trên mobile
+
+---
+
+## 18. Audio
+
+### 18.1 Unity Audio ⭐
+- [ ] **AudioSource**: `clip`, `Play()`, `Stop()`, `Pause()`, `UnPause()`, `PlayOneShot(clip, volume)`, `PlayClipAtPoint`, `PlayScheduled`, `loop`, `volume`, `pitch`, `spatialBlend` (0 = 2D), `priority`, `mute`, `playOnAwake`, `isPlaying`, `time`, `timeSamples`
+- [ ] **AudioListener** (chỉ 1 trong scene, thường gắn Camera)
+- [ ] **AudioClip**: Load Type (Decompress On Load / Compressed In Memory / Streaming), Compression Format (PCM/Vorbis/ADPCM), Sample Rate, Force To Mono, Preload, Load In Background
+- [ ] **AudioMixer**: Groups (Master / Music / SFX / UI / Voice), Exposed Parameters (`mixer.SetFloat("MusicVol", dB)`), Snapshots (muffle khi pause, underwater), Effects (Lowpass, Reverb, Echo, Compressor, Duck Volume / Sidechain)
+- [ ] **Chuyển slider (0–1) → dB**: `Mathf.Log10(Mathf.Max(v, 0.0001f)) * 20`
+- [ ] **AudioMixerSnapshot.TransitionTo(time)**
+- [ ] **Audio Reverb Zone**, **Doppler** (ít dùng 2D), **Rolloff** (2D top-down: dùng spatial để âm thanh xa nhỏ dần)
+
+### 18.2 Hệ thống audio game ⭐⭐
+- [ ] **AudioManager** (singleton hoặc service): `PlaySFX(id)`, `PlayMusic(id)`, `Crossfade`, `Stop`
+- [ ] **SFX pooling** (nhiều AudioSource luân phiên, giới hạn số âm cùng lúc / cùng clip)
+- [ ] **Random pitch/volume** (±5–10%) và **random clip variation** (tránh lặp nhàm chán)
+- [ ] **Music**: loop mượt (intro + loop), crossfade, layered/stems (thêm lớp khi vào combat), horizontal re-sequencing, stinger, BPM sync (`PlayScheduled`, `dspTime`)
+- [ ] **Footsteps** theo bề mặt (tilemap tile → surface type)
+- [ ] **Ducking** (hạ nhạc khi thoại)
+- [ ] **Volume settings** lưu & áp dụng khi start
+- [ ] **Sound ID / SO bank** (`SoundDefinition`: clips[], volume range, pitch range, mixer group, cooldown)
+- [ ] **Audio trong Animation Event** (bước chân, vung kiếm)
+- [ ] **Spatial 2D audio**: pan theo vị trí ngang (`panStereo`), giảm theo khoảng cách
+- [ ] **Voice**, **Subtitle sync**
+- [ ] **Middleware**: **FMOD**, **Wwise** (event, parameter, bank)
+- [ ] Phân tích nhạc: `AudioSource.GetSpectrumData` (FFT → visualizer, beat detection), `GetOutputData`
+- [ ] **Silent mode / audio interruption** trên mobile (`OnApplicationPause`)
+- [ ] Audio memory/CPU optimization: nén Vorbis cho nhạc, ADPCM/PCM cho SFX ngắn, mono SFX
+
+---
+
+## 19. Save / Load & Quản lý dữ liệu
+
+### 19.1 Lưu trữ ⭐
+- [ ] **PlayerPrefs** (`SetInt/SetFloat/SetString/GetXXX/HasKey/DeleteKey/Save`) — chỉ cho setting nhỏ, KHÔNG dùng cho save quan trọng (dễ sửa)
+- [ ] **JSON**: `JsonUtility.ToJson/FromJson` (nhanh, hạn chế: không hỗ trợ Dictionary, chỉ field public/[SerializeField], không polymorphism), **Newtonsoft.Json** (`com.unity.nuget.newtonsoft-json`), **System.Text.Json** (hạn chế Unity)
+- [ ] **Binary**: `BinaryWriter/Reader` (nhanh, gọn), ⚠ **BinaryFormatter** (đã lỗi thời, nguy cơ bảo mật — đừng dùng)
+- [ ] **XML**, **CSV/TSV**, **MessagePack**, **Protobuf**, **MemoryPack**
+- [ ] **SQLite** (sqlite-net, SQLite4Unity3d) cho dữ liệu lớn, truy vấn
+- [ ] **ScriptableObject** làm database tĩnh (game data)
+- [ ] **Đường dẫn**: `Application.persistentDataPath` (save), `Application.streamingAssetsPath` (file đóng gói, chỉ đọc; Android cần UnityWebRequest), `Application.dataPath`
+- [ ] **Cloud save**: Unity Cloud Save, Steam Cloud, Google Play Games / iCloud, PlayFab, Firebase
+- [ ] **WebGL**: lưu vào IndexedDB (`persistentDataPath` hoạt động nhưng cần `Application.ExternalEval` sync)
+
+### 19.2 Thiết kế hệ thống save ⭐⭐
+- [ ] **SaveData class** (POCO `[Serializable]`) tách khỏi runtime object
+- [ ] **ISaveable interface** + `CaptureState()` / `RestoreState(object)` + **unique ID** (GUID) cho mỗi object cần lưu
+- [ ] **Save slots** (nhiều file), **Autosave**, **Quicksave**, **Checkpoint save**
+- [ ] **Versioning / Migration** (`int version`; nâng cấp save cũ lên format mới)
+- [ ] **Mã hoá & chống sửa**: XOR đơn giản (chống người thường), **AES**, **HMAC/checksum (SHA256)** — nhớ rằng client-side không bao giờ an toàn tuyệt đối
+- [ ] **Atomic write**: ghi file tạm → đổi tên (tránh hỏng file khi crash), **backup** file cũ
+- [ ] **Async save/load** (không đơ frame), nén (GZip)
+- [ ] **Serialize references**: lưu ID thay vì tham chiếu object; vị trí, hướng, trạng thái, inventory, quest, flag, thời gian chơi, tile thay đổi
+- [ ] **Lưu thế giới Tilemap**: duyệt `cellBounds` → mảng id tile / run-length encode
+- [ ] **Lưu thời gian offline** (`DateTime.UtcNow`), chống chỉnh giờ (server time)
+- [ ] **Import/Export save**, **Cloud conflict resolution**
+- [ ] **Settings file** riêng biệt khỏi save game
+- [ ] **Remote config / Live ops**: Unity Remote Config, Firebase Remote Config, JSON từ server
+- [ ] **Localization data**: CSV / String Table
+
+```csharp
+[System.Serializable] public class SaveData { public int version = 1; public float playTime; public Vector2 playerPos; public List<ItemStack> items = new(); }
+
+public static class SaveSystem {
+    static string Path(int slot) => System.IO.Path.Combine(Application.persistentDataPath, $"save{slot}.json");
+    public static void Save(int slot, SaveData d) {
+        string tmp = Path(slot) + ".tmp";
+        System.IO.File.WriteAllText(tmp, JsonUtility.ToJson(d));
+        if (System.IO.File.Exists(Path(slot))) System.IO.File.Replace(tmp, Path(slot), Path(slot) + ".bak");
+        else System.IO.File.Move(tmp, Path(slot));
+    }
+    public static SaveData Load(int slot) =>
+        System.IO.File.Exists(Path(slot)) ? JsonUtility.FromJson<SaveData>(System.IO.File.ReadAllText(Path(slot))) : null;
+}
+```
+
+---
+
+## 20. Scene, Asset, Memory management
+
+### 20.1 Scene ⭐
+- [ ] `SceneManager.LoadScene(name/index, LoadSceneMode.Single/Additive)`, `LoadSceneAsync` (`allowSceneActivation`, `progress` dừng ở 0.9), `UnloadSceneAsync`, `SetActiveScene`, `GetActiveScene`, `sceneLoaded` event, `MergeScenes`
+- [ ] Build Settings (thêm scene), Scene index
+- [ ] **Additive scene** (UI scene, persistent scene, level chunk, streaming)
+- [ ] **Bootstrap / Persistent scene**, **Scene transition** (fade, spawn point theo ID, truyền dữ liệu qua `static`/SO)
+- [ ] `DontDestroyOnLoad`, vấn đề trùng lặp object khi quay lại scene
+- [ ] **Scene lighting data**, **Baked data** (ít dùng 2D)
+
+### 20.2 Quản lý Asset ⭐⭐
+- [ ] **Resources folder** (`Resources.Load<T>`) — dễ nhưng không khuyến khích (tăng build, memory)
+- [ ] **StreamingAssets**
+- [ ] **Addressables** (`Addressables.LoadAssetAsync<T>`, `InstantiateAsync`, `Release`, Labels, Groups, Remote Catalog, Content Update, Reference counting, `AssetReference`) — tải theo yêu cầu, DLC, giảm kích thước build
+- [ ] **AssetBundle** (cũ), **Asset Database**
+- [ ] **Sprite Atlas** + Addressables
+- [ ] **Texture compression** (ASTC cho mobile, DXT/BC cho PC, ETC2 Android), kích thước texture (Power of Two không bắt buộc nữa), Max Size
+- [ ] **Audio compression**, **Mesh/Sprite mesh**
+- [ ] **Asset import pipeline**: Preset, AssetPostprocessor (tự động cài PPU/filter)
+- [ ] **Naming convention & folder structure** (Art/Audio/Prefabs/Scripts/Scenes/ScriptableObjects/Resources/Plugins)
+- [ ] **Unused asset stripping**, Build Report
+
+### 20.3 Bộ nhớ & Garbage Collection ⭐⭐
+- [ ] **Stack vs Heap**, **GC** (Boehm GC; incremental GC), nguyên nhân tạo rác:
+  - `new` class mỗi frame, string concatenation (`+`), boxing (`object`), LINQ, `foreach` trên một số collection cũ, closure/lambda, `GetComponents()` trả mảng mới, `Physics2D.OverlapCircleAll`, `tag ==`, `GameObject.name`, coroutine `new WaitForSeconds` mỗi lần
+- [ ] **Giải pháp**: pooling, cache `WaitForSeconds`, `StringBuilder`, `NonAlloc` API, `struct`, `Span<T>`, `CompareTag`, tái sử dụng `List<T>` (`.Clear()`), `ListPool`
+- [ ] `Resources.UnloadUnusedAssets()`, `GC.Collect()` (gọi ở thời điểm an toàn, ví dụ khi loading)
+- [ ] **Memory Profiler package**, `Profiler.GetTotalAllocatedMemoryLong`
+- [ ] Rò rỉ memory: event không unsubscribe, static reference, coroutine không dừng, texture không giải phóng
+- [ ] **Weak reference** (hiếm)
+
+---
+
+## 21. Tối ưu hiệu năng
+
+### 21.1 Đo lường ⭐
+- [ ] **Profiler** (CPU, GPU, Memory, Rendering, Physics 2D, Audio, UI, Deep Profile), **Frame Debugger**, **Memory Profiler**, **Profile Analyzer**, `Stats` window (Batches, SetPass, Tris), `Profiler.BeginSample/EndSample`, `ProfilerMarker`
+- [ ] **FPS counter** (`1f / Time.unscaledDeltaTime`), frame time percentile (1% low)
+- [ ] **Profile trên thiết bị thật**, không chỉ Editor
+- [ ] Development Build + Autoconnect Profiler
+
+### 21.2 CPU ⭐
+- [ ] Không gọi `Find`, `GetComponent` trong `Update` → cache trong `Awake`
+- [ ] Giảm số lượng `Update()` (manager tập trung gọi `Tick()`), tắt script/object không dùng, `enabled = false`
+- [ ] Tránh `Camera.main` mỗi frame (ở Unity cũ là `FindWithTag`; cache)
+- [ ] Dùng `sqrMagnitude` thay `magnitude/Distance`
+- [ ] Chia nhỏ tác vụ nặng qua nhiều frame (coroutine, time-slicing), AI **tick thưa** (mỗi 0.2s), LOD cho AI (xa thì cập nhật chậm)
+- [ ] Spatial partition (grid/quadtree) thay vì kiểm tra N×N
+- [ ] **Job System + Burst Compiler + NativeContainers** (pathfinding, boids, particles tự viết, procedural gen)
+- [ ] **Physics 2D**: giảm collider phức tạp (Polygon → Box/Circle/Composite), Layer Collision Matrix, tắt `Auto Sync Transforms`, tăng `Fixed Timestep` (0.02 → 0.033 nếu được), `Queries Start In Colliders` off, `simulated = false` cho object ngoài màn hình, Sleep, dùng `Kinematic` thay Dynamic khi có thể, dùng `NonAlloc`
+- [ ] **Object Pooling** mọi thứ spawn thường xuyên
+- [ ] Nén dữ liệu, tránh serialize lớn mỗi frame
+- [ ] `string` → `int` hash (`Animator.StringToHash`, `Shader.PropertyToID`)
+- [ ] `Invoke`/`SendMessage` tránh → dùng delegate trực tiếp
+- [ ] Giảm `Debug.Log` trong build (`#if UNITY_EDITOR`, `[Conditional("DEBUG")]`, Scripting Define Symbols)
+- [ ] **IL2CPP** vs Mono (IL2CPP nhanh hơn, build lâu hơn), **Managed Code Stripping**
+
+### 21.3 GPU / Rendering ⭐
+- [ ] Giảm **draw call / SetPass call**: **Sprite Atlas**, dùng chung Material, Tilemap Chunk mode, SRP Batcher, tránh `renderer.material` (nhân bản), `MaterialPropertyBlock`
+- [ ] Giảm **overdraw**: tránh sprite trong suốt lớn chồng nhau, particle lớn, Light 2D nhiều
+- [ ] Giảm **fill-rate**: UI full-screen, post-processing nặng (Bloom/Blur) trên mobile
+- [ ] **Camera culling**, tắt renderer ngoài màn hình (`OnBecameInvisible`), `Renderer.isVisible`
+- [ ] Giới hạn **Light 2D** (mỗi light tốn render), **Shadow caster** đơn giản
+- [ ] Texture nhỏ hơn, nén, tắt mipmap, **Atlas theo scene**
+- [ ] **Dynamic Resolution**, **Target frame rate** (30/60/120), **VSync**
+- [ ] **Quality Settings** theo thiết bị (low/med/high auto detect `SystemInfo`)
+- [ ] **Canvas rebuild** (UI): tách canvas, không thay đổi text mỗi frame, `Canvas.ForceUpdateCanvases` hạn chế
+- [ ] **Overdraw view** (Scene view → Draw Mode → Overdraw)
+
+### 21.4 Build size & Load time ⭐⭐
+- [ ] Texture/audio compression, **Strip engine code**, loại bỏ package/asset không dùng, **Addressables**, **Split APK / AAB (Android App Bundle)**, **Sprite Atlas**
+- [ ] **Async loading**, **Preload**, **Warm-up shader** (`ShaderVariantCollection.WarmUp`) để tránh giật khi lần đầu hiển thị
+- [ ] **Burst warmup**, **Assembly definition** giảm thời gian compile ở Editor
+- [ ] **Enter Play Mode Options** (tắt Domain Reload để vào play nhanh)
+
+### 21.5 Mobile / Nhiệt & Pin ⭐⭐
+- [ ] Giới hạn FPS 30/60, giảm Fixed Timestep calls, giảm particle, texture ASTC, tắt shadow, dùng 2D light ít
+- [ ] Thử trên máy cấu hình thấp, thermal throttling
+- [ ] **Safe area**, **Notch**, **Multi-touch**, **Orientation lock/auto-rotate**, **Back button (Android)**, **Pause khi `OnApplicationPause`**, **Permission**, **Interstitial/Rewarded ad timing**
+
+---
+
+## 22. Multiplayer & Mạng
+
+### 22.1 Khái niệm ⭐⭐⭐
+- [ ] **Client–Server** vs **Peer-to-Peer** vs **Relay / Host migration**
+- [ ] **Authoritative server** (server quyết định, client chỉ gửi input) — chống gian lận
+- [ ] **Tick rate**, **snapshot**, **delta compression**, **bandwidth**, **RTT / ping / jitter / packet loss**
+- [ ] **TCP vs UDP** (game thời gian thực chủ yếu UDP: reliable/unreliable channels)
+- [ ] **Serialization** (bit packing, quantization, delta encoding)
+- [ ] **NetworkVariable / RPC (ServerRpc, ClientRpc) / Command / SyncVar**
+- [ ] **Interest management** (chỉ gửi object gần người chơi), **Network culling**
+- [ ] **Clock sync** (NTP-like, server time)
+
+### 22.2 Kỹ thuật làm mượt & công bằng ⭐⭐⭐
+- [ ] **Client-side prediction** (chạy trước input, sửa khi server trả về)
+- [ ] **Server reconciliation** (rewind + replay input)
+- [ ] **Entity interpolation** (hiển thị đối tượng khác chậm ~100ms trong quá khứ để mượt)
+- [ ] **Extrapolation / Dead reckoning**
+- [ ] **Lag compensation** (server rewind vị trí để kiểm tra hit — "favor the shooter")
+- [ ] **Lockstep / Deterministic lockstep** (RTS: chỉ gửi input; cần mô phỏng deterministic, fixed-point math)
+- [ ] **Rollback netcode (GGPO)** (fighting game: lưu state, rewind & re-simulate khi input trễ tới)
+- [ ] **Anti-cheat cơ bản**: validate input phía server, sanity check tốc độ/vị trí, rate limit
+- [ ] **Matchmaking** (Elo, Glicko, TrueSkill), **Lobby**, **Party**, **Region selection**
+- [ ] **NAT traversal** (STUN/TURN/hole punching), **Relay**
+
+### 22.3 Công cụ / dịch vụ ⭐⭐
+- [ ] **Netcode for GameObjects (NGO)** (Unity chính chủ), **Netcode for Entities** (DOTS)
+- [ ] **Unity Gaming Services**: Relay, Lobby, Authentication, Matchmaker, Cloud Save, Leaderboards, Analytics, Remote Config, Vivox
+- [ ] **Mirror**, **FishNet**, **Photon (PUN / Fusion / Quantum)**, **Normcore**, **Nakama**, **PlayFab**, **Steamworks / Facepunch.Steamworks**, **Epic Online Services**, **Firebase**
+- [ ] **WebSocket / UnityWebRequest / HttpClient**, REST API, **JSON** (leaderboard, login)
+- [ ] **Local multiplayer** (couch co-op): `PlayerInputManager`, split-screen, shared camera
+- [ ] **Asynchronous multiplayer** (lượt chơi qua server), **Leaderboards / Ghost replay**
+
+---
+
+## 23. Editor scripting & Công cụ
+
+### 23.1 Trong Inspector ⭐⭐
+- [ ] Attribute: `[Header]`, `[Space]`, `[Tooltip]`, `[Range]`, `[Min]`, `[TextArea]`, `[ColorUsage]`, `[SerializeField]`, `[HideInInspector]`, `[NonSerialized]`, `[ContextMenu]`, `[ContextMenuItem]`, `[Multiline]`, `[DisallowMultipleComponent]`, `[AddComponentMenu]`
+- [ ] `OnValidate()` (kiểm tra/ràng buộc giá trị khi chỉnh Inspector), `Reset()`
+- [ ] `OnDrawGizmos()`, `OnDrawGizmosSelected()` — `Gizmos.color`, `DrawLine`, `DrawWireSphere`, `DrawWireCube`, `DrawIcon`, `Handles.Label` (UnityEditor)
+- [ ] `[ExecuteAlways]` / `[ExecuteInEditMode]` (script chạy trong Edit mode)
+
+### 23.2 Custom Editor ⭐⭐⭐
+- [ ] **CustomEditor** (`Editor`, `OnInspectorGUI`, `serializedObject`, `SerializedProperty`, `EditorGUILayout`, `PropertyField`, `ApplyModifiedProperties`)
+- [ ] **PropertyDrawer** (tuỳ chỉnh 1 field/struct), **DecoratorDrawer**
+- [ ] **EditorWindow** (`[MenuItem]`, `GetWindow<T>()`) — công cụ tự tạo: level editor, item database editor, batch renamer
+- [ ] `[MenuItem("Tools/...")]`, `[InitializeOnLoad]`, `[InitializeOnLoadMethod]`
+- [ ] `AssetDatabase` (`LoadAssetAtPath`, `CreateAsset`, `SaveAssets`, `Refresh`, `FindAssets`, `GetAssetPath`), `EditorUtility.SetDirty`
+- [ ] `Undo.RecordObject` (hỗ trợ Ctrl+Z trong tool)
+- [ ] `Selection`, `EditorApplication`, `SceneView.duringSceneGui` (vẽ handle tuỳ biến, chọn vị trí waypoint)
+- [ ] `Handles.PositionHandle`, `Handles.DrawLine` (chỉnh path/waypoint trực quan)
+- [ ] **AssetPostprocessor**, **ScriptedImporter** (import định dạng riêng: chart rhythm, map file)
+- [ ] **Build pipeline**: `BuildPipeline.BuildPlayer`, `IPreprocessBuildWithReport`, `IPostprocessBuildWithReport`, batch mode (`-batchmode -executeMethod`), CI/CD (GameCI, GitHub Actions)
+- [ ] **Scripting Define Symbols** (`#if UNITY_EDITOR`, `UNITY_ANDROID`, `DEVELOPMENT_BUILD`, custom)
+- [ ] **UI Toolkit trong Editor** (EditorWindow bằng UXML/USS)
+- [ ] **Odin Inspector** (thư viện giúp làm Inspector nhanh), **NaughtyAttributes**, **Easy Save**
+
+---
+
+## 24. Game Juice / Game Feel
+
+> "Juice" = phản hồi thị giác/âm thanh/xúc giác làm game "đã tay". Đây là khác biệt giữa game hay và game nhạt.
+
+- [ ] **Hit stop / Freeze frame**: `Time.timeScale = 0.05` trong 0.05–0.1s (dùng `WaitForSecondsRealtime`) hoặc dừng animator + rb của cả 2 bên
+- [ ] **Screen shake** (xem mục 8), **Chromatic aberration pulse**, **Flash trắng màn hình**
+- [ ] **Hit flash** (sprite trắng 1–3 frame), **Squash & stretch**, **Recoil** (đẩy sprite ngược lại), **Punch scale** (DOPunchScale)
+- [ ] **Particles**: bụi chạy/đáp, spark khi va chạm, khói, mảnh vỡ
+- [ ] **Sound layering**: nhiều âm chồng (impact + whoosh + voice), random pitch
+- [ ] **Slow motion** khi hit crit / chết boss / parry thành công
+- [ ] **Anticipation & Follow-through** trong animation
+- [ ] **Input responsiveness**: coyote, buffer, forgiving hitbox (hurtbox nhỏ hơn sprite, pickup box lớn hơn), snappy accel/decel
+- [ ] **Camera**: look-ahead, zoom punch, kick (đẩy camera theo hướng bắn)
+- [ ] **UI juice**: số nhảy, thanh máu rung, nút "pop", tiền bay vào ví (lerp theo Bezier), combo text to dần
+- [ ] **Trail**, **Afterimage**, **Glow/Bloom** nhẹ
+- [ ] **Time dilation tinh tế** (dash chậm lại 1 frame), **Camera lag**
+- [ ] **Easing đúng chỗ** (không linear), **Overshoot** (Back/Elastic)
+- [ ] **Dynamic music** phản ứng gameplay (thêm layer khi gần boss)
+- [ ] **Haptics / Rumble**: `Gamepad.current.SetMotorSpeeds(low, high)` (Input System), `Handheld.Vibrate()` (mobile), CoreHaptics / Nice Vibrations
+- [ ] **Feel** (More Mountains) — thư viện feedback; **Feedbacks pattern** (danh sách feedback chạy song song khi sự kiện xảy ra)
+- [ ] Nguyên tắc: *mọi hành động của người chơi phải có phản hồi trong < 100 ms*
+
+```csharp
+// Hit stop
+IEnumerator HitStop(float duration = 0.06f) {
+    float old = Time.timeScale;
+    Time.timeScale = 0f;
+    yield return new WaitForSecondsRealtime(duration);
+    Time.timeScale = old;
+}
+
+// Hit flash bằng MaterialPropertyBlock
+static readonly int FlashID = Shader.PropertyToID("_FlashAmount");
+MaterialPropertyBlock mpb;
+IEnumerator Flash() {
+    sr.GetPropertyBlock(mpb); mpb.SetFloat(FlashID, 1); sr.SetPropertyBlock(mpb);
+    yield return new WaitForSeconds(0.08f);
+    sr.GetPropertyBlock(mpb); mpb.SetFloat(FlashID, 0); sr.SetPropertyBlock(mpb);
+}
+```
+
+---
+
+## 25. Debug, Test, Build, Xuất bản, Monetization
+
+### 25.1 Debug ⭐
+- [ ] `Debug.Log/LogWarning/LogError/LogFormat`, `Debug.Log(msg, context)` (nhấp để chọn object), `Debug.Break()`, `Debug.DrawLine/DrawRay`, `Debug.Assert`
+- [ ] **Breakpoint & Attach debugger** (Visual Studio / Rider / VS Code)
+- [ ] **Gizmos** vẽ vùng tấn công, đường đi, bán kính phát hiện
+- [ ] **Console filter / Collapse / Error Pause**
+- [ ] **In-game debug console** (cheat code: giết hết, thêm tiền, teleport, bật god mode, đổi level), **Debug overlay** (FPS, entity count)
+- [ ] **Time scale debug** (chậm/nhanh), **Frame stepping** (`Pause` + `Step`)
+- [ ] **Inspector Debug mode**, **Hierarchy search `t:`**
+- [ ] **NullReferenceException**: nguyên nhân thường gặp (chưa gán Inspector, thứ tự Awake/Start, object bị Destroy, scene reload)
+- [ ] **Log file** trong build (`Application.logMessageReceived`, Crashlytics, Sentry, Unity Cloud Diagnostics)
+- [ ] **Reproducible bug**: seed RNG, replay input
+
+### 25.2 Test ⭐⭐
+- [ ] **Unity Test Framework**: **Edit Mode tests** (logic thuần C#: damage formula, inventory, pathfinding), **Play Mode tests** (`[UnityTest]` với coroutine), NUnit (`Assert.AreEqual`, `[SetUp]`, `[TearDown]`, `[TestCase]`)
+- [ ] **Mocking** (NSubstitute) với interface
+- [ ] **Code Coverage package**
+- [ ] **Playtest**: nội bộ, bạn bè, Steam Playtest, thu thập feedback, **Heatmap** (chỗ chết/rời bỏ)
+- [ ] **Balance testing**: simulation hàng nghìn trận bằng script, bảng tính (Google Sheet) cho công thức
+- [ ] **Automated smoke test** (CI mở từng scene, chạy N giây, kiểm tra không có Exception)
+- [ ] **Device farm / Cloud testing** (Firebase Test Lab, BrowserStack)
+- [ ] **Edge cases**: tỉ lệ màn hình lạ, ngắt kết nối, hết bộ nhớ, đổi ngôn ngữ, save hỏng, spam input, tắt app giữa chừng
+
+### 25.3 Build & Platform ⭐
+- [ ] **File → Build Settings / Build Profiles**: chọn nền tảng, scene, Development Build
+- [ ] **PC/Mac/Linux**: resolution, fullscreen, windowed, icon, splash, Steamworks
+- [ ] **Android**: Package Name, Keystore (**giữ file keystore an toàn**), Minimum/Target API, **IL2CPP + ARM64**, **AAB** (Play Store), permission, orientation, back button, adb (`adb install`, `adb logcat`)
+- [ ] **iOS**: Xcode, Signing & Capabilities, Provisioning, TestFlight, App Store Connect, privacy manifest, **ATT**
+- [ ] **WebGL**: compression (Brotli/Gzip), memory size, không có thread, hạn chế I/O, itch.io, kích thước build, `Application.ExternalCall` / jslib
+- [ ] **Console** (Switch/PS/Xbox): NDA, dev kit, certification (TRC/TCR/Lotcheck)
+- [ ] **Splash screen**, **icon**, **cursor**, **version** (`Application.version`, `bundleVersion`), **build number**
+- [ ] **Scripting backend**: Mono vs IL2CPP; **API Compatibility Level**; **Managed stripping level**; **link.xml** (giữ code khi bị stripping, cần cho reflection/JSON)
+- [ ] **Quality Settings** từng platform, **Texture compression override**
+- [ ] **Localization build**, **Asset bundle/Addressables build**
+
+### 25.4 Xuất bản & Kinh doanh ⭐⭐
+- [ ] **Nền tảng**: Steam (Steamworks, store page, wishlist, demo, Next Fest, achievements, cloud save), itch.io, Epic Games Store, GOG, Google Play, App Store, Nintendo eShop, Xbox, PlayStation, Game Jolt, Newgrounds, Kongregate, Poki/CrazyGames (web)
+- [ ] **Store page**: capsule art, screenshots, trailer, mô tả, tag
+- [ ] **Marketing**: devlog, social (X/TikTok/Reddit/Discord), press kit, newsletter, influencer, wishlist, **gamescom/PAX**
+- [ ] **Monetization**:
+  - [ ] Premium (trả tiền 1 lần)
+  - [ ] Free-to-play: **IAP** (Unity IAP / `com.unity.purchasing`, consumable/non-consumable/subscription), **Ads** (Unity LevelPlay / AdMob / AppLovin / IronSource: Banner, Interstitial, Rewarded, App Open), **Battle pass**, **Gacha**, **Cosmetics**
+  - [ ] **Ad mediation**, eCPM, retention (D1/D7/D30), ARPU, LTV, CPI
+  - [ ] **Game design cho monetization** (đạo đức: tránh dark pattern)
+- [ ] **Analytics**: Unity Analytics, GameAnalytics, Firebase Analytics, Amplitude; **Event tracking**, funnel, A/B testing, Remote Config
+- [ ] **Crash reporting**: Unity Cloud Diagnostics, Firebase Crashlytics, Sentry
+- [ ] **Legal**: Privacy Policy, GDPR/CCPA consent, COPPA (trẻ em), **bản quyền asset / font / nhạc** (license CC0/CC-BY/commercial), EULA, thuế, đăng ký doanh nghiệp
+- [ ] **Age rating (ESRB/PEGI/IARC)**
+- [ ] **Post-launch**: patch, hotfix, community, feedback, update roadmap, DLC, mod support
+- [ ] **Project management**: Trello/Notion/Jira/HacknPlan, GDD (Game Design Document), 1-page design doc, **MVP / scope control**, milestone, game jam (Ludum Dare, GMTK, Global Game Jam) để luyện nhanh
+
+---
+
+## 26. Package / Asset / Tool hệ sinh thái
+
+### 26.1 Package Unity (Package Manager) ⭐
+| Package | Dùng để |
+|---|---|
+| **2D Sprite**, **2D Tilemap Editor**, **2D Tilemap Extras** | sprite & tilemap & Rule Tile |
+| **2D Animation**, **2D IK**, **2D PSD Importer**, **2D Pixel Perfect** | skeletal, IK, import Photoshop, pixel art |
+| **2D SpriteShape** | địa hình cong |
+| **Universal RP (URP)** | pipeline 2D light, shader graph, post-process |
+| **Shader Graph** | shader trực quan |
+| **Cinemachine** | camera |
+| **Input System** | input mới |
+| **TextMeshPro** | text chất lượng cao |
+| **Timeline** | cutscene |
+| **Addressables** | quản lý asset |
+| **Localization** | đa ngôn ngữ |
+| **Unity Test Framework**, **Code Coverage** | test |
+| **Burst**, **Collections**, **Mathematics**, **Jobs**, **Entities** | hiệu năng/DOTS |
+| **Netcode for GameObjects**, **Multiplayer Tools** | mạng |
+| **Unity IAP**, **Ads / LevelPlay**, **Analytics**, **Cloud Save**, **Authentication**, **Remote Config** | dịch vụ |
+| **Visual Scripting (Bolt)** | script trực quan |
+| **ProBuilder** | prototype (3D, ít dùng 2D) |
+| **ML-Agents** | AI học máy |
+| **Recorder** | quay video / GIF / screenshot |
+| **Memory Profiler**, **Profile Analyzer** | profile |
+| **Version Control (Plastic SCM)** | VCS |
+| **Mobile Notifications**, **Android Logcat**, **Device Simulator** | mobile |
+
+### 26.2 Thư viện bên thứ ba phổ biến ⭐⭐
+- [ ] **DOTween / PrimeTween / LeanTween** — tween
+- [ ] **UniTask** — async/await cho Unity
+- [ ] **UniRx / R3** — reactive
+- [ ] **Zenject (Extenject) / VContainer / Reflex** — DI
+- [ ] **MessagePipe** — event bus
+- [ ] **Odin Inspector / NaughtyAttributes** — Inspector
+- [ ] **Easy Save / Unity Save System** — lưu
+- [ ] **A\* Pathfinding Project / NavMeshPlus** — pathfinding 2D
+- [ ] **Yarn Spinner / Ink / Dialogue System** — hội thoại
+- [ ] **Behavior Designer / NodeCanvas / Unity Behavior** — behavior tree
+- [ ] **Feel / Amplify Shader / Shapes / Vectrosity** — juice, shader, vẽ vector
+- [ ] **FMOD / Wwise** — audio middleware
+- [ ] **Spine / DragonBones / Live2D** — skeletal 2D
+- [ ] **Corgi Engine / TopDown Engine / 2D Game Kit (Unity)** — framework mẫu để học (đọc source!)
+- [ ] **Rewired** — input nâng cao
+- [ ] **Newtonsoft.Json**, **MessagePack-CSharp**
+- [ ] **SuperTiled2Unity / LDtkToUnity** — import Tiled/LDtk
+- [ ] **Clipper / Poly2Tri / Triangle.NET** — hình học đa giác
+- [ ] **Steamworks.NET / Facepunch.Steamworks**
+- [ ] **Mirror / FishNet / Photon**
+- [ ] **TexturePacker / Aseprite importer**
+
+### 26.3 Công cụ ngoài Unity ⭐
+- [ ] **Art**: **Aseprite** (pixel art), **Krita** (miễn phí), Photoshop, Clip Studio Paint, GIMP, Inkscape/Illustrator (vector), Blender (render sprite 3D → 2D), Spine, Procreate, Pyxel Edit, LibreSprite
+- [ ] **Tile/Map**: **Tiled**, **LDtk**, Ogmo
+- [ ] **Audio**: **Audacity**, **Reaper**, FL Studio, LMMS, **BFXR / ChipTone / sfxr** (SFX 8-bit), **Bosca Ceoil**, Ableton, FMOD Studio
+- [ ] **Texture**: **TexturePacker**, ShoeBox, Sprite Sheet Packer
+- [ ] **Design / Docs**: Notion, Miro, draw.io, Figma (UI mockup), Obsidian
+- [ ] **Code**: **Visual Studio / Rider / VS Code**, Git (GitHub/GitLab/Bitbucket), SourceTree/GitKraken, **Git LFS**
+- [ ] **Task**: Trello, HacknPlan, Jira
+- [ ] **Asset nguồn**: Unity Asset Store, **itch.io**, **OpenGameArt**, **Kenney.nl** (CC0), **Freesound**, **Incompetech**, Game-icons.net, Google Fonts
+- [ ] **Công cụ cộng đồng**: Unity Discussions, r/Unity2D, Brackeys, Code Monkey, Sebastian Lague, Catlike Coding, Jason Weimann, Game Maker's Toolkit (GMTK), Tarodev (platformer controller), Freya Holmér (toán), Red Blob Games (A*, grid, hex — **rất nên đọc**), Game Programming Patterns (Robert Nystrom — đọc miễn phí online)
+
+---
+
+## 27. Công thức & Cheat sheet toán
+
+### 27.1 Công thức nhanh
+```text
+Hướng tới mục tiêu     : dir = (target - pos).normalized
+Khoảng cách (nhanh)    : (a - b).sqrMagnitude < r * r
+Góc từ vector (độ)     : Mathf.Atan2(v.y, v.x) * Mathf.Rad2Deg
+Vector từ góc          : new Vector2(Mathf.Cos(θ), Mathf.Sin(θ))   // θ radian
+Xoay vector 90°        : (x, y) -> (-y, x)
+Điểm trên vòng tròn    : c + r * (cosθ, sinθ)
+Chuyển động sin        : y = y0 + A * sin(2π * f * t + φ)
+Chuyển động tròn       : pos = c + r * (cos(ωt), sin(ωt))
+Lerp                   : a + (b - a) * t
+InverseLerp            : (v - a) / (b - a)
+Remap                  : outMin + (v - inMin) * (outMax - outMin) / (inMax - inMin)
+Smooth theo framerate  : 1 - exp(-k * dt)
+Giảm tốc dần           : v = MoveTowards(v, 0, friction * dt)
+Gravity từ độ cao nhảy : g = 2h / t²,  v0 = 2h / t   (t = thời gian tới đỉnh)
+Vận tốc nhảy           : v0 = sqrt(2 * g * h)
+Tầm bay đạn xiên       : R = v² * sin(2θ) / g
+Góc bắn (dùng khoảng cách d, độ cao 0): θ = ½ asin(g d / v²)
+Dot > 0                : mục tiêu ở phía trước ; Dot < 0 : phía sau
+Cross.z > 0            : mục tiêu bên trái ; < 0 : bên phải
+Phản xạ                : r = v - 2 * Dot(v, n) * n
+Chiếu lên pháp tuyến   : proj = Dot(v, n) * n  (n chuẩn hoá)
+Trượt dọc bề mặt       : slide = v - Dot(v, n) * n
+Trung bình có trọng số : Σ(w_i * x_i) / Σ w_i
+Điểm ngẫu nhiên trong hình tròn đều: r = R * sqrt(Random.value), θ = 2π * Random.value
+Chuyển lưới <-> world  : cell = floor(world / cellSize) ;  world = cell * cellSize + cellSize/2
+Index 2D <-> 1D        : i = y * width + x ;  x = i % width ; y = i / width
+Manhattan              : |dx| + |dy|
+Chebyshev              : max(|dx|, |dy|)
+Octile                 : (dx + dy) + (√2 - 2) * min(dx, dy)
+Isometric              : isoX = (x - y) * w/2 ; isoY = (x + y) * h/2
+XP curve (mũ)          : xp(level) = base * growth^(level)
+Chi phí idle           : cost(n) = base * rate^n
+Sát thương giảm giáp   : dmg = atk * 100 / (100 + def)
+Xác suất ít nhất 1 lần : 1 - (1 - p)^n
+Pity (tăng dần)        : p(n) = p0 + k * max(0, n - softPity)
+Easing InQuad / OutQuad: t² / 1 - (1 - t)²
+Easing OutBack         : 1 + c3*(t-1)³ + c1*(t-1)²  (c1=1.70158, c3=c1+1)
+```
+
+### 27.2 Hằng số / giá trị thường dùng
+```text
+Pixel art PPU          : 16 / 32 / 64 (khớp với kích thước tile)
+Fixed timestep         : 0.02 (50Hz) mặc định; 1/60 = 0.01667
+Gravity 2D mặc định    : -9.81 (nhiều game dùng -20 ~ -40 cho cảm giác "nặng")
+Coyote time            : 0.08 – 0.15 s
+Jump buffer            : 0.08 – 0.15 s
+Hit stop               : 0.04 – 0.1 s
+I-frames               : 0.5 – 1.5 s
+Perfect window (rhythm): ±20–45 ms
+FPS target             : 30 / 60 / 120
+Độ dài frame 60 FPS    : 16.67 ms ; 30 FPS: 33.3 ms
+Touch target tối thiểu : 44–48 px (≈ 9mm)
+```
+
+---
+
+## 28. Lộ trình học & Dự án luyện tập
+
+### 28.1 Lộ trình theo giai đoạn
+| Giai đoạn | Học | Dự án luyện |
+|---|---|---|
+| **0. Nền tảng** (1–2 tuần) | Mục 1, 2 (C# OOP, vòng đời MonoBehaviour, Prefab, Scene) | Quả bóng nảy, "click để ghi điểm" |
+| **1. 2D cơ bản** (2–4 tuần) | Mục 3, 4, 5, 6.1, 7.1, 8.1, 17.1, 18.1 | **Flappy Bird**, **Pong**, **Breakout**, Space Shooter đơn giản |
+| **2. Gameplay trung cấp** (1–2 tháng) | Mục 6, 7, 8, 10, 15.1, 15.6, 19, 20.1, 24 | **Platformer hoàn chỉnh** (nhiều level, enemy, checkpoint, save, menu), **Top-down Zelda-like** |
+| **3. Kiến trúc & AI** (1–2 tháng) | Mục 11, 12, 14 | Tower Defense, Roguelike nhỏ, Bullet Hell, Tactics grid |
+| **4. Nội dung & hệ thống** (2–3 tháng) | Mục 13, 15 (đầy đủ), 16 | Metroidvania / ARPG có inventory, skill, quest, dialogue |
+| **5. Chuyên sâu & hoàn thiện** | Mục 9 (shader, light), 21, 22, 23, 25 | Game đầy đủ đưa lên itch.io / Steam / Play Store |
+| **6. Nâng cao** | ECS/DOTS, ML-Agents, netcode, tools | Công cụ Editor riêng, game multiplayer nhỏ, procedural world |
+
+### 28.2 Danh sách dự án luyện tập (từ dễ → khó)
+1. Pong → 2. Flappy Bird → 3. Breakout → 4. Snake (grid + queue) → 5. Space Invaders / Asteroids (wrap màn hình, vật lý)
+6. Match-3 (grid, cascade) → 7. Tetris (ma trận, xoay) → 8. 2048 / Minesweeper (flood fill)
+9. Platformer (controller xịn: coyote/buffer/wall jump/dash) → 10. Top-down shooter (twin stick, wave)
+11. Tower Defense (A*/waypoint, targeting, upgrade) → 12. Roguelike dungeon (BSP/cellular automata, FOV, loot)
+13. Turn-based tactics (Dijkstra range, AI score) → 14. Deckbuilder (card SO, effect stack)
+15. Rhythm game (dspTime, chart parser, judgement) → 16. Metroidvania (ability gate, map graph, save room)
+17. Farming/Life sim (calendar, crop, NPC schedule) → 18. Idle/Incremental (big number, offline progress)
+19. Fighting game (frame data, hitbox, rollback — rất khó) → 20. Multiplayer co-op (NGO + prediction)
+
+### 28.3 Checklist hoàn thiện một game ⭐
+- [ ] Core loop rõ ràng & vui trong 30 giây đầu
+- [ ] Menu chính, Settings (âm lượng, độ phân giải, điều khiển), Pause, Game Over, Credits
+- [ ] Save/Load + Autosave, Continue / New Game
+- [ ] Tutorial / hướng dẫn tự nhiên (teach by doing)
+- [ ] Độ khó cân bằng, difficulty curve, checkpoint hợp lý
+- [ ] Juice đầy đủ (âm thanh, particle, shake, animation UI)
+- [ ] Audio: nhạc + SFX cho mọi hành động
+- [ ] Tối ưu & chạy ổn trên thiết bị mục tiêu thấp nhất
+- [ ] Hỗ trợ gamepad / touch / keyboard tuỳ nền tảng; remap phím
+- [ ] Localization (ít nhất EN + VI nếu muốn)
+- [ ] Không crash, xử lý edge case (resize, mất focus, save hỏng)
+- [ ] Achievement / leaderboard (nếu phù hợp)
+- [ ] Icon, splash, store page, trailer, screenshot, mô tả
+- [ ] Analytics + crash reporting
+- [ ] Playtest với người lạ ≥ 5 người, sửa theo feedback
+- [ ] Backup project + Git tag cho bản release
+- [ ] **Giữ scope nhỏ — hoàn thành 1 game nhỏ tốt hơn bỏ dở 1 game lớn**
+
+### 28.4 Tài liệu nên đọc / xem
+- **Unity Manual & Scripting API** (docs.unity3d.com) — tra cứu mọi hàm
+- **Unity Learn** (learn.unity.com) — Junior Programmer, 2D Beginner Adventure, Creative Core
+- **Game Programming Patterns** — Robert Nystrom (gameprogrammingpatterns.com)
+- **Red Blob Games** — A*, grid, hex, noise, procedural (redblobgames.com)
+- **The Nature of Code** — Daniel Shiffman (steering, vật lý, noise, GA)
+- **Real-Time Collision Detection** — Christer Ericson
+- **Game Physics Engine Development** — Ian Millington
+- **Artificial Intelligence for Games** — Millington & Funge
+- **Programming Game AI by Example** — Mat Buckland
+- **Procedural Content Generation in Games** (pcgbook.com)
+- **The Art of Game Design: A Book of Lenses** — Jesse Schell
+- **Game Feel** — Steve Swink; **Juice it or lose it** (GDC talk); **Math for Game Programmers** (GDC talks)
+- **Catlike Coding** (tutorial Unity chuyên sâu), **Sebastian Lague**, **Brackeys**, **Code Monkey**, **Tarodev**, **GMTK**, **Freya Holmér**
+- **Kenney.nl**, **OpenGameArt** — asset miễn phí để làm prototype
+
+---
+
+> **Ghi chú cuối:** Không cần (và không thể) học hết mọi thứ trước khi làm game. Cách hiệu quả nhất: chọn 1 dự án nhỏ → xác định mục nào ở trên cần cho dự án đó → học đúng phần đó → làm → lặp lại với dự án lớn hơn. Hãy dùng file này như *bản đồ tra cứu* và tích `[x]` dần khi bạn đã tự code được từng mục.
