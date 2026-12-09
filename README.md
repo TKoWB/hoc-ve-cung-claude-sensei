@@ -42,7 +42,7 @@
 ## 1. Nền tảng C# cho game dev
 
 ### 1.1 Ngôn ngữ cốt lõi ⭐
-- [ ] Kiểu dữ liệu: `int`, `float`, `double`, `bool`, `char`, `string`, `byte`, `long`, `enum`, `struct`, `class`
+- [x] Kiểu dữ liệu: `int`, `float`, `double`, `bool`, `char`, `string`, `byte`, `long`, `enum`, `struct`, `class`
 - [ ] Value type vs Reference type (struct vs class — ảnh hưởng GC & hiệu năng)
 - [ ] `var`, `const`, `readonly`, `static`, `nullable (?)`, `default`
 - [ ] Toán tử: số học, so sánh, logic, bitwise (`& | ^ ~ << >>`), `??`, `?.`, `?:`
